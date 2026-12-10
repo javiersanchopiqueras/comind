@@ -4,6 +4,9 @@ Lo más nuevo arriba.
 
 | Fecha | Decisión | Fuente |
 |---|---|---|
+| 10/12/2026 | Acuerdo cerrado con Bernardo: si La Baja sale bien, 12 meses en que la analítica y la medición de los clientes de COMIND las llevo yo; renovación si los dos estamos contentos | Gmail 10/12 |
+| 10/12/2026 | Reuniones: vale mi calendario; Bernardo reserva un hueco libre, me invita o me lo dice por WhatsApp y lo cierro yo. Las reuniones cuentan dentro de las horas | Gmail 10/12 |
+| 10/12/2026 | La Baja: videollamada solo con el cliente; Blended sale el 31/12 y lo suyo se traspasa si aparece | Bernardo, Gmail 10/12 |
 | 10/12/2026 | La Baja: me comprometo a pixelado, CAPI y Cover Manager con los 400 €; la venta solo si sobran horas. Una semana desde tener todos los accesos. El servidor de la CAPI lo paga el cliente | Javi, Gmail 10/12 |
 | 10/12/2026 | Acuerdo de Bernardo: acepto «si La Baja sale bien», 12 meses y ir como equipo Comind. Pido que quede claro que la analítica de sus clientes la llevo yo («cuento contigo» es opcional) y renovación a los 12 meses si los dos estamos contentos. No toco lo de «iremos subiendo hasta tu tarifa normal». Enviado el 10/12 | Javi, 10/12 |
 | 10/12/2026 | Comind se lleva en este repo y en su propio Proyecto de claude.ai, fuera del de captación | Javi, 10/12 |

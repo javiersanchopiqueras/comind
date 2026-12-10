@@ -48,13 +48,13 @@ Estimación interna (no enviada): revisión 1 h, implementación 2-3, Blended y 
 | WordPress | Lo ve con el cliente |
 | Cover Manager: paquete, API, GTM/GCLID/UTM en el widget | Lo investiga Bernardo |
 | Ágora: cómo se asocia reserva y ticket | Lo investiga Bernardo |
-| Blended: qué cuentas son de quién y traspaso | Videollamada con el cliente; voy como parte del equipo |
+| Blended: qué cuentas son de quién y traspaso | Videollamada solo con el cliente, sin Blended. Blended sale el 31/12; si aparece algo suyo, se traspasa |
+| Hosting (subdominio de la CAPI) y Ágora | Pedidos el 10/12 |
 
 ## Pendiente de Bernardo
 
-- Compromiso por escrito (en un email aparte).
-- A quién facturo.
-- Fecha compromiso para llegar a tiempo de las campañas: la quiere él; espera respuesta el lunes o martes.
+- A quién facturo (dijo que lo confirma el lunes o martes).
+- Respuestas a los 8 puntos del 10/12 y OK para la revisión desde fuera.
 
 ## Historial
 
@@ -62,3 +62,6 @@ Estimación interna (no enviada): revisión 1 h, implementación 2-3, Blended y 
   equivocado («La Baja · Medición: qué voy a hacer y qué necesito»).
 - 10/12: Bernardo responde punto por punto en ese hilo.
 - 10/12: le contesto en el hilo con el compromiso de alcance y la fecha.
+- 10/12: Bernardo acepta. Le mando 8 puntos: reuniones por mi calendario, reuniones dentro de las horas,
+  accesos (Ads, Meta, GA4, GTM, quién crea píxeles, hosting), qué tiene hoy la agencia, contacto con
+  Cover Manager, acceso a Ágora, tráfico, y empezar ya con una revisión desde fuera con datos de prueba.

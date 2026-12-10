@@ -6,11 +6,9 @@
 
 - Colaboro con Comind como responsable de medición de sus clientes. Llamadas rápidas semanales de
   seguimiento (acordado el 02/12).
-- Compromiso por escrito: llegó el 10/12 («COMIND | Acuerdo»). Condicionado a que La Baja «salga bien»,
-  12 meses, solo clientes nuevos «que lo necesiten», precio por proyecto «subiendo hasta tu tarifa
-  normal», y de cara al cliente como equipo Comind. Le contesté el 10/12 en el hilo: OK, pidiendo
-  que quede que la analítica y la medición de sus clientes las llevo yo y que se renueve a los 12 meses
-  si los dos estamos contentos. **Espero su confirmación.**
+- **Acuerdo cerrado (10/12, hilo «COMIND | Acuerdo»)**: si La Baja sale bien, durante los 12 meses
+  siguientes la analítica y la medición de los clientes de COMIND las llevo yo; al final, si los dos
+  estamos contentos, se renueva. De cara al cliente, como equipo COMIND.
 - Quiere saber hasta dónde bajaría el precio en sus 2-3 primeros clientes (audio del 09/12). Pendiente
   de contestarle; antes le pido sus números (fee del cliente, inversión en Meta, coste de redes).
 - A quién facturo (Comind o el cliente): me lo confirma él.
@@ -20,7 +18,8 @@
 
 - [La Baja](clientes/la-baja/estado.md) (marisquería mexicana, barrio de Salamanca, Madrid): setup de
   medición a 400 € + IVA, hasta 10 h. Bernardo contestó el 10/12 al plan: acepta todo y añade cosas.
-  Le contesté el 10/12 con el compromiso (pixelado, CAPI y Cover Manager; la venta si sobran horas) y una semana desde tener todos los accesos. Espero accesos.
+  Bernardo acepta el compromiso (10/12). Videollamada solo con el cliente, sin
+  Blended, que sale el 31/12. Le mandé el 10/12 lo que necesito (8 puntos). Espero sus respuestas y accesos.
 
 ## restauWant
 
