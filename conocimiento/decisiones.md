@@ -1,0 +1,13 @@
+# Decisiones
+
+Lo más nuevo arriba.
+
+| Fecha | Decisión | Fuente |
+|---|---|---|
+| 10/12/2026 | Comind se lleva en este repo y en su propio Proyecto de claude.ai, fuera del de captación | Javi, 10/12 |
+| 10/12/2026 | La Baja: consentimiento por la vía de cumplir la ley. Primero la reserva de punta a punta y la venta con lo que quede de las 10 h | Bernardo, Gmail 10/12 |
+| 09/12/2026 | La Baja: setup de medición a 400 € + IVA, hasta 10 h y luego se revisa | Fireflies 09/12 |
+| 09/12/2026 | Emails a Bernardo con asunto «Comind / <cliente>». Nada se envía hasta mi «envíalo» sobre el texto final | Javi, 09/12 |
+| 09/12/2026 | Postura con Bernardo: apretarme dentro de unos límites, a cambio de un compromiso por escrito de que la medición de sus clientes la hago siempre yo, y que él traiga qué quiere hacer y a qué precio. No bajo la tarifa por hora: recorto alcance | Javi, 09/12 |
+| 25/11/2026 | Si hay que rebajar, primero el precio normal y la rebaja como puntual («serían 600 €, para este primero me aprieto y lo dejo en 500»). No se negocia el segundo cliente sin haber primero. No le ofrezco medir su propia campaña gratis | Javi, 25/11 |
+| 25/11/2026 | Precio caso a caso según complejidad: ~1.000 € de setup como referencia, entre 500 y 1.500 | Fireflies 25/11 |
