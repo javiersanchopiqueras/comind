@@ -20,7 +20,7 @@
 
 - [La Baja](clientes/la-baja/estado.md) (marisquería mexicana, barrio de Salamanca, Madrid): setup de
   medición a 400 € + IVA, hasta 10 h. Bernardo contestó el 10/12 al plan: acepta todo y añade cosas.
-  Pide saber antes de empezar hasta dónde se llega con los 400 € y una fecha compromiso. Espero accesos.
+  Le contesté el 10/12 con el compromiso (pixelado, CAPI y Cover Manager; la venta si sobran horas) y una semana desde tener todos los accesos. Espero accesos.
 
 ## restauWant
 

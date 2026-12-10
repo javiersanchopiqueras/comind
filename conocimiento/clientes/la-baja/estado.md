@@ -24,8 +24,21 @@ Setup de medición: **400 € + IVA**, hasta 10 h; si hace falta más, aviso ant
    y Meta). *Bernardo propone*: primero la reserva de punta a punta y la venta con lo que quede de las
    10 h; si no da, le digo qué falta.
 
-**Ojo**: lo que ha añadido (CMP, Meta CAPI, tres eventos de clic) cabe mal en 10 h junto con todo lo
-demás. Me pide confirmar, con un primer vistazo, hasta dónde llego con los 400 € antes de empezar.
+## Compromiso enviado el 10/12 (respuesta a Bernardo en el hilo)
+
+Con los 400 €, salvo algo extraño al entrar:
+1. Pixelado completo: accesos y traspaso de Blended, revisión, CMP + Consent Mode v2, GTM, GA4/Ads/Meta
+   con la reserva por canal, clics en llamar, WhatsApp y cómo llegar.
+2. Meta CAPI con GTM server-side. Servidor externo (p. ej. Stape) a cargo del cliente; coste según
+   tráfico. Hay que comprobar que el hosting permite el subdominio.
+3. Cover Manager: medición hasta la reserva.
+Si sobran horas: GCLID en Cover Manager y asociación reserva ↔ ticket. Fuera: subir conversiones offline.
+
+Fecha: una semana desde tener todo (admin GA4/GTM/Ads/Meta, WordPress, DNS u hosting, info de Cover
+Manager, servidor contratado u OK para contratarlo a su nombre). Si veo algo raro, aviso ese día.
+
+Estimación interna (no enviada): revisión 1 h, implementación 2-3, Blended y accesos 1-2, Cover Manager
+1,5-2, CAPI 2-3 → 7,5-11 h.
 
 ## Accesos (lo que pedí y cómo está)
 
@@ -48,3 +61,4 @@ demás. Me pide confirmar, con un primer vistazo, hasta dónde llego con los 400
 - 09/12: reunión con Bernardo (Fireflies). Email con plan y accesos enviado ese día, con el asunto
   equivocado («La Baja · Medición: qué voy a hacer y qué necesito»).
 - 10/12: Bernardo responde punto por punto en ese hilo.
+- 10/12: le contesto en el hilo con el compromiso de alcance y la fecha.
