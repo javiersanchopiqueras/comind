@@ -50,7 +50,7 @@ Estimación interna (no enviada): revisión 1 h, implementación 2-3, Blended y 
 | GTM-K5SP3SZ | Probablemente el módulo de reserva de Cover Manager (sin confirmar) | Carga G-8JEQGRT5G0 (GT-KVFVJGS) |
 | G-8JEQGRT5G0 | Módulo de reserva (1 de 2 páginas) | No envía hits |
 
-Reserva de prueba (11/12) al completar en Cover Manager:
+Reserva de prueba (11/12; la liberación ya la gestioné yo) al completar en Cover Manager:
 - Google Ads AW-16801398129: dos hits «Conversion» (posible duplicado o dos acciones; mirar en Ads).
 - GA4 G-XLEEWYJWHE: solo page_view y user_engagement; la reserva no llega a GA4.
 - Meta: píxel 814326154178661 con PageView y Purchase (la reserva se marca como Purchase). Sin saber aún
