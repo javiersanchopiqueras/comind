@@ -103,6 +103,12 @@ cuenta de Ads, y si GTM-K5SP3SZ es suyo o de Cover Manager.
 - 11/12: invitación «COMIND x LA BAJA | Acceso a Cuentas», miércoles 16/12, 11:30-12:30, con Poncho
   (ficha de Google, Meta, Google Ads, GA4/GTM/Search Console, WordPress/hosting/dominio, Cover Manager,
   Ágora). Cuenta dentro de las 10 h.
+- 11/12: le mando el informe (PowerPoint) como primera visión. Bernardo responde: los botones de llamar,
+  WhatsApp y cómo llegar los pone él (con Claude) o le ayudo; pregunta por Stape con plan gratuito.
+- 11/12: le contesto: botones los pone él, como enlaces estándar (tel:, wa.me, Google Maps), y los marco
+  cuando estén; para la CAPI propongo Addingwell (gratis hasta 100.000 solicitudes/mes, frente a 20.000 de
+  Usercentrics y 10.000 de Stape), explicando que soy partner de los tres. A nombre del cliente; confirmo
+  volumen con GA4.
 - 10/12: Bernardo acepta. Le mando 8 puntos: reuniones por mi calendario, reuniones dentro de las horas,
   accesos (Ads, Meta, GA4, GTM, quién crea píxeles, hosting), qué tiene hoy la agencia, contacto con
   Cover Manager, acceso a Ágora, tráfico, y empezar ya con una revisión desde fuera con datos de prueba.

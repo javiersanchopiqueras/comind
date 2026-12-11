@@ -4,6 +4,8 @@ Lo más nuevo arriba.
 
 | Fecha | Decisión | Fuente |
 |---|---|---|
+| 11/12/2026 | La Baja: botones de contacto los añade Bernardo en la web (enlaces estándar); yo los marco después | Gmail 11/12 |
+| 11/12/2026 | La Baja: CAPI con Addingwell en plan gratuito, a nombre del cliente (soy partner de Stape, Usercentrics y Addingwell; elijo por plan gratuito). Pendiente confirmar volumen en GA4 | Gmail 11/12 |
 | 10/12/2026 | Acuerdo cerrado con Bernardo: si La Baja sale bien, 12 meses en que la analítica y la medición de los clientes de COMIND las llevo yo; renovación si los dos estamos contentos | Gmail 10/12 |
 | 10/12/2026 | Reuniones: vale mi calendario; Bernardo reserva un hueco libre, me invita o me lo dice por WhatsApp y lo cierro yo. Las reuniones cuentan dentro de las horas | Gmail 10/12 |
 | 10/12/2026 | La Baja: videollamada solo con el cliente; Blended sale el 31/12 y lo suyo se traspasa si aparece | Bernardo, Gmail 10/12 |
