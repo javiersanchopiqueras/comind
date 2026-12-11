@@ -68,7 +68,7 @@ Formulario de contacto: no tiene casilla de aceptación ni aviso de privacidad (
 revisar con quien lleve lo legal).
 
 Informe de la revisión (11/12), con estilo COMIND: https://claude.ai/artifact/QVk5aVBMB8iJz4iJcrQU1x
-(copia con logo y capturas en informe-revision-2026-12-11/). Privado, sin compartir aún.
+(copia con logo y capturas en informe-revision-2026-12-11/, con la versión PowerPoint para enviar). Privado, sin compartir aún.
 
 Hipótesis (sin confirmar): el GTM de la web es GTM-NGK54H7K; G-XLEEWYJWHE es dudoso (va dentro de ese GTM,
 pero puede ser de la agencia de enero-junio). Confirmar propietarios con Poncho el 16/12. Preguntar a Poncho de quién son GTM-NGK54H7K, las dos GA4 y la
