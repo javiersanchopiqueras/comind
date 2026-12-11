@@ -26,7 +26,7 @@ let s=pres.addSlide({masterName:'OSCURO',sectionTitle:'Portada'});
 s.addText('COMIND',{x:0.5,y:0.4,w:3,h:0.5,fontSize:22,bold:true,color:C.background1,margin:0,isTextBox:true});
 s.addImage({path:IMG+'logo-la-baja.png',x:5.6,y:1.25,w:3.9,h:3.9*430/677,rounding:false,objectName:'Logo La Baja'});
 s.addText('Punto de partida de la medición',{x:0.5,y:1.5,w:4.8,h:1.5,fontSize:34,bold:true,color:C.background1,margin:0,valign:'top',isTextBox:true});
-s.addText('La Baja Marisquería Mexicana\nRevisión desde fuera · 11/12/2026',{x:0.5,y:3.3,w:4.8,h:0.8,fontSize:15,color:C.accent5,margin:0,isTextBox:true});
+s.addText('La Baja Marisquería Mexicana\nPrimera visión para Bernardo · 11/12/2026\nRevisión rápida desde fuera, sin accesos todavía',{x:0.5,y:3.2,w:4.8,h:1.1,fontSize:15,color:C.accent5,margin:0,isTextBox:true});
 s.addNotes('Revisión hecha desde fuera, sin accesos, navegando la web, haciendo una reserva de prueba y enviando el formulario de contacto.');
 
 // 2 Conclusión + matriz
@@ -97,6 +97,7 @@ const need=['Con qué cuenta se crearon Tag Manager, las dos GA4 y Google Ads','
 const half=n=>n.map((t,i)=>({text:t,options:{bullet:{code:'25CF'},breakLine:i<n.length-1,paraSpaceAfter:8}}));
 s.addText(half(need.slice(0,4)),{x:0.5,y:1.75,w:4.3,h:3.2,fontSize:14,color:C.background1,valign:'top',margin:0,isTextBox:true});
 s.addText(half(need.slice(4)),{x:5.1,y:1.75,w:4.4,h:3.2,fontSize:14,color:C.background1,valign:'top',margin:0,isTextBox:true});
+s.addText('En la reunión lo presento, lo repasamos y vemos qué falta para dejarlo todo bien montado.',{x:0.5,y:4.55,w:9,h:0.4,fontSize:14,italic:true,color:C.accent2,margin:0,isTextBox:true});
 s.addText('COMIND · Tu Departamento de Marketing Externo',{x:0.5,y:5.1,w:9,h:0.3,fontSize:10,color:C.accent5,margin:0,isTextBox:true});
 
 (async()=>{await pres.writeFile({fileName:'La Baja - Punto de partida de la medicion.pptx'});await applyTheme('La Baja - Punto de partida de la medicion.pptx',THEME);console.log('ok');})();
