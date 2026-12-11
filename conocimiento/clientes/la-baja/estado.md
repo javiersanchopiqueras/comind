@@ -61,11 +61,14 @@ Formulario de contacto (/contacto/, 11/12): el envío no se mide en ningún siti
 form_start y page_view; Google Ads, page_view; Meta, PageView y un SubscribedButtonClick detectado
 automáticamente (no configurado). No estaba en el alcance acordado.
 
+Clics de contacto: no hay botón de WhatsApp ni enlace de cómo llegar; teléfono, email y dirección no son
+clicables. Para medirlos hay que añadirlos en la web (no estaba en el alcance): decírselo a Bernardo.
+
 Formulario de contacto: no tiene casilla de aceptación ni aviso de privacidad (fuera de medición; a
 revisar con quien lleve lo legal).
 
 Informe de la revisión (11/12), con estilo COMIND: https://claude.ai/artifact/QVk5aVBMB8iJz4iJcrQU1x
-(copia en informe-revision-2026-12-11.html). Privado, sin compartir aún.
+(copia con logo y capturas en informe-revision-2026-12-11/). Privado, sin compartir aún.
 
 Hipótesis (sin confirmar): el GTM de la web es GTM-NGK54H7K; G-XLEEWYJWHE es dudoso (va dentro de ese GTM,
 pero puede ser de la agencia de enero-junio). Confirmar propietarios con Poncho el 16/12. Preguntar a Poncho de quién son GTM-NGK54H7K, las dos GA4 y la
