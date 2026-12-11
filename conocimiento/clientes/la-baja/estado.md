@@ -62,6 +62,13 @@ Estimación interna (no enviada): revisión 1 h, implementación 2-3, Blended y 
   equivocado («La Baja · Medición: qué voy a hacer y qué necesito»).
 - 10/12: Bernardo responde punto por punto en ese hilo.
 - 10/12: le contesto en el hilo con el compromiso de alcance y la fecha.
+- 10/12 (noche): Bernardo responde a los 8 puntos. Tendré acceso a todo; la agencia actual lleva pocos
+  días y solo hace redes, no tiene nada. La duda es una agencia anterior (enero-junio). Píxeles y
+  conversiones nuevas los creo yo. Hosting: lo gestionan ellos. Cover Manager y Ágora: los pide al
+  cliente (Poncho, el dueño). Tráfico: lo vemos en GA4. Revisión desde fuera: adelante; avisa al cliente.
+- 11/12: invitación «COMIND x LA BAJA | Acceso a Cuentas», miércoles 16/12, 11:30-12:30, con Poncho
+  (ficha de Google, Meta, Google Ads, GA4/GTM/Search Console, WordPress/hosting/dominio, Cover Manager,
+  Ágora). Cuenta dentro de las 10 h.
 - 10/12: Bernardo acepta. Le mando 8 puntos: reuniones por mi calendario, reuniones dentro de las horas,
   accesos (Ads, Meta, GA4, GTM, quién crea píxeles, hosting), qué tiene hoy la agencia, contacto con
   Cover Manager, acceso a Ágora, tráfico, y empezar ya con una revisión desde fuera con datos de prueba.
