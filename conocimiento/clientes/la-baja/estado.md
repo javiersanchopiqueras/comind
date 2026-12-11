@@ -50,8 +50,12 @@ Estimación interna (no enviada): revisión 1 h, implementación 2-3, Blended y 
 | GTM-K5SP3SZ | Probablemente el módulo de reserva de Cover Manager (sin confirmar) | Carga G-8JEQGRT5G0 (GT-KVFVJGS) |
 | G-8JEQGRT5G0 | Módulo de reserva (1 de 2 páginas) | No envía hits |
 
-Pendiente: activar la depuración en covermanager.com, hacer la reserva de prueba y mirar el píxel de
-Meta (Tag Assistant no lo muestra). Preguntar a Poncho de quién son GTM-NGK54H7K, las dos GA4 y la
+Reserva de prueba (11/12) al completar en Cover Manager:
+- Google Ads AW-16801398129: dos hits «Conversion» (posible duplicado o dos acciones; mirar en Ads).
+- GA4 G-XLEEWYJWHE: solo page_view y user_engagement; la reserva no llega a GA4.
+- Meta: píxel 814326154178661 con PageView y Purchase (la reserva se marca como Purchase). Sin saber aún
+  si lo dispara la web o la integración de Cover Manager, ni si lleva valor.
+- Todo se dispara sin banner de consentimiento. Preguntar a Poncho de quién son GTM-NGK54H7K, las dos GA4 y la
 cuenta de Ads, y si GTM-K5SP3SZ es suyo o de Cover Manager.
 
 ## Accesos (lo que pedí y cómo está)
