@@ -59,7 +59,10 @@ Reserva de prueba (11/12) al completar en Cover Manager:
 
 Formulario de contacto (/contacto/, 11/12): el envío no se mide en ningún sitio. GA4 solo recoge scroll,
 form_start y page_view; Google Ads, page_view; Meta, PageView y un SubscribedButtonClick detectado
-automáticamente (no configurado). No estaba en el alcance acordado. Preguntar a Poncho de quién son GTM-NGK54H7K, las dos GA4 y la
+automáticamente (no configurado). No estaba en el alcance acordado.
+
+Hipótesis (sin confirmar): el GTM de la web es GTM-NGK54H7K; G-XLEEWYJWHE es dudoso (va dentro de ese GTM,
+pero puede ser de la agencia de enero-junio). Confirmar propietarios con Poncho el 16/12. Preguntar a Poncho de quién son GTM-NGK54H7K, las dos GA4 y la
 cuenta de Ads, y si GTM-K5SP3SZ es suyo o de Cover Manager.
 
 ## Accesos (lo que pedí y cómo está)
