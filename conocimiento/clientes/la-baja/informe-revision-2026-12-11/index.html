@@ -61,7 +61,7 @@ nav.links a:hover,nav.links a:focus-visible{color:var(--orange)}
     <div class="client"><img src="img/logo-la-baja.png" alt="Logo de La Baja Marisquería Mexicana"><span>La Baja Marisquería Mexicana<br>labajamarisqueriamexicana.com</span></div>
     <h1>La reserva ya llega a Google Ads y a Meta, pero GA4 no la ve y no hay consentimiento</h1>
     <p class="lead">Revisión hecha desde fuera, sin accesos: navegando la web, haciendo una reserva de prueba en Cover Manager y enviando el formulario de contacto, con las herramientas de depuración de Google y Meta.</p>
-    <p>El punto de partida es mejor de lo esperado: hay etiquetas instaladas y la reserva ya cuenta como conversión. Falta ordenarlo, completar GA4 y ponerlo todo bajo consentimiento.</p>
+    <p>El punto de partida es mejor de lo esperado: hay etiquetas instaladas, la reserva ya cuenta como conversión y termina en una página de gracias de la propia web, lo que facilita medirla bien. Falta ordenarlo, completar GA4 y ponerlo todo bajo consentimiento.</p>
   </div>
   <div>
     <div class="scroll"><table class="matrix stack">
@@ -152,14 +152,14 @@ document.getElementById('mx').innerHTML=mx.map(r=>`<tr>${r.map(c=>`<td>${c}</td>
 const found=[
  ["En la web","Un Google Tag Manager con Google Ads y una GA4. Es lo que envía los datos hoy.","","GTM-NGK54H7K · AW-16801398129 · G-XLEEWYJWHE"],
  ["En el módulo de reserva","Un segundo Tag Manager con otra GA4, que no envía datos.","Hipótesis: es el de Cover Manager o uno antiguo del cliente","GTM-K5SP3SZ · G-8JEQGRT5G0"],
- ["Meta","Píxel activo en la web. Al reservar envía «Purchase».","Hipótesis: lo dispara la integración de Cover Manager","Píxel 814326154178661"],
+ ["Meta","Píxel activo en la web. Al reservar, la web envía «Purchase» desde su página de gracias, configurado a mano y sin valor.","","Píxel 814326154178661 · /gracias-por-reservar/"],
  ["Propiedad","Sin acceso todavía, no se sabe con qué cuenta se crearon el Tag Manager, las GA4 y Google Ads.","Puede venir de la agencia de enero a junio",""]
 ];
 document.getElementById('found').innerHTML=found.map(f=>`<div class="card">${f[2]?`<span class="hyp">${f[2]}</span>`:''}<h3>${f[0]}</h3><p>${f[1]}</p>${f[3]?`<p class="ids">${f[3]}</p>`:''}</div>`).join('');
 
 const review=[
  ["Dos conversiones por reserva en Google Ads","Cada reserva envía dos conversiones. Puede ser una duplicada, que inflaría los resultados, o dos acciones distintas. Se confirma dentro de la cuenta."],
- ["La reserva cuenta como compra en Meta","Meta la recibe como «Purchase». Si va sin valor, conviene registrarla como reserva para que Meta optimice con la señal correcta."],
+ ["La reserva cuenta como compra en Meta","La página de gracias de la web envía «Purchase» sin valor ni moneda. Conviene registrarla como reserva para que Meta optimice con la señal correcta. Como depende de que cargue esa página, también conviene evitar que cuente dos veces si se recarga."],
  ["Todo se dispara sin consentimiento","No hay banner de cookies: las etiquetas cargan sin permiso del usuario. Se resuelve con el banner y Consent Mode v2."],
  ["No hay clics de contacto que medir","La web no tiene botón de WhatsApp ni enlace de cómo llegar, y el teléfono, el email y la dirección no se pueden pulsar. Para medir esos contactos, antes hay que añadirlos en la web."],
  ["Formulario sin aviso de privacidad","Fuera de la medición: al enviar el formulario no aparece la casilla de aceptación ni el aviso de privacidad. Conviene revisarlo con quien lleve la parte legal."]
@@ -184,6 +184,7 @@ const shots=[
  ["03-ga4-modulo-reserva.png","La segunda GA4 no envía nada","Está en el módulo de reserva, cargada por el segundo Tag Manager.",""],
  ["04-reserva-ads.png","Al reservar: dos conversiones en Google Ads","La GA4 solo recoge la visita y la interacción, no la reserva.",""],
  ["05-reserva-meta.png","Al reservar: «Purchase» en Meta","El píxel registra la reserva como compra.","narrow"],
+ ["08-purchase-detalle.png","Detalle del «Purchase»","Se dispara en /gracias-por-reservar/ de la web, configurado a mano, sin valor ni moneda.","narrow"],
  ["07-formulario-ga4-ads.png","Formulario de contacto en Google","GA4 recoge el inicio del formulario; el envío no se registra en ninguna herramienta.",""],
  ["06-formulario-meta.png","Formulario de contacto en Meta","Solo un clic detectado automáticamente por Meta, no un contacto.",""]
 ];

@@ -53,8 +53,8 @@ Estimación interna (no enviada): revisión 1 h, implementación 2-3, Blended y 
 Reserva de prueba (11/12; la liberación ya la gestioné yo) al completar en Cover Manager:
 - Google Ads AW-16801398129: dos hits «Conversion» (posible duplicado o dos acciones; mirar en Ads).
 - GA4 G-XLEEWYJWHE: solo page_view y user_engagement; la reserva no llega a GA4.
-- Meta: píxel 814326154178661 con PageView y Purchase (la reserva se marca como Purchase). Sin saber aún
-  si lo dispara la web o la integración de Cover Manager, ni si lleva valor.
+- Meta: píxel 814326154178661 con PageView y Purchase. El Purchase lo dispara la web en
+  /gracias-por-reservar/ (configurado a mano, parámetro cs_est=true), sin valor ni moneda.
 - Todo se dispara sin banner de consentimiento.
 
 Formulario de contacto (/contacto/, 11/12): el envío no se mide en ningún sitio. GA4 solo recoge scroll,
