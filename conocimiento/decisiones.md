@@ -4,6 +4,7 @@ Lo más nuevo arriba.
 
 | Fecha | Decisión | Fuente |
 |---|---|---|
+| 16/12/2026 | La Baja: cookies con CookieYes plan gratuito (Basic 9 €/mes si se pasa de 5.000 páginas vistas); Complianz descartado. CAPI con Addingwell gratis. Ágora, después de los 9 puntos y según horas | Javi, email a Bernardo 16/12 |
 | 11/12/2026 | La Baja: botones de contacto los añade Bernardo en la web (enlaces estándar); yo los marco después | Gmail 11/12 |
 | 11/12/2026 | La Baja: CAPI con Addingwell en plan gratuito, a nombre del cliente (soy partner de Stape, Usercentrics y Addingwell; elijo por plan gratuito). Pendiente confirmar volumen en GA4 | Gmail 11/12 |
 | 10/12/2026 | Acuerdo cerrado con Bernardo: si La Baja sale bien, 12 meses en que la analítica y la medición de los clientes de COMIND las llevo yo; renovación si los dos estamos contentos | Gmail 10/12 |

@@ -58,6 +58,14 @@ Poncho mantiene la titularidad de todo; Bernardo y yo, permisos operativos.
 - Contrato COMIND-Poncho entre hoy y mañana; primer mes se factura en enero. Bernardo quiere avanzar el diagnóstico antes de agendar la siguiente sesión (intenta antes de Navidad). Vacaciones de Bernardo aprox. 30/12-3/1.
 - Quedé en escribir a Bernardo después para coordinarnos (min. 59:22).
 
+## Siguientes pasos enviados a Bernardo (16/12, email «Comind / La Baja · Siguientes pasos»)
+
+Reparto en 10 puntos. Lo mío: GTM nuevo (antes de cambiarlo en la web, replico lo que mide el antiguo), GA4, conversiones de Ads y Meta (le pido reconfirmar que las creo yo, como dijo el 10/12), CAPI con Addingwell gratis (100.000 peticiones/mes; La Baja ~3.000) a nombre del cliente, Cover Manager (lo más crítico).
+Le pregunto: quién crea Search Console (validación con fichero en el servidor), quién hace los cambios de web que no son los botones (los botones, él), y quién pide a Poncho el registro en CookieYes y Addingwell (propongo escribirle yo con Bernardo en copia).
+Cookies: CookieYes gratis (5.000 páginas vistas/mes; La Baja 971-1.153 en sep.-nov. y 19 páginas); si se pasa, Basic 9 € + IVA/mes (90 €/año anual). En el gratis, al llegar al límite el banner deja de salir. Complianz descartado (no me gusta).
+Ágora: cuando los 9 puntos funcionen y se vea la carga de horas. Contrato y factura fuera (ya pactado).
+Javi le avisa por WhatsApp.
+
 ## Revisión desde fuera (11/12, Tag Assistant)
 
 | Etiqueta | Dónde | Qué se ve |
