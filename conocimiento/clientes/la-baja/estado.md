@@ -40,6 +40,20 @@ Manager, servidor contratado u OK para contratarlo a su nombre). Si veo algo rar
 Estimación interna (no enviada): revisión 1 h, implementación 2-3, Blended y accesos 1-2, Cover Manager
 1,5-2, CAPI 2-3 → 7,5-11 h.
 
+## Reunión de accesos (16/12, Fireflies 01M9TJCBQ7J7YCHWWD440VGK5E)
+
+Poncho mantiene la titularidad de todo; Bernardo y yo, permisos operativos.
+- Google Business Profile: propietario principal Víctor Ruiz Carmona (pendiente de regularizar). Poncho nos añade como gestores.
+- GA4: Poncho nos añade como editores y quita a Ana García. Acción mía según el acta: «crear propiedad de GA4» (a confirmar: ya existe G-XLEEWYJWHE).
+- GTM: el contenedor al que tiene acceso Poncho está vacío. Invitación con permiso de publicación enviada. OJO: la web carga GTM-NGK54H7K con Ads y GA4, así que el contenedor vacío no es el de la web, o no se ve todo.
+- Google Ads: bloqueado por recuperación de cuenta (passkey). Hay un usuario desconocido «F. Sánchez». Pendiente.
+- WordPress: acceso admin. Hosting en SiteGround: acceso para el subdominio de la CAPI.
+- Meta: invitación de administrador aceptada (Bernardo y yo). No borrar usuarios hasta validar accesos.
+- Cover Manager: paquete estándar. Bernardo pregunta a su ejecutiva si permite GTM y me pone en copia.
+- Ágora: perfil «Consulta» con permisos limitados para Bernardo; él confirma acceso para externos.
+- Cookies: vía legal confirmada por Poncho. Yo elijo herramienta (básica o avanzada) y le paso el registro.
+- Contrato COMIND-Poncho entre hoy y mañana; primer mes se factura en enero. Vacaciones aprox. 30/12-3/1.
+
 ## Revisión desde fuera (11/12, Tag Assistant)
 
 | Etiqueta | Dónde | Qué se ve |
