@@ -1,4 +1,4 @@
-# Estado · a 10/12/2026
+# Estado · a 16/12/2026
 
 Índice corto: se lee al arrancar y se reescribe. El detalle, en la carpeta de cada cliente.
 
@@ -19,7 +19,8 @@
 - [La Baja](clientes/la-baja/estado.md) (marisquería mexicana, barrio de Salamanca, Madrid): setup de
   medición a 400 € + IVA, hasta 10 h. Bernardo contestó el 10/12 al plan: acepta todo y añade cosas.
   Bernardo acepta el compromiso (10/12). Videollamada solo con el cliente, sin
-  Blended, que sale el 31/12. Le mandé el 10/12 lo que necesito (8 puntos). Espero sus respuestas y accesos.
+  Blended, que sale el 31/12. 16/12: reunión de accesos con Poncho. Tengo WordPress, SiteGround, Meta,
+  GA4 y GTM; falta Google Ads (recuperación de passkey) y Cover Manager. Ya puedo empezar la medición.
 
 ## restauWant
 

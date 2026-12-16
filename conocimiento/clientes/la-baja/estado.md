@@ -44,15 +44,18 @@ Estimación interna (no enviada): revisión 1 h, implementación 2-3, Blended y 
 
 Poncho mantiene la titularidad de todo; Bernardo y yo, permisos operativos.
 - Google Business Profile: propietario principal Víctor Ruiz Carmona (pendiente de regularizar). Poncho nos añade como gestores.
-- GA4: Poncho nos añade como editores y quita a Ana García. Acción mía según el acta: «crear propiedad de GA4» (a confirmar: ya existe G-XLEEWYJWHE).
+- GA4: Poncho nos añade como editores y quita a Ana García (aviso de acceso recibido el 16/12).
+- Search Console: no existe. La creamos nosotros y le damos a Poncho el permiso de propietario (min. 19:13-20:12). El «crear propiedad de GA4» del resumen de Fireflies es en realidad esto: GA4 ya existe.
 - GTM: tengo acceso (16/12) a la cuenta «La Baja Marisqueria Mexicana» (6260276072), con un único contenedor GTM-PMBTGC98 (creado en dic. 2024), vacío y NO instalado en la web. La web carga GTM-NGK54H7K, que no está en esa cuenta: es de otra persona. Plan: montar todo en GTM-PMBTGC98 y, ya probado, cambiar el snippet en WordPress (al quitar NGK54H7K se van la conversión de Ads y la GA4 que dispara).
-- Google Ads: bloqueado por recuperación de cuenta (passkey). Hay un usuario desconocido «F. Sánchez». Pendiente.
+- Google Ads: Poncho nos invitó con acceso estándar, pero le pide llave de acceso (passkey); Google le manda el enlace de recuperación en 6 horas. El usuario «F.» (está en México) creó la cuenta, invitó a Poncho y entró hace dos días: no quitarlo por ahora. Bernardo cierra con Poncho el último paso mañana o pasado (10 min).
 - WordPress: acceso admin. Hosting en SiteGround: acceso para el subdominio de la CAPI.
-- Meta: invitación de administrador aceptada (Bernardo y yo). No borrar usuarios hasta validar accesos.
-- Cover Manager: paquete estándar. Bernardo pregunta a su ejecutiva si permite GTM y me pone en copia.
+- Meta: yo entro como administrador (a mi Gmail); Poncho tenía que repetirlo con Bernardo. Dos personas entraron hoy en la cuenta: no borrar usuarios hasta validar accesos.
+- Reparto (recap mío, min. 57:02): yo reviso sobre todo las cuentas publicitarias; Bernardo, la página.
+- Cover Manager: paquete estándar. Bernardo pregunta a su ejecutiva si permite GTM y me pone en copia. Pedí también que Poncho nos pase usuario y contraseña de Cover Manager.
 - Ágora: perfil «Consulta» con permisos limitados para Bernardo; él confirma acceso para externos.
 - Cookies: vía legal confirmada por Poncho. Yo elijo herramienta (básica o avanzada) y le paso el registro.
-- Contrato COMIND-Poncho entre hoy y mañana; primer mes se factura en enero. Vacaciones aprox. 30/12-3/1.
+- Contrato COMIND-Poncho entre hoy y mañana; primer mes se factura en enero. Bernardo quiere avanzar el diagnóstico antes de agendar la siguiente sesión (intenta antes de Navidad). Vacaciones de Bernardo aprox. 30/12-3/1.
+- Quedé en escribir a Bernardo después para coordinarnos (min. 59:22).
 
 ## Revisión desde fuera (11/12, Tag Assistant)
 
