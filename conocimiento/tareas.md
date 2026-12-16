@@ -7,7 +7,7 @@
 | con acceso a GA4 | La Baja: mirar el «Event count» de 30 días (+10-20 %) para confirmar que Addingwell gratis (100.000/mes) basta | Gmail 11/12 |
 | cuando Bernardo los ponga | La Baja: marcar clics en llamar, WhatsApp y cómo llegar | Gmail 11/12 |
 | ya | La Baja: aceptar invitaciones (GA4, GTM, Business Profile) | Reunión 16/12 |
-| ya | La Baja: comprobar a qué contenedor GTM tengo acceso frente a GTM-NGK54H7K de la web, y qué GA4 es la de Poncho antes de crear nada nuevo | Reunión 16/12 |
+| ya | La Baja: ver en WordPress cómo se carga GTM-NGK54H7K (plugin o tema) y comprobar qué GA4 es la de Poncho antes de crear nada nuevo | Reunión 16/12 |
 | ya | La Baja: revisar WordPress y SiteGround (subdominio de la CAPI) | Reunión 16/12 |
 | ya | La Baja: revisar usuarios y cuenta publicitaria de Meta | Reunión 16/12 |
 | ya | La Baja: elegir herramienta de cookies y pasar a Poncho el registro | Reunión 16/12 |

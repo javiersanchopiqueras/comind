@@ -45,7 +45,7 @@ Estimación interna (no enviada): revisión 1 h, implementación 2-3, Blended y 
 Poncho mantiene la titularidad de todo; Bernardo y yo, permisos operativos.
 - Google Business Profile: propietario principal Víctor Ruiz Carmona (pendiente de regularizar). Poncho nos añade como gestores.
 - GA4: Poncho nos añade como editores y quita a Ana García. Acción mía según el acta: «crear propiedad de GA4» (a confirmar: ya existe G-XLEEWYJWHE).
-- GTM: el contenedor al que tiene acceso Poncho está vacío. Invitación con permiso de publicación enviada. OJO: la web carga GTM-NGK54H7K con Ads y GA4, así que el contenedor vacío no es el de la web, o no se ve todo.
+- GTM: tengo acceso (16/12) a la cuenta «La Baja Marisqueria Mexicana» (6260276072), con un único contenedor GTM-PMBTGC98 (creado en dic. 2024), vacío y NO instalado en la web. La web carga GTM-NGK54H7K, que no está en esa cuenta: es de otra persona. Plan: montar todo en GTM-PMBTGC98 y, ya probado, cambiar el snippet en WordPress (al quitar NGK54H7K se van la conversión de Ads y la GA4 que dispara).
 - Google Ads: bloqueado por recuperación de cuenta (passkey). Hay un usuario desconocido «F. Sánchez». Pendiente.
 - WordPress: acceso admin. Hosting en SiteGround: acceso para el subdominio de la CAPI.
 - Meta: invitación de administrador aceptada (Bernardo y yo). No borrar usuarios hasta validar accesos.
