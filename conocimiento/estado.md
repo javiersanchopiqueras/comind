@@ -23,8 +23,9 @@
   GA4 y GTM; falta Google Ads (recuperación de passkey) y Cover Manager. 16/12 (tarde): Bernardo aprueba
   los 10 puntos de «Siguientes pasos»; Search Console y los cambios en la web, botones incluidos, los hago yo.
   **Lista de tareas en orden, con pasos, en [tareas.md](tareas.md)**: al decir «vamos con La Baja» se
-  empieza por la primera no hecha. 17/12: Cover Manager nos manda a Hospitality@covermanager.com
-  (gestor de la cuenta) para lo de GTM en el módulo y el posible extra; email en borrador.
+  empieza por la primera no hecha. 17/12: email enviado a Hospitality@covermanager.com (gestor de
+  la cuenta de Cover Manager) por acceso y GTM en el módulo. WhatsApp fuera por ahora. Bernardo ve Google
+  Ads con Poncho a las 17 h; luego toca sacar el histórico de Ads.
 
 ## restauWant
 

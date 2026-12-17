@@ -92,7 +92,19 @@ Bernardo abrió un grupo con Alejandra (Cover Manager) y le preguntó si con el 
 mi GTM en el módulo de reservas sin pagar extra. Respuesta (13:26): esas dudas van a **Hospitality**, el
 gestor directo de la cuenta, que es con quien se negocia un posible extra; mandar email a
 Hospitality@covermanager.com pidiendo la información. Fuente: captura del grupo que me pasó Javi.
-Borrador del email preparado el 17/12 (no enviado).
+Email enviado el 17/12 (14:45 aprox., hora de Madrid) a Hospitality@covermanager.com, Bernardo en copia,
+asunto «Comind / La Baja Marisquería Mexicana · Cover Manager»: pido usuario de acceso y si con el paquete
+Standard puedo meter GTM en el módulo de reservas, y si no, qué coste tendría. Pendiente de respuesta.
+
+## WhatsApp con Bernardo (17/12, 13:41-13:56)
+
+- Cover Manager: «adelante» a que escriba yo a Hospitality y le copie.
+- WordPress con Claude Code: OK, siempre que no se comparta la info para «mejorar el modelo de Anthropic».
+- WhatsApp: Poncho dice que se podría si se automatiza; ahora no tiene forma de atenderlo. Bernardo:
+  por ahora no se mete.
+- Google Ads: Bernardo pasa un gráfico de ventas mensuales (crecimiento en 2026 concentrado en el primer
+  semestre) y pide intentar sacar el histórico de Ads: cree que la pauta explica esa mejora. Yo: primero
+  el acceso. Bernardo tiene llamada con Poncho a las 17 h.
 
 ## Horas (máx. 10 h)
 

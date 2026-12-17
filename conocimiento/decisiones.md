@@ -4,6 +4,7 @@ Lo más nuevo arriba.
 
 | Fecha | Decisión | Fuente |
 |---|---|---|
+| 17/12/2026 | La Baja: WhatsApp no se mete por ahora (Poncho no puede atenderlo salvo automatizarlo). OK de Bernardo a conectar el WordPress a Claude Code, siempre que no se comparta la info para mejorar el modelo de Anthropic. Prioridad en Google Ads: primero el acceso y luego el histórico (Bernardo cree que la pauta explica la mejora de ventas del primer semestre de 2026). Cover Manager: escribo yo a Hospitality con Bernardo en copia | WhatsApp con Bernardo 17/12 |
 | 16/12/2026 | La Baja (respuesta de Bernardo a «Siguientes pasos»): Search Console la hago yo. Cambios en la web, botones incluidos, los hago yo y se van viendo las horas. WhatsApp solo si Poncho quiere y puede contestar. CookieYes gratis aprobado. GTM nuevo, GA4 y CAPI con Addingwell, OK. Conversiones de Ads y Meta las creo yo; Carles (Mister Ads) gestiona las campañas sobre ellas sin crear otras. Ágora, después. El email a Poncho (CookieYes, Addingwell, WhatsApp) lo mando yo con Bernardo en copia | Bernardo, Gmail 16/12 19:34 |
 | 16/12/2026 | La Baja: cookies con CookieYes plan gratuito (Basic 9 €/mes si se pasa de 5.000 páginas vistas); Complianz descartado. CAPI con Addingwell gratis. Ágora, después de los 9 puntos y según horas | Javi, email a Bernardo 16/12 |
 | 11/12/2026 | La Baja: botones de contacto los añade Bernardo en la web (enlaces estándar); yo los marco después. *Sustituida el 16/12: los hago yo* | Gmail 11/12 |

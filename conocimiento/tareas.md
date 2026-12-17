@@ -23,16 +23,16 @@ tarea en la tabla de horas de `clientes/la-baja/estado.md`.
 | 5 | Meta: revisar usuarios y cuenta publicitaria, y crear la conversión de reserva | Javi | Nada (no borrar a nadie) | Pendiente |
 | 6 | GTM nuevo (GTM-PMBTGC98): replicar lo antiguo + GA4 + Meta + Consent Mode v2 | Javi | 2, 4, 5 | Pendiente |
 | 7 | Botones de llamar y cómo llegar en la web | Javi | Nada | Pendiente |
-| 8 | Botón de WhatsApp | Javi | Respuesta de Poncho (tarea 1) | Bloqueada |
+| 8 | Botón de WhatsApp | — | Poncho no puede atenderlo (salvo automatizarlo). Bernardo: por ahora no se mete | Descartada por ahora |
 | 9 | CookieYes: instalar banner y conectarlo a Consent Mode v2 | Javi | Poncho se registra y da acceso (tarea 1) | Bloqueada |
-| 10 | Google Ads: acceso, revisar doble conversión y crear conversiones | Javi | Bernardo con Poncho recupera el acceso (17/12) | Bloqueada |
-| 11 | Cover Manager: email a Hospitality (acceso y GTM en el módulo con el paquete Standard) y, con respuesta, medir la reserva | Javi | Email: nada. Medición: respuesta de Hospitality y acceso | Pendiente (email en borrador 17/12) |
+| 10 | Google Ads: acceso, sacar el histórico, revisar doble conversión y crear conversiones | Javi | Bernardo con Poncho recupera el acceso (llamada 17/12, 17 h) | Bloqueada |
+| 11 | Cover Manager: email a Hospitality (acceso y GTM en el módulo con el paquete Standard) y, con respuesta, medir la reserva | Javi | Respuesta de Hospitality y acceso | Bloqueada (email enviado 17/12) |
 | 12 | Meta CAPI con Addingwell (GTM server-side) | Javi | Poncho se registra en Addingwell (tarea 1) | Bloqueada |
 | 13 | Publicar el GTM nuevo en la web y quitar GTM-NGK54H7K | Javi | 6 a 12 probadas | Bloqueada |
 | 14 | Avisar a Bernardo y a Carles (Mister Ads) de las conversiones listas | Javi | 10, 13 | Bloqueada |
 | 15 | Ágora (venta) | Javi | 1 a 14 funcionando y horas que sobren | Más adelante |
 
-Lo que hace Bernardo (no son tareas mías; solo seguimiento): Google Ads con Poncho (17/12, temprano),
+Lo que hace Bernardo (no son tareas mías; solo seguimiento): Google Ads con Poncho (llamada 17/12, 17 h),
 seguimiento a Poncho de mi email. Cover Manager: el 17/12 abrió un grupo de WhatsApp con Alejandra
 (Cover Manager) y ella nos manda a Hospitality (ver tarea 11).
 
@@ -40,10 +40,10 @@ seguimiento a Poncho de mi email. Cover Manager: el 17/12 abrió un grupo de Wha
 
 **1. Email a Poncho** (Bernardo lo aprueba: «tú manda el mail y me copias»)
 1. Buscar el email de Poncho en Gmail (invitaciones de accesos del 16/12). Si no aparece, pedírselo a Bernardo.
-2. Redactar el borrador (asunto «Comind / La Baja», Bernardo en copia) con tres cosas:
+2. Redactar el borrador (asunto «Comind / La Baja», Bernardo en copia) con dos cosas:
    a) registrarse gratis en CookieYes (https://www.cookieyes.com/) y darme acceso;
    b) registrarse gratis en Addingwell (https://www.addingwell.com/) y darme acceso;
-   c) WhatsApp: ¿quiere y puede contestar por WhatsApp? Si no, no se pone el botón.
+   (WhatsApp ya no va: Poncho le dijo a Bernardo que no puede atenderlo; por ahora no se mete.)
 3. Enseñárselo a Javi. Solo se envía con su «envíalo» sobre el texto final.
 4. Apuntar en el repo que está enviado.
 
@@ -95,23 +95,27 @@ seguimiento a Poncho de mi email. Cover Manager: el 17/12 abrió un grupo de Wha
 6. Probar en modo vista previa sin publicar. No se publica en la web hasta la tarea 13.
 
 **7. Botones de llamar y cómo llegar** (Bernardo: «Mejor hazlos tú, incluidos los botones»)
+0. Opcional: conectar WordPress a Claude Code (Bernardo da el OK, siempre que no se comparta la info
+   para mejorar el modelo de Anthropic: comprobar antes que esa opción está desactivada).
 1. Entrar en https://www.labajamarisqueriamexicana.com/wp-admin/
 2. Hacer clicables el teléfono (`tel:`) y la dirección (enlace de Google Maps) donde aparezcan.
 3. Comprobar en móvil y escritorio. Apuntar el tiempo (cuenta en las 10 h).
 
-**8. Botón de WhatsApp**: solo si Poncho dice que sí (tarea 1). Enlace `https://wa.me/<número>`.
+**8. Botón de WhatsApp**: descartado por ahora (17/12). Solo volvería si Poncho lo automatiza.
 
 **9. CookieYes**: cuando Poncho dé acceso. Instalar en WordPress, conectar a Consent Mode v2 y GTM,
 categorías de cookies y textos legales. Plan gratuito.
 
-**10. Google Ads**: cuando Poncho recupere el acceso. Entrar en https://ads.google.com/, revisar por qué
+**10. Google Ads**: cuando Poncho recupere el acceso. Entrar en https://ads.google.com/. Primero sacar el
+histórico de campañas y gasto (sobre todo enero-junio de 2026): Bernardo cree que la pauta explica la
+mejora de ventas del primer semestre. Después revisar por qué
 la reserva da dos «Conversion» (AW-16801398129), crear las conversiones (las creo yo, confirmado) y
 no quitar al usuario «F.». Carles (Mister Ads) gestiona las campañas sobre mis conversiones, sin crear otras.
 
 **11. Cover Manager** (lo más crítico)
-1. Email a Hospitality@covermanager.com (gestor directo de la cuenta), Bernardo en copia: pedir acceso
-   de usuario y si con el paquete Standard se puede meter GTM en el módulo de reservas y con qué coste.
-   Borrador preparado el 17/12; solo se envía con el «envíalo» de Javi.
+1. ✅ Email a Hospitality@covermanager.com (gestor directo de la cuenta), Bernardo en copia: acceso de
+   usuario y si con el paquete Standard se puede meter GTM en el módulo de reservas y con qué coste.
+   Enviado el 17/12 (14:45 aprox., hora de Madrid) con el OK de Javi.
 2. Esperar respuesta. Si hay coste extra, lo negocia Comind con Hospitality: avisar a Bernardo antes de aceptar nada.
 3. Con acceso: ver cómo meter GTM-PMBTGC98 en el módulo sin romper nada.
 4. Medir la reserva confirmada y que llegue a GA4, Google Ads y Meta (y luego CAPI).
