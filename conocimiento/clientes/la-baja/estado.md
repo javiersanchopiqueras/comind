@@ -66,6 +66,33 @@ Cookies: CookieYes gratis (5.000 páginas vistas/mes; La Baja 971-1.153 en sep.-
 Ágora: cuando los 9 puntos funcionen y se vea la carga de horas. Contrato y factura fuera (ya pactado).
 Javi le avisa por WhatsApp.
 
+## Respuesta de Bernardo a «Siguientes pasos» (16/12, 19:34 hora de Madrid, Gmail)
+
+Verificada en el hilo «Comind / La Baja · Siguientes pasos». Punto por punto:
+1. Google Ads: lo ve él con Poncho el 17/12 temprano.
+2. Search Console: «Tú, adelante» (la hago yo).
+3. CookieYes plan gratuito: aprobado.
+4. GTM nuevo, replicando antes lo del antiguo: de acuerdo.
+5. GA4: de acuerdo.
+6. Cambios en la web: «Mejor hazlos tú, por favor, incluidos los botones, y vamos viendo lo de las horas».
+   WhatsApp: antes hay que verlo con Poncho; si no quiere o no puede contestar, no se activa. Va en el email a Poncho.
+7. Conversiones de Ads y Meta: las creo yo. Carles (Mister Ads), recomendación mía, hará la gestión y
+   monta las campañas sobre mis conversiones, sin crear otras.
+8. CAPI con Addingwell a nombre del cliente: de acuerdo.
+9. Cover Manager: el 17/12 temprano lo ve con la ejecutiva y me avisa.
+10. Ágora, después: de acuerdo.
+Email a Poncho (CookieYes, Addingwell, WhatsApp): lo mando yo con Bernardo en copia; él hace el seguimiento.
+Lo suyo: Google Ads con Poncho, ejecutiva y accesos de Cover Manager, seguimiento de mi email a Poncho.
+
+Tareas en orden y con pasos: [tareas.md](../../tareas.md).
+
+## Horas (máx. 10 h)
+
+| Fecha | Qué | Horas |
+|---|---|---|
+| 16/12 | Reunión de accesos con Poncho (11:30-12:30) | 1 |
+| | Resto: sin apuntar aún (revisión 11/12, emails) | ? |
+
 ## Revisión desde fuera (11/12, Tag Assistant)
 
 | Etiqueta | Dónde | Qué se ve |
@@ -105,7 +132,7 @@ cuenta de Ads, y si GTM-K5SP3SZ es suyo o de Cover Manager.
 | Qué | Estado |
 |---|---|
 | Admin de GA4, GTM, Google Ads y Meta Business | Irán a javier@comind.es, que crea Bernardo |
-| WordPress | Lo ve con el cliente |
+| WordPress | Acceso admin (16/12) |
 | Cover Manager: paquete, API, GTM/GCLID/UTM en el widget | Lo investiga Bernardo |
 | Ágora: cómo se asocia reserva y ticket | Lo investiga Bernardo |
 | Blended: qué cuentas son de quién y traspaso | Videollamada solo con el cliente, sin Blended. Blended sale el 31/12; si aparece algo suyo, se traspasa |

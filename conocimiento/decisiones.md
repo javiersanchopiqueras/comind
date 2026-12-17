@@ -4,8 +4,9 @@ Lo más nuevo arriba.
 
 | Fecha | Decisión | Fuente |
 |---|---|---|
+| 16/12/2026 | La Baja (respuesta de Bernardo a «Siguientes pasos»): Search Console la hago yo. Cambios en la web, botones incluidos, los hago yo y se van viendo las horas. WhatsApp solo si Poncho quiere y puede contestar. CookieYes gratis aprobado. GTM nuevo, GA4 y CAPI con Addingwell, OK. Conversiones de Ads y Meta las creo yo; Carles (Mister Ads) gestiona las campañas sobre ellas sin crear otras. Ágora, después. El email a Poncho (CookieYes, Addingwell, WhatsApp) lo mando yo con Bernardo en copia | Bernardo, Gmail 16/12 19:34 |
 | 16/12/2026 | La Baja: cookies con CookieYes plan gratuito (Basic 9 €/mes si se pasa de 5.000 páginas vistas); Complianz descartado. CAPI con Addingwell gratis. Ágora, después de los 9 puntos y según horas | Javi, email a Bernardo 16/12 |
-| 11/12/2026 | La Baja: botones de contacto los añade Bernardo en la web (enlaces estándar); yo los marco después | Gmail 11/12 |
+| 11/12/2026 | La Baja: botones de contacto los añade Bernardo en la web (enlaces estándar); yo los marco después. *Sustituida el 16/12: los hago yo* | Gmail 11/12 |
 | 11/12/2026 | La Baja: CAPI con Addingwell en plan gratuito, a nombre del cliente (soy partner de Stape, Usercentrics y Addingwell; elijo por plan gratuito). Pendiente confirmar volumen en GA4 | Gmail 11/12 |
 | 10/12/2026 | Acuerdo cerrado con Bernardo: si La Baja sale bien, 12 meses en que la analítica y la medición de los clientes de COMIND las llevo yo; renovación si los dos estamos contentos | Gmail 10/12 |
 | 10/12/2026 | Reuniones: vale mi calendario; Bernardo reserva un hueco libre, me invita o me lo dice por WhatsApp y lo cierro yo. Las reuniones cuentan dentro de las horas | Gmail 10/12 |

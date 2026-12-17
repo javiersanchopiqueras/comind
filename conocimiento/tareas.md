@@ -1,20 +1,128 @@
 # Tareas
 
+## La Baja · lista para «vamos con La Baja» (a 17/12/2026)
+
+Cómo se usa: cuando Javi diga «vamos con La Baja», se le da **la primera tarea no hecha y su primer
+paso**, y se para hasta que confirme. Al confirmar, siguiente paso. Al acabar una tarea, se marca ✅ aquí,
+se apunta en `clientes/la-baja/estado.md` y se sube al repo.
+
+Base: email «Comind / La Baja · Siguientes pasos» (mío, 16/12 17:27) y respuesta de Bernardo (16/12 19:34,
+hora de Madrid), verificada en Gmail. Bernardo lo aprueba todo. Ver `decisiones.md` (17/12).
+
+Horas: 10 h en total (400 € + IVA). Bernardo: «vamos viendo lo de las horas». Apuntar el tiempo de cada
+tarea en la tabla de horas de `clientes/la-baja/estado.md`.
+
+### Orden
+
+| # | Tarea | Quién | Depende de / bloqueo | Estado |
+|---|---|---|---|---|
+| 1 | Email a Poncho (Bernardo en copia): CookieYes, Addingwell y WhatsApp | Javi | Email de Poncho (no está en el repo) | Pendiente |
+| 2 | Ver cómo se carga GTM-NGK54H7K y hacer inventario de lo que mide | Javi | Nada | Pendiente |
+| 3 | Search Console: crear, validar con fichero y dar propietario a Poncho | Javi | Nada | Pendiente |
+| 4 | GA4: revisar propiedad, volumen de eventos y configurar | Javi | Nada | Pendiente |
+| 5 | Meta: revisar usuarios y cuenta publicitaria, y crear la conversión de reserva | Javi | Nada (no borrar a nadie) | Pendiente |
+| 6 | GTM nuevo (GTM-PMBTGC98): replicar lo antiguo + GA4 + Meta + Consent Mode v2 | Javi | 2, 4, 5 | Pendiente |
+| 7 | Botones de llamar y cómo llegar en la web | Javi | Nada | Pendiente |
+| 8 | Botón de WhatsApp | Javi | Respuesta de Poncho (tarea 1) | Bloqueada |
+| 9 | CookieYes: instalar banner y conectarlo a Consent Mode v2 | Javi | Poncho se registra y da acceso (tarea 1) | Bloqueada |
+| 10 | Google Ads: acceso, revisar doble conversión y crear conversiones | Javi | Bernardo con Poncho recupera el acceso (17/12) | Bloqueada |
+| 11 | Cover Manager: medir la reserva dentro del módulo | Javi | Bernardo habla con la ejecutiva y consigue accesos (17/12) | Bloqueada |
+| 12 | Meta CAPI con Addingwell (GTM server-side) | Javi | Poncho se registra en Addingwell (tarea 1) | Bloqueada |
+| 13 | Publicar el GTM nuevo en la web y quitar GTM-NGK54H7K | Javi | 6 a 12 probadas | Bloqueada |
+| 14 | Avisar a Bernardo y a Carles (Mister Ads) de las conversiones listas | Javi | 10, 13 | Bloqueada |
+| 15 | Ágora (venta) | Javi | 1 a 14 funcionando y horas que sobren | Más adelante |
+
+Lo que hace Bernardo (no son tareas mías; solo seguimiento): Google Ads con Poncho (17/12, temprano),
+ejecutiva de Cover Manager y accesos (17/12, temprano), seguimiento a Poncho de mi email.
+
+### Pasos de cada tarea
+
+**1. Email a Poncho** (Bernardo lo aprueba: «tú manda el mail y me copias»)
+1. Buscar el email de Poncho en Gmail (invitaciones de accesos del 16/12). Si no aparece, pedírselo a Bernardo.
+2. Redactar el borrador (asunto «Comind / La Baja», Bernardo en copia) con tres cosas:
+   a) registrarse gratis en CookieYes (https://www.cookieyes.com/) y darme acceso;
+   b) registrarse gratis en Addingwell (https://www.addingwell.com/) y darme acceso;
+   c) WhatsApp: ¿quiere y puede contestar por WhatsApp? Si no, no se pone el botón.
+3. Enseñárselo a Javi. Solo se envía con su «envíalo» sobre el texto final.
+4. Apuntar en el repo que está enviado.
+
+**2. GTM antiguo: cómo se carga y qué mide**
+1. Entrar en WordPress: https://www.labajamarisqueriamexicana.com/wp-admin/
+2. Mirar en Plugins si hay uno de GTM o de cabeceras, y en Apariencia > Editor de temas (header.php)
+   si el snippet GTM-NGK54H7K está a mano. Apuntar dónde está.
+3. Buscar dónde se dispara el Purchase del píxel de Meta en /gracias-por-reservar/ (plugin, tema o GTM).
+4. Con Tag Assistant (https://tagassistant.google.com/) sobre la web, apuntar todo lo que dispara
+   GTM-NGK54H7K: page_view a AW-16801398129 y G-XLEEWYJWHE, las dos «Conversion» de Ads y lo que haya más.
+5. Dejar el inventario en `clientes/la-baja/estado.md`: es lo que hay que replicar en la tarea 6.
+
+**3. Search Console** (Bernardo: «Tú, adelante»)
+1. Ir a https://search.google.com/search-console y «Añadir propiedad» > Prefijo de la URL:
+   `https://www.labajamarisqueriamexicana.com/`
+2. Elegir verificación por «Archivo HTML» y descargar el fichero.
+3. Subirlo a la raíz de la web en SiteGround: https://my.siteground.com/ > Site Tools > Sitio >
+   Administrador de archivos > `public_html`.
+4. Abrir `https://www.labajamarisqueriamexicana.com/<fichero>.html` y comprobar que carga.
+5. Volver a Search Console y pulsar «Verificar».
+6. Ajustes > Usuarios y permisos: añadir a Poncho como **propietario**.
+7. Enviar el sitemap (Sitemaps > `sitemap_index.xml` o el que tenga WordPress) y vincular Search Console
+   con GA4 (GA4 > Administrar > Vinculaciones de Search Console).
+
+**4. GA4**
+1. Ir a https://analytics.google.com/ y localizar las propiedades de La Baja; confirmar cuál es la de
+   Poncho (G-XLEEWYJWHE u otra) antes de crear nada.
+2. Informes > Interacción > Eventos, últimos 30 días: apuntar el «Event count» total (+10-20 %) para
+   confirmar que Addingwell gratis (100.000/mes) basta.
+3. Administrar > Recogida y conservación de datos: retención a 14 meses.
+4. Administrar > Flujos de datos: revisar la medición mejorada y apuntar el ID de medición.
+5. Crear como eventos clave: la reserva (nombre a definir en la tarea 6) y los clics de contacto.
+6. Usuarios: comprobar que Ana García ya no está (Poncho dijo que la quitaba).
+
+**5. Meta**
+1. Ir a https://business.facebook.com/settings/ y revisar personas, cuentas publicitarias y el píxel
+   814326154178661. No borrar a nadie hasta validar accesos.
+2. Comprobar que Bernardo tiene acceso (Poncho tenía que repetirlo con él).
+3. En el Administrador de eventos (https://business.facebook.com/events_manager2/) revisar el píxel y
+   el Purchase actual sin valor ni moneda.
+4. Definir la conversión de reserva (evento estándar) que se mandará desde GTM y luego por CAPI.
+
+**6. GTM nuevo GTM-PMBTGC98** (cuenta 6260276072)
+1. Ir a https://tagmanager.google.com/ y abrir el contenedor GTM-PMBTGC98.
+2. Replicar todo el inventario de la tarea 2.
+3. Etiqueta de Google con el GA4 bueno y Consent Mode v2 por defecto denegado.
+4. Píxel de Meta solo con consentimiento de marketing.
+5. Eventos: reserva, clics en llamar y cómo llegar (y WhatsApp si se activa).
+6. Probar en modo vista previa sin publicar. No se publica en la web hasta la tarea 13.
+
+**7. Botones de llamar y cómo llegar** (Bernardo: «Mejor hazlos tú, incluidos los botones»)
+1. Entrar en https://www.labajamarisqueriamexicana.com/wp-admin/
+2. Hacer clicables el teléfono (`tel:`) y la dirección (enlace de Google Maps) donde aparezcan.
+3. Comprobar en móvil y escritorio. Apuntar el tiempo (cuenta en las 10 h).
+
+**8. Botón de WhatsApp**: solo si Poncho dice que sí (tarea 1). Enlace `https://wa.me/<número>`.
+
+**9. CookieYes**: cuando Poncho dé acceso. Instalar en WordPress, conectar a Consent Mode v2 y GTM,
+categorías de cookies y textos legales. Plan gratuito.
+
+**10. Google Ads**: cuando Poncho recupere el acceso. Entrar en https://ads.google.com/, revisar por qué
+la reserva da dos «Conversion» (AW-16801398129), crear las conversiones (las creo yo, confirmado) y
+no quitar al usuario «F.». Carles (Mister Ads) gestiona las campañas sobre mis conversiones, sin crear otras.
+
+**11. Cover Manager** (lo más crítico): cuando Bernardo pase accesos y contacto de la ejecutiva. Ver
+cómo meter GTM en el módulo de reserva sin romper nada y que la reserva llegue a GA4, Ads y Meta.
+
+**12. Meta CAPI con Addingwell**: cuando Poncho dé acceso. Crear el contenedor server-side, el
+subdominio en SiteGround (https://my.siteground.com/) y la etiqueta de CAPI con deduplicación.
+
+**13. Publicar**: con todo probado, cambiar en WordPress GTM-NGK54H7K por GTM-PMBTGC98 y verificar con
+Tag Assistant que todo dispara.
+
+**14. Avisar**: email a Bernardo (hilo «Comind / La Baja») con lo que está listo; enseñarlo antes.
+
+## Otras tareas
+
 | Fecha | Tarea | Fuente |
 |---|---|---|
 | 11/12 | Contestar a Bernardo (audio del 09/12) sobre el precio para sus 2-3 primeros clientes. Antes, pedirle sus números: fee del cliente, inversión en Meta y coste de redes | Fireflies 09/12 |
 | 11/12 | restauWant: confirmar si hay reunión el viernes (Bernardo la propuso; Stephanie no ha contestado) | Gmail 09/12 |
-| con acceso a GA4 | La Baja: mirar el «Event count» de 30 días (+10-20 %) para confirmar que Addingwell gratis (100.000/mes) basta | Gmail 11/12 |
-| cuando Bernardo los ponga | La Baja: marcar clics en llamar, WhatsApp y cómo llegar | Gmail 11/12 |
-| cuando conteste | La Baja: respuesta de Bernardo al email «Siguientes pasos» (Search Console, cambios web, conversiones, quién habla con Poncho) | Gmail 16/12 |
-| ya | La Baja: avisar a Bernardo por WhatsApp del email (lo hace Javi) | 16/12 |
-| tras respuesta de Bernardo | La Baja: crear Search Console (fichero en el servidor) y dar propietario a Poncho | Reunión 16/12 |
-| ya | La Baja: ver en WordPress cómo se carga GTM-NGK54H7K (plugin o tema) y comprobar qué GA4 es la de Poncho antes de crear nada nuevo | Reunión 16/12 |
-| ya | La Baja: revisar WordPress y SiteGround (subdominio de la CAPI) | Reunión 16/12 |
-| ya | La Baja: revisar usuarios y cuenta publicitaria de Meta (sin borrar a nadie hasta validar accesos) | Reunión 16/12 |
-| cuando Poncho los pase | La Baja: usuario de Cover Manager; y lo que conteste la ejecutiva (¿se puede meter GTM?) | Reunión 16/12 |
-| tras respuesta de Bernardo | La Baja: Poncho se registra en CookieYes (gratis) y Addingwell (gratis) y nos da acceso | Gmail 16/12 |
-| cuando Poncho recupere Ads | La Baja: acceso a Google Ads (lo cierra Bernardo con Poncho, 17-18/12) y revisar la doble conversión | Reunión 16/12 |
 | antes del 31/12 | La Baja: detectar si alguna cuenta es de Blended para traspasarla antes de que salgan | Gmail 10/12 |
-| cuando lleguen los accesos | La Baja: revisión el primer día y avisar a Bernardo ese día si hay algo raro; desde tener todo, una semana para entregar | Gmail 10/12 |
-| sin fecha | Pasarle a Bernardo contactos de paid media (pendiente desde el 03/11) | Fireflies 03/11 |
+| confirmar | Contactos de paid media para Bernardo (pendiente desde el 03/11). El 16/12 Bernardo dice que Carles (Mister Ads), recomendación mía, hará la gestión de La Baja: confirmar con Javi si esto la cierra | Gmail 16/12 |
