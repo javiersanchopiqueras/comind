@@ -86,6 +86,14 @@ Lo suyo: Google Ads con Poncho, ejecutiva y accesos de Cover Manager, seguimient
 
 Tareas en orden y con pasos: [tareas.md](../../tareas.md).
 
+## Cover Manager: grupo de WhatsApp (17/12)
+
+Bernardo abrió un grupo con Alejandra (Cover Manager) y le preguntó si con el paquete Standard puedo poner
+mi GTM en el módulo de reservas sin pagar extra. Respuesta (13:26): esas dudas van a **Hospitality**, el
+gestor directo de la cuenta, que es con quien se negocia un posible extra; mandar email a
+Hospitality@covermanager.com pidiendo la información. Fuente: captura del grupo que me pasó Javi.
+Borrador del email preparado el 17/12 (no enviado).
+
 ## Horas (máx. 10 h)
 
 | Fecha | Qué | Horas |

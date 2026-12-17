@@ -26,14 +26,15 @@ tarea en la tabla de horas de `clientes/la-baja/estado.md`.
 | 8 | Botón de WhatsApp | Javi | Respuesta de Poncho (tarea 1) | Bloqueada |
 | 9 | CookieYes: instalar banner y conectarlo a Consent Mode v2 | Javi | Poncho se registra y da acceso (tarea 1) | Bloqueada |
 | 10 | Google Ads: acceso, revisar doble conversión y crear conversiones | Javi | Bernardo con Poncho recupera el acceso (17/12) | Bloqueada |
-| 11 | Cover Manager: medir la reserva dentro del módulo | Javi | Bernardo habla con la ejecutiva y consigue accesos (17/12) | Bloqueada |
+| 11 | Cover Manager: email a Hospitality (acceso y GTM en el módulo con el paquete Standard) y, con respuesta, medir la reserva | Javi | Email: nada. Medición: respuesta de Hospitality y acceso | Pendiente (email en borrador 17/12) |
 | 12 | Meta CAPI con Addingwell (GTM server-side) | Javi | Poncho se registra en Addingwell (tarea 1) | Bloqueada |
 | 13 | Publicar el GTM nuevo en la web y quitar GTM-NGK54H7K | Javi | 6 a 12 probadas | Bloqueada |
 | 14 | Avisar a Bernardo y a Carles (Mister Ads) de las conversiones listas | Javi | 10, 13 | Bloqueada |
 | 15 | Ágora (venta) | Javi | 1 a 14 funcionando y horas que sobren | Más adelante |
 
 Lo que hace Bernardo (no son tareas mías; solo seguimiento): Google Ads con Poncho (17/12, temprano),
-ejecutiva de Cover Manager y accesos (17/12, temprano), seguimiento a Poncho de mi email.
+seguimiento a Poncho de mi email. Cover Manager: el 17/12 abrió un grupo de WhatsApp con Alejandra
+(Cover Manager) y ella nos manda a Hospitality (ver tarea 11).
 
 ### Pasos de cada tarea
 
@@ -107,8 +108,14 @@ categorías de cookies y textos legales. Plan gratuito.
 la reserva da dos «Conversion» (AW-16801398129), crear las conversiones (las creo yo, confirmado) y
 no quitar al usuario «F.». Carles (Mister Ads) gestiona las campañas sobre mis conversiones, sin crear otras.
 
-**11. Cover Manager** (lo más crítico): cuando Bernardo pase accesos y contacto de la ejecutiva. Ver
-cómo meter GTM en el módulo de reserva sin romper nada y que la reserva llegue a GA4, Ads y Meta.
+**11. Cover Manager** (lo más crítico)
+1. Email a Hospitality@covermanager.com (gestor directo de la cuenta), Bernardo en copia: pedir acceso
+   de usuario y si con el paquete Standard se puede meter GTM en el módulo de reservas y con qué coste.
+   Borrador preparado el 17/12; solo se envía con el «envíalo» de Javi.
+2. Esperar respuesta. Si hay coste extra, lo negocia Comind con Hospitality: avisar a Bernardo antes de aceptar nada.
+3. Con acceso: ver cómo meter GTM-PMBTGC98 en el módulo sin romper nada.
+4. Medir la reserva confirmada y que llegue a GA4, Google Ads y Meta (y luego CAPI).
+5. Probar con una reserva de prueba y liberarla.
 
 **12. Meta CAPI con Addingwell**: cuando Poncho dé acceso. Crear el contenedor server-side, el
 subdominio en SiteGround (https://my.siteground.com/) y la etiqueta de CAPI con deduplicación.
