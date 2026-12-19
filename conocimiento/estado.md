@@ -26,7 +26,8 @@
   empieza por la primera no hecha. 17/12: email enviado a Hospitality@covermanager.com (gestor de
   la cuenta de Cover Manager) por acceso y GTM en el módulo. WhatsApp fuera por ahora. Bernardo ve Google
   Ads con Poncho a las 17 h; luego toca sacar el histórico de Ads. 19/12: ya tengo acceso a Cover Manager
-  y sé dónde se cambia el GTM del módulo; antes de cambiarlo, prueba segura (tarea 11 en tareas.md).
+  y sé dónde se cambia el GTM del módulo; antes de cambiarlo, prueba segura (tarea 11 en tareas.md). 19/12: el evento «reservar» de GA4 que manda
+  GTM-NGK54H7K es falso: salta solo a los ~5 s de cargar /landing-page/; no hay histórico real de reservas en GA4.
 
 ## restauWant
 
