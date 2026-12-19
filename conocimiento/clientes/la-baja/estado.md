@@ -305,4 +305,5 @@ cuenta de Ads, y si GTM-K5SP3SZ es suyo o de Cover Manager.
 - Etiqueta de conversión de reserva corregida: es `ygjuCPClscgbEPH6w8s-` (L minúscula, copiada del hit de Tag Assistant). En GTM-PMBTGC98 estaba con I mayúscula; corregida sin publicar.
 - Las «dos conversiones» de Ads al reservar son un único envío doble de la etiqueta de Google: mismo Transaction ID y mismo random, una a /pagead/conversion/ y otra a /ccm/conversion/. Google Ads cuenta una.
 - Comprobado: cargar /landing-page/ sin reservar NO dispara la conversión de Ads (solo el «reservar» falso de GA4).
-- Evento clave `reserva_confirmada` en GA4: pendiente. El Chrome de Javi solo tiene la cuenta info@ y esa cuenta no ve la propiedad 514618034 («Page not found»).
+- GA4 (vía Chrome de Javi, cuenta info@, propiedad «La Baja Marisquería»): creada la dimensión personalizada de evento «ID de reserva» = parámetro `reserva_id`. En GTM-PMBTGC98 (etiqueta 20, sin publicar) el evento manda ahora `reserva_id` además de `transaction_id` (que GA4 no muestra fuera de comercio electrónico).
+- Evento clave `reserva_confirmada`: la interfaz nueva de GA4 solo deja marcar con la estrella eventos ya recibidos. Hay que marcarlo el día del cambio, en cuanto aparezca en Administrar → Eventos → Eventos recientes. En la propiedad solo existe `purchase` como evento clave por defecto (sin datos).
