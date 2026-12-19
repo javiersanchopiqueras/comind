@@ -158,6 +158,11 @@ redirectUrl}), sin email ni teléfono en claro. Hay dos reservas de prueba que c
 Montado por mí en GTM-W6GDJ5VL (cuenta javiersanchopiqueras.com 1016500972, contenedor 328588504, espacio 2),
 19/12, sin publicar: activador 4 «Visibility - Reserva confirmada (info_end_txt)» (una vez por página, Click Text
 contiene «Gracias por reservar») y etiqueta 5 «cHTML - Puente reserva a la web (postMessage)» (código en gtm/).
+En GTM-PMBTGC98 (espacio 2), 19/12, sin publicar: activador 3 «Pageview - Todas las páginas», etiqueta 5
+«cHTML - Receptor reserva Cover Manager (postMessage)» (solo acepta origen https://www.covermanager.com; mete
+reserva_confirmada en el dataLayer y redirige a la URL recibida si es de la web, a los 800 ms) y activador 4
+«CE - reserva_confirmada», donde irán GA4, Ads y Meta. Código en gtm/. Mientras la web cargue NGK54H7K, el
+receptor que actúa es el de NGK54H7K (mismo formato de mensaje).
 Pendiente: probarlo desde la web y confirmar la URL de redirección contra NGK54H7K.
 Contenedor de Cover Manager, de momento: **GTM-W6GDJ5VL** (en la cuenta de Javi, 19/12). El de la web es GTM-PMBTGC98.
 Respuesta de Hospitality (Bárbara Muñoz, Loyalty Specialist, 18/12 09:08 hora de Madrid, en el hilo del 17/12;
