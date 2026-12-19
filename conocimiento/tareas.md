@@ -116,7 +116,7 @@ no quitar al usuario «F.». Carles (Mister Ads) gestiona las campañas sobre mi
 1. ✅ Email a Hospitality@covermanager.com (gestor directo de la cuenta), Bernardo en copia: acceso de
    usuario y si con el paquete Standard se puede meter GTM en el módulo de reservas y con qué coste.
    Enviado el 17/12 (14:45 aprox., hora de Madrid) con el OK de Javi.
-2. Esperar respuesta. Si hay coste extra, lo negocia Comind con Hospitality: avisar a Bernardo antes de aceptar nada.
+2. ✅ Respuesta (18/12, leída 19/12): GTM solo con Premium, 199 €/mes (179 € en promoción de diciembre). Si hay coste extra, lo negocia Comind con Hospitality: avisar a Bernardo antes de aceptar nada.
 3. ✅ Acceso a Cover Manager (19/12): Javi ya entra y ha visto dónde se cambia el GTM. Riesgo: el campo
    admite un contenedor; si se cambia, deja de cargar el que hay hoy. Plan de prueba segura (19/12):
    a) apuntar el ID que hay hoy y los otros campos de la pantalla (sin tocar);

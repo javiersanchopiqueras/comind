@@ -120,8 +120,15 @@ Email a Poncho enviado el 19/12 (asunto «Comind / La Baja», Bernardo en copia,
 1) cambiar mi usuario de GTM a Administrador para crear el segundo contenedor (el de Cover Manager);
 2) registrarse en CookieYes (gratis) y darme acceso; 3) registrarse en Addingwell (gratis) y darme acceso,
 por si hace falta. Mientras tanto, Javi monta la configuración en un GTM suyo y luego la exporta e importa.
-Hospitality (Cover Manager) respondió el 18/12 en el hilo del 17/12: para crear el usuario piden correo y
-contraseña; sobre GTM dice que es posible (leer la respuesta entera y apuntarla).
+Respuesta de Hospitality (Bárbara Muñoz, Loyalty Specialist, 18/12 09:08 hora de Madrid, en el hilo del 17/12;
+en copia Bernardo, info@ y admin@labajamarisqueriamexicana.com), leída el 19/12:
+- Usuario: lo crean si les digo correo y contraseña (Javi ya tiene acceso por otra vía).
+- GTM: solo con el **paquete Premium** (todas las integraciones). 199 €/mes, en promoción en diciembre a
+  179 €/mes. Incluye además integración con TPV (ticket medio y consumido), política de cancelación con
+  tarjeta, prepago, lista de espera, cross-selling, email marketing y Cover AI.
+- Sin contestar todavía. Si hay coste extra, lo negocia Comind: avisar a Bernardo antes de aceptar nada.
+- Duda abierta: Javi ve en su acceso dónde se cambia el GTM. Comprobar si ese campo funciona con Standard
+  o solo con Premium (y si GTM-K5SP3SZ del módulo es de Cover Manager).
 
 ## WhatsApp con Bernardo (17/12, 13:41-13:56)
 
