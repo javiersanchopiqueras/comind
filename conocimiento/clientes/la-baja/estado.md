@@ -291,3 +291,4 @@ cuenta de Ads, y si GTM-K5SP3SZ es suyo o de Cover Manager.
 - Estos IDs van en las constantes de GTM-PMBTGC98 solo al pasar a real (con IDs reales, la vista previa también manda datos reales y duplicaría con NGK54H7K).
 - Prueba de punta a punta del 19/12: con W6GDJ5VL en Cover Manager, la web recibe el mensaje y en PMBTGC98 disparan GA4 reserva y Ads reserva (vista previa). El receptor antiguo empuja también «reservar».
 - Borrada la etiqueta «Google Analytics G-TEST000000» (destino creado solo por Google, con el ID fijo).
+- 19/12 10:23: puestos los IDs reales en las constantes de GTM-PMBTGC98 (G-XLEEWYJWHE, 16801398129, ygjuCPCIscgbEPH6w8s-, 814326154178661). Sin publicar. Javi vuelve a poner NGK54H7K en Cover Manager y quita PMBTGC98 de Divi hasta el cambio definitivo.
