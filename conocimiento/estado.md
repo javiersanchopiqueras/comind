@@ -1,4 +1,4 @@
-# Estado · a 17/12/2026
+# Estado · a 19/12/2026
 
 Índice corto: se lee al arrancar y se reescribe. El detalle, en la carpeta de cada cliente.
 
@@ -20,12 +20,13 @@
   medición a 400 € + IVA, hasta 10 h. Bernardo contestó el 10/12 al plan: acepta todo y añade cosas.
   Bernardo acepta el compromiso (10/12). Videollamada solo con el cliente, sin
   Blended, que sale el 31/12. 16/12: reunión de accesos con Poncho. Tengo WordPress, SiteGround, Meta,
-  GA4 y GTM; falta Google Ads (recuperación de passkey) y Cover Manager. 16/12 (tarde): Bernardo aprueba
+  GA4 y GTM; falta Google Ads (recuperación de passkey). Cover Manager: acceso desde el 19/12. 16/12 (tarde): Bernardo aprueba
   los 10 puntos de «Siguientes pasos»; Search Console y los cambios en la web, botones incluidos, los hago yo.
   **Lista de tareas en orden, con pasos, en [tareas.md](tareas.md)**: al decir «vamos con La Baja» se
   empieza por la primera no hecha. 17/12: email enviado a Hospitality@covermanager.com (gestor de
   la cuenta de Cover Manager) por acceso y GTM en el módulo. WhatsApp fuera por ahora. Bernardo ve Google
-  Ads con Poncho a las 17 h; luego toca sacar el histórico de Ads.
+  Ads con Poncho a las 17 h; luego toca sacar el histórico de Ads. 19/12: ya tengo acceso a Cover Manager
+  y sé dónde se cambia el GTM del módulo; antes de cambiarlo, prueba segura (tarea 11 en tareas.md).
 
 ## restauWant
 

@@ -26,7 +26,7 @@ tarea en la tabla de horas de `clientes/la-baja/estado.md`.
 | 8 | Botón de WhatsApp | — | Poncho no puede atenderlo (salvo automatizarlo). Bernardo: por ahora no se mete | Descartada por ahora |
 | 9 | CookieYes: instalar banner y conectarlo a Consent Mode v2 | Javi | Poncho se registra y da acceso (tarea 1) | Bloqueada |
 | 10 | Google Ads: acceso, sacar el histórico, revisar doble conversión y crear conversiones | Javi | Bernardo con Poncho recupera el acceso (llamada 17/12, 17 h) | Bloqueada |
-| 11 | Cover Manager: email a Hospitality (acceso y GTM en el módulo con el paquete Standard) y, con respuesta, medir la reserva | Javi | Respuesta de Hospitality y acceso | Bloqueada (email enviado 17/12) |
+| 11 | Cover Manager: email a Hospitality (acceso y GTM en el módulo con el paquete Standard) y, con respuesta, medir la reserva | Javi | Nada: acceso desde el 19/12 | En curso: prueba segura del cambio de GTM (paso 3) |
 | 12 | Meta CAPI con Addingwell (GTM server-side) | Javi | Poncho se registra en Addingwell (tarea 1) | Bloqueada |
 | 13 | Publicar el GTM nuevo en la web y quitar GTM-NGK54H7K | Javi | 6 a 12 probadas | Bloqueada |
 | 14 | Avisar a Bernardo y a Carles (Mister Ads) de las conversiones listas | Javi | 10, 13 | Bloqueada |
@@ -117,7 +117,13 @@ no quitar al usuario «F.». Carles (Mister Ads) gestiona las campañas sobre mi
    usuario y si con el paquete Standard se puede meter GTM en el módulo de reservas y con qué coste.
    Enviado el 17/12 (14:45 aprox., hora de Madrid) con el OK de Javi.
 2. Esperar respuesta. Si hay coste extra, lo negocia Comind con Hospitality: avisar a Bernardo antes de aceptar nada.
-3. Con acceso: ver cómo meter GTM-PMBTGC98 en el módulo sin romper nada.
+3. ✅ Acceso a Cover Manager (19/12): Javi ya entra y ha visto dónde se cambia el GTM. Riesgo: el campo
+   admite un contenedor; si se cambia, deja de cargar el que hay hoy. Plan de prueba segura (19/12):
+   a) apuntar el ID que hay hoy y los otros campos de la pantalla (sin tocar);
+   b) Tag Assistant en el módulo con reserva de prueba: qué dispara el GTM de Cover Manager y qué la web;
+   c) replicar en GTM-PMBTGC98 lo que dispare el actual (G-8JEQGRT5G0 no enviaba hits el 11/12);
+   d) cambio en hora sin reservas, reserva de prueba, comprobar y, si algo falla, volver al ID anterior;
+   e) liberar la reserva y apuntarlo aquí.
 4. Medir la reserva confirmada y que llegue a GA4, Google Ads y Meta (y luego CAPI).
 5. Probar con una reserva de prueba y liberarla.
 

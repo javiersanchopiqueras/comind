@@ -96,6 +96,15 @@ Email enviado el 17/12 (14:45 aprox., hora de Madrid) a Hospitality@covermanager
 asunto «Comind / La Baja Marisquería Mexicana · Cover Manager»: pido usuario de acceso y si con el paquete
 Standard puedo meter GTM en el módulo de reservas, y si no, qué coste tendría. Pendiente de respuesta.
 
+## Cover Manager: acceso (19/12)
+
+Javi ya tiene acceso a Cover Manager y ha visto dónde se cambia el GTM del módulo de reservas. No se ha
+tocado nada. Riesgo que señala Javi: si cambia el contenedor, se quita el que hay hoy y lo que mida.
+Sin verificar aún: qué ID hay hoy en ese campo (¿GTM-K5SP3SZ?), de quién es y qué dispara. Del 11/12 se
+sabe que GTM-K5SP3SZ carga G-8JEQGRT5G0, que no enviaba hits; las dos «Conversion» de Ads y el Purchase
+de Meta pueden venir de la web (/gracias-por-reservar/) y no del módulo: confirmarlo antes del cambio.
+Plan de prueba segura en tareas.md (tarea 11, paso 3).
+
 ## WhatsApp con Bernardo (17/12, 13:41-13:56)
 
 - Cover Manager: «adelante» a que escriba yo a Hospitality y le copie.
@@ -153,7 +162,7 @@ cuenta de Ads, y si GTM-K5SP3SZ es suyo o de Cover Manager.
 |---|---|
 | Admin de GA4, GTM, Google Ads y Meta Business | Irán a javier@comind.es, que crea Bernardo |
 | WordPress | Acceso admin (16/12) |
-| Cover Manager: paquete, API, GTM/GCLID/UTM en el widget | Lo investiga Bernardo |
+| Cover Manager: paquete, API, GTM/GCLID/UTM en el widget | Acceso de Javi desde el 19/12; GTM en el módulo, en prueba |
 | Ágora: cómo se asocia reserva y ticket | Lo investiga Bernardo |
 | Blended: qué cuentas son de quién y traspaso | Videollamada solo con el cliente, sin Blended. Blended sale el 31/12; si aparece algo suyo, se traspasa |
 | Hosting (subdominio de la CAPI) y Ágora | Pedidos el 10/12 |
