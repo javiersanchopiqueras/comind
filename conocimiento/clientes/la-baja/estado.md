@@ -150,6 +150,11 @@ y redirige a redirectUrl a los 400 ms (de ahí /gracias-por-reservar/?cs_est=tru
 en claro en el dataLayer. Falta saber quién envía el mensaje desde el iframe: si es GTM-NGK54H7K dentro del
 módulo, al cambiar el campo de Cover Manager se pierden la redirección, el Purchase de Meta y las conversiones.
 En Cover Manager no hay ajuste de redirección (pestañas «Analítica y fidelización» y «Datos para integrar»).
+Prueba 2 (19/12, ~10:43): en GTM-W6GDJ5VL, activador de visibilidad del elemento con ID info_end_txt
+(observar cambios del DOM). En la vista previa, tras una segunda reserva de prueba, aparece el evento
+gtm.elementVisibility: **el activador detecta la confirmación dentro del iframe.** Siguiente: etiqueta que mande
+postMessage a la web con el mismo formato que ya escucha la web ({type:"event", event:"reservar", parameters,
+redirectUrl}), sin email ni teléfono en claro. Hay dos reservas de prueba que cancelar.
 Contenedor de Cover Manager, de momento: **GTM-W6GDJ5VL** (en la cuenta de Javi, 19/12). El de la web es GTM-PMBTGC98.
 Respuesta de Hospitality (Bárbara Muñoz, Loyalty Specialist, 18/12 09:08 hora de Madrid, en el hilo del 17/12;
 en copia Bernardo, info@ y admin@labajamarisqueriamexicana.com), leída el 19/12:
