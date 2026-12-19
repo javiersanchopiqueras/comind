@@ -276,3 +276,10 @@ cuenta de Ads, y si GTM-K5SP3SZ es suyo o de Cover Manager.
 - 10/12: Bernardo acepta. Le mando 8 puntos: reuniones por mi calendario, reuniones dentro de las horas,
   accesos (Ads, Meta, GA4, GTM, quién crea píxeles, hosting), qué tiene hoy la agencia, contacto con
   Cover Manager, acceso a Ágora, tráfico, y empezar ya con una revisión desde fuera con datos de prueba.
+
+### Prueba en la web (19/12)
+- GTM-NGK54H7K está pegado a mano en header.php del tema Divi (tema padre, sin hijo): script tras `<meta charset>` y noscript tras `<body>`. Una actualización de Divi lo borraría. No se toca.
+- Para probar, Javi ha añadido GTM-PMBTGC98 en Divi → Opciones del tema → Integración → código del `<head>` (formato nuevo con gtag('js')). Verificado: la home carga NGK54H7K y PMBTGC98 a la vez. PMBTGC98 sigue sin publicar (solo vista previa).
+- Etiquetas de Meta en PMBTGC98 cambiadas a fbq('trackSingle', píxel) para no mandar eventos al píxel real.
+- La web tiene el plugin PixelYourSite (probable píxel de Meta): revisar duplicados antes de pasar a real.
+- Para deshacer: desactivar «Habilitar código de la cabecera» en Divi → Integración.
