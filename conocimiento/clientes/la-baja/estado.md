@@ -120,6 +120,7 @@ Email a Poncho enviado el 19/12 (asunto «Comind / La Baja», Bernardo en copia,
 1) cambiar mi usuario de GTM a Administrador para crear el segundo contenedor (el de Cover Manager);
 2) registrarse en CookieYes (gratis) y darme acceso; 3) registrarse en Addingwell (gratis) y darme acceso,
 por si hace falta. Mientras tanto, Javi monta la configuración en un GTM suyo y luego la exporta e importa.
+Contenedor de Cover Manager, de momento: **GTM-W6GDJ5VL** (en la cuenta de Javi, 19/12). El de la web es GTM-PMBTGC98.
 Respuesta de Hospitality (Bárbara Muñoz, Loyalty Specialist, 18/12 09:08 hora de Madrid, en el hilo del 17/12;
 en copia Bernardo, info@ y admin@labajamarisqueriamexicana.com), leída el 19/12:
 - Usuario: lo crean si les digo correo y contraseña (Javi ya tiene acceso por otra vía).

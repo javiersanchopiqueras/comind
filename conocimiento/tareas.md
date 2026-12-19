@@ -21,7 +21,7 @@ tarea en la tabla de horas de `clientes/la-baja/estado.md`.
 | 3 | Search Console: crear, validar con fichero y dar propietario a Poncho | Javi | Nada | Pendiente |
 | 4 | GA4: revisar propiedad, volumen de eventos y configurar | Javi | Nada | Pendiente |
 | 5 | Meta: revisar usuarios y cuenta publicitaria, y crear la conversión de reserva | Javi | Nada (no borrar a nadie) | Pendiente |
-| 6 | GTM nuevo (GTM-PMBTGC98): replicar lo antiguo + GA4 + Meta + Consent Mode v2 | Javi | 2, 4, 5 | Pendiente. Mientras Poncho no da admin, Javi lo monta en un GTM suyo y luego exporta/importa (19/12) |
+| 6 | GTM nuevo (GTM-PMBTGC98): replicar lo antiguo + GA4 + Meta + Consent Mode v2 | Javi | 2, 4, 5 | Pendiente. Mientras Poncho no da admin, Javi lo monta en un GTM suyo y luego exporta/importa (19/12). Contenedor de Cover Manager de momento: GTM-W6GDJ5VL |
 | 7 | Botones de llamar y cómo llegar en la web | Javi | Nada | Pendiente |
 | 8 | Botón de WhatsApp | — | Poncho no puede atenderlo (salvo automatizarlo). Bernardo: por ahora no se mete | Descartada por ahora |
 | 9 | CookieYes: instalar banner y conectarlo a Consent Mode v2 | Javi | Poncho se registra y da acceso (tarea 1) | Bloqueada |
