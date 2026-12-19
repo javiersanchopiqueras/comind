@@ -116,6 +116,13 @@ dispara GA4, Ads y Meta (una sesión, consentimiento de CookieYes de la web). La
 solo sitio (se quitará la de /gracias-por-reservar/). Pendiente: ver qué eventos mete Cover Manager en el
 dataLayer del iframe.
 
+Email a Poncho enviado el 19/12 (asunto «Comind / La Baja», Bernardo en copia, con el «envíalo» de Javi):
+1) cambiar mi usuario de GTM a Administrador para crear el segundo contenedor (el de Cover Manager);
+2) registrarse en CookieYes (gratis) y darme acceso; 3) registrarse en Addingwell (gratis) y darme acceso,
+por si hace falta. Mientras tanto, Javi monta la configuración en un GTM suyo y luego la exporta e importa.
+Hospitality (Cover Manager) respondió el 18/12 en el hilo del 17/12: para crear el usuario piden correo y
+contraseña; sobre GTM dice que es posible (leer la respuesta entera y apuntarla).
+
 ## WhatsApp con Bernardo (17/12, 13:41-13:56)
 
 - Cover Manager: «adelante» a que escriba yo a Hospitality y le copie.
