@@ -27,7 +27,7 @@ tarea en la tabla de horas de `clientes/la-baja/estado.md`.
 | 9 | CookieYes: instalar banner y conectarlo a Consent Mode v2 | Javi | Poncho se registra y da acceso (tarea 1) | Bloqueada |
 | 10 | Google Ads: acceso, sacar el histórico, revisar doble conversión y crear conversiones | Javi | Bernardo con Poncho recupera el acceso (llamada 17/12, 17 h) | Bloqueada |
 | 11 | Cover Manager: email a Hospitality (acceso y GTM en el módulo con el paquete Standard) y, con respuesta, medir la reserva | Javi | Nada: acceso desde el 19/12 | En curso: prueba segura del cambio de GTM (paso 3) |
-| 12 | Meta CAPI con Addingwell (GTM server-side) | Javi | Poncho se registra en Addingwell (tarea 1) | Bloqueada |
+| 12 | Meta CAPI con Addingwell (GTM server-side) | Javi | Poncho se registra en Addingwell (tarea 1) | Bloqueada. 19/12: PixelYourSite no manda nada a Meta (sin píxel); falta ver en Meta si llegan eventos por servidor |
 | 13 | Publicar el GTM nuevo en la web y quitar GTM-NGK54H7K | Javi | 6 a 12 probadas | Bloqueada |
 | 14 | Avisar a Bernardo y a Carles (Mister Ads) de las conversiones listas | Javi | 10, 13 | Bloqueada |
 | 15 | Ágora (venta) | Javi | 1 a 14 funcionando y horas que sobren | Más adelante |
@@ -128,7 +128,7 @@ no quitar al usuario «F.». Carles (Mister Ads) gestiona las campañas sobre mi
 4. Medir la reserva confirmada y que llegue a GA4, Google Ads y Meta (y luego CAPI).
 5. Probar con una reserva de prueba y liberarla.
 
-**12. Meta CAPI con Addingwell**: cuando Poncho dé acceso. Crear el contenedor server-side, el
+**12. Meta CAPI con Addingwell**: antes, en el Administrador de eventos, ver si hoy llegan eventos por la API de conversiones (19/12: PixelYourSite no los manda). Cuando Poncho dé acceso. Crear el contenedor server-side, el
 subdominio en SiteGround (https://my.siteground.com/) y la etiqueta de CAPI con deduplicación.
 
 **13. Publicar**: con todo probado, cambiar en WordPress GTM-NGK54H7K por GTM-PMBTGC98 y verificar con
