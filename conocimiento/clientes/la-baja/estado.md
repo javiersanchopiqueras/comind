@@ -283,3 +283,11 @@ cuenta de Ads, y si GTM-K5SP3SZ es suyo o de Cover Manager.
 - Etiquetas de Meta en PMBTGC98 cambiadas a fbq('trackSingle', píxel) para no mandar eventos al píxel real.
 - La web tiene el plugin PixelYourSite (probable píxel de Meta): revisar duplicados antes de pasar a real.
 - Para deshacer: desactivar «Habilitar código de la cabecera» en Divi → Integración.
+
+### IDs reales que usa hoy NGK54H7K (vistos por Javi en Tag Assistant, 19/12)
+- GA4: G-XLEEWYJWHE.
+- Google Ads: AW-16801398129, etiqueta de conversión ygjuCPCIscgbEPH6w8s- (en /gracias-por-reservar/, con datos de usuario mejorados: parámetro em).
+- Meta: píxel 814326154178661, Purchase en /gracias-por-reservar/.
+- Estos IDs van en las constantes de GTM-PMBTGC98 solo al pasar a real (con IDs reales, la vista previa también manda datos reales y duplicaría con NGK54H7K).
+- Prueba de punta a punta del 19/12: con W6GDJ5VL en Cover Manager, la web recibe el mensaje y en PMBTGC98 disparan GA4 reserva y Ads reserva (vista previa). El receptor antiguo empuja también «reservar».
+- Borrada la etiqueta «Google Analytics G-TEST000000» (destino creado solo por Google, con el ID fijo).
