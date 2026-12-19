@@ -120,6 +120,15 @@ Email a Poncho enviado el 19/12 (asunto «Comind / La Baja», Bernardo en copia,
 1) cambiar mi usuario de GTM a Administrador para crear el segundo contenedor (el de Cover Manager);
 2) registrarse en CookieYes (gratis) y darme acceso; 3) registrarse en Addingwell (gratis) y darme acceso,
 por si hace falta. Mientras tanto, Javi monta la configuración en un GTM suyo y luego la exporta e importa.
+**Campo GTM en Cover Manager (captura de Javi, 19/12)**: «Analítica y fidelización > Activar Google Tag
+Manager: Sí», KEY = **GTM-NGK54H7K** (el mismo GTM ajeno de la web). O sea, el campo funciona hoy con el
+paquete Standard, aunque Hospitality diga que GTM es de Premium.
+Lo que carga el módulo (iframe), leído el 19/12 sin reservar: GTM-NGK54H7K (GA4 G-XLEEWYJWHE page_view y
+scroll; Ads AW-16801398129 page_view), GTM-K5SP3SZ con G-8JEQGRT5G0 (sí envía page_view; parece de Cover
+Manager), píxel de Meta 814326154178661 (origen sin confirmar: NGK54H7K u otro campo de Cover Manager).
+Hoy ya hay doble page_view (web + iframe) en G-XLEEWYJWHE y AW. Hipótesis sin verificar: una de las dos
+«Conversion» de Ads de la reserva sale del módulo vía NGK54H7K. Si se cambia el campo, se pierde todo lo de
+NGK54H7K dentro del módulo.
 Contenedor de Cover Manager, de momento: **GTM-W6GDJ5VL** (en la cuenta de Javi, 19/12). El de la web es GTM-PMBTGC98.
 Respuesta de Hospitality (Bárbara Muñoz, Loyalty Specialist, 18/12 09:08 hora de Madrid, en el hilo del 17/12;
 en copia Bernardo, info@ y admin@labajamarisqueriamexicana.com), leída el 19/12:
