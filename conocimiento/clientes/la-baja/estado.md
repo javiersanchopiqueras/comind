@@ -286,12 +286,12 @@ cuenta de Ads, y si GTM-K5SP3SZ es suyo o de Cover Manager.
 
 ### IDs reales que usa hoy NGK54H7K (vistos por Javi en Tag Assistant, 19/12)
 - GA4: G-XLEEWYJWHE.
-- Google Ads: AW-16801398129, etiqueta de conversión ygjuCPCIscgbEPH6w8s- (en /gracias-por-reservar/, con datos de usuario mejorados: parámetro em).
+- Google Ads: AW-16801398129, etiqueta de conversión ygjuCPClscgbEPH6w8s- (en /gracias-por-reservar/, con datos de usuario mejorados: parámetro em).
 - Meta: píxel 814326154178661, Purchase en /gracias-por-reservar/.
 - Estos IDs van en las constantes de GTM-PMBTGC98 solo al pasar a real (con IDs reales, la vista previa también manda datos reales y duplicaría con NGK54H7K).
 - Prueba de punta a punta del 19/12: con W6GDJ5VL en Cover Manager, la web recibe el mensaje y en PMBTGC98 disparan GA4 reserva y Ads reserva (vista previa). El receptor antiguo empuja también «reservar».
 - Borrada la etiqueta «Google Analytics G-TEST000000» (destino creado solo por Google, con el ID fijo).
-- 19/12 10:23: puestos los IDs reales en las constantes de GTM-PMBTGC98 (G-XLEEWYJWHE, 16801398129, ygjuCPCIscgbEPH6w8s-, 814326154178661). Sin publicar. Javi vuelve a poner NGK54H7K en Cover Manager y quita PMBTGC98 de Divi hasta el cambio definitivo.
+- 19/12 10:23: puestos los IDs reales en las constantes de GTM-PMBTGC98 (G-XLEEWYJWHE, 16801398129, ygjuCPClscgbEPH6w8s-, 814326154178661). Sin publicar. Javi vuelve a poner NGK54H7K en Cover Manager y quita PMBTGC98 de Divi hasta el cambio definitivo.
 
 ### GA4: el evento «reservar» actual NO es una reserva (verificado 19/12)
 - Propiedad GA4 La Baja: properties/514618034 (G-XLEEWYJWHE). Sin dimensiones personalizadas ni eventos clave.
@@ -300,3 +300,9 @@ cuenta de Ads, y si GTM-K5SP3SZ es suyo o de Cover Manager.
 - Prueba en navegador: al cargar /landing-page/ sin tocar nada, GA4 manda page_view y ~5 s después «reservar», sin parámetros. Lo dispara NGK54H7K (probablemente un temporizador o visibilidad). No mide reservas.
 - Consecuencia: no hay histórico real de reservas en GA4; no conviene reutilizar el nombre «reservar» para la reserva confirmada.
 - 19/12: Javi decide el nombre del evento de reserva en GA4: **reserva_confirmada** (con transaction_id = reserva_id y reserva_origen). Ya cambiado en la etiqueta de GTM-PMBTGC98, sin publicar. Va como evento clave.
+
+### 19/12 15:00 — Google Ads y GA4
+- Etiqueta de conversión de reserva corregida: es `ygjuCPClscgbEPH6w8s-` (L minúscula, copiada del hit de Tag Assistant). En GTM-PMBTGC98 estaba con I mayúscula; corregida sin publicar.
+- Las «dos conversiones» de Ads al reservar son un único envío doble de la etiqueta de Google: mismo Transaction ID y mismo random, una a /pagead/conversion/ y otra a /ccm/conversion/. Google Ads cuenta una.
+- Comprobado: cargar /landing-page/ sin reservar NO dispara la conversión de Ads (solo el «reservar» falso de GA4).
+- Evento clave `reserva_confirmada` en GA4: pendiente. El Chrome de Javi solo tiene la cuenta info@ y esa cuenta no ve la propiedad 514618034 («Page not found»).
