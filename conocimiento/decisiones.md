@@ -4,6 +4,7 @@ Lo más nuevo arriba.
 
 | Fecha | Decisión | Fuente |
 |---|---|---|
+| 19/12/2026 | La Baja: el módulo de Cover Manager es un iframe de covermanager.com dentro de la web. No se pone el mismo GTM en la web y en Cover Manager (duplicaría page_view y sesiones). Cover Manager lleva un contenedor mínimo que solo pasa la reserva a la web por postMessage; todo se dispara desde GTM-PMBTGC98 en la web | Javi, hilo 19/12 |
 | 17/12/2026 | La Baja: WhatsApp no se mete por ahora (Poncho no puede atenderlo salvo automatizarlo). OK de Bernardo a conectar el WordPress a Claude Code, siempre que no se comparta la info para mejorar el modelo de Anthropic. Prioridad en Google Ads: primero el acceso y luego el histórico (Bernardo cree que la pauta explica la mejora de ventas del primer semestre de 2026). Cover Manager: escribo yo a Hospitality con Bernardo en copia | WhatsApp con Bernardo 17/12 |
 | 16/12/2026 | La Baja (respuesta de Bernardo a «Siguientes pasos»): Search Console la hago yo. Cambios en la web, botones incluidos, los hago yo y se van viendo las horas. WhatsApp solo si Poncho quiere y puede contestar. CookieYes gratis aprobado. GTM nuevo, GA4 y CAPI con Addingwell, OK. Conversiones de Ads y Meta las creo yo; Carles (Mister Ads) gestiona las campañas sobre ellas sin crear otras. Ágora, después. El email a Poncho (CookieYes, Addingwell, WhatsApp) lo mando yo con Bernardo en copia | Bernardo, Gmail 16/12 19:34 |
 | 16/12/2026 | La Baja: cookies con CookieYes plan gratuito (Basic 9 €/mes si se pasa de 5.000 páginas vistas); Complianz descartado. CAPI con Addingwell gratis. Ágora, después de los 9 puntos y según horas | Javi, email a Bernardo 16/12 |
@@ -21,9 +22,3 @@ Lo más nuevo arriba.
 | 09/12/2026 | Postura con Bernardo: apretarme dentro de unos límites, a cambio de un compromiso por escrito de que la medición de sus clientes la hago siempre yo, y que él traiga qué quiere hacer y a qué precio. No bajo la tarifa por hora: recorto alcance | Javi, 09/12 |
 | 25/11/2026 | Si hay que rebajar, primero el precio normal y la rebaja como puntual («serían 600 €, para este primero me aprieto y lo dejo en 500»). No se negocia el segundo cliente sin haber primero. No le ofrezco medir su propia campaña gratis | Javi, 25/11 |
 | 25/11/2026 | Precio caso a caso según complejidad: ~1.000 € de setup como referencia, entre 500 y 1.500 | Fireflies 25/11 |
-
-## 19/12/2026 · La Baja: GTM en Cover Manager
-
-El módulo de reservas es un iframe de covermanager.com dentro de la web. No se pone el mismo GTM en la web y en
-Cover Manager (duplicaría page_view y sesiones). Cover Manager lleva un contenedor mínimo que solo pasa la
-reserva a la web por postMessage; todo se dispara desde GTM-PMBTGC98 en la web.
