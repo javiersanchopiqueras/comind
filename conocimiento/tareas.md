@@ -19,7 +19,7 @@ tarea en la tabla de horas de `clientes/la-baja/estado.md`.
 | 1 | Email a Poncho (Bernardo en copia): admin de GTM, CookieYes y Addingwell | Javi | — | ✅ Enviado 19/12 (marin.poncho@gmail.com) |
 | 2 | Ver cómo se carga GTM-NGK54H7K y hacer inventario de lo que mide | Javi | Nada | En curso (19/12): pegado a mano en header.php de Divi. Su «reservar» de GA4 salta solo a los ~5 s de cargar /landing-page/, sin interacción ni parámetros: NO es una reserva. Detalle en clientes/la-baja/estado.md |
 | 3 | Search Console: crear, validar con fichero y dar propietario a Poncho | Javi | Nada | Pendiente |
-| 4 | GA4: revisar propiedad, volumen de eventos y configurar | Javi | Nada | En curso (19/12): revisada (sin eventos clave ni dimensiones personalizadas; «reservar» falso). Falta decidir nombre del evento de reserva nuevo y marcarlo como evento clave |
+| 4 | GA4: revisar propiedad, volumen de eventos y configurar | Javi | Nada | En curso (19/12): revisada (sin eventos clave ni dimensiones personalizadas; «reservar» falso). Nombre decidido (19/12): reserva_confirmada (cambiado en GTM-PMBTGC98, sin publicar). Falta crearlo como evento clave en GA4 (Javi, a mano: Administrar → Eventos clave → Nuevo evento clave) |
 | 5 | Meta: revisar usuarios y cuenta publicitaria, y crear la conversión de reserva | Javi | Nada (no borrar a nadie) | Pendiente |
 | 6 | GTM nuevo (GTM-PMBTGC98): replicar lo antiguo + GA4 + Meta + Consent Mode v2 | Javi | 2, 4, 5 | Pendiente. Mientras Poncho no da admin, Javi lo monta en un GTM suyo y luego exporta/importa (19/12). Contenedor de Cover Manager de momento: GTM-W6GDJ5VL |
 | 7 | Botones de llamar y cómo llegar en la web | Javi | Nada | Pendiente |

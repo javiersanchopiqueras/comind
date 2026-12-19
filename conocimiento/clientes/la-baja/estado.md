@@ -299,3 +299,4 @@ cuenta de Ads, y si GTM-K5SP3SZ es suyo o de Cover Manager.
 - «reservar» solo sale en /landing-page/ (landing de campañas de Google, iframe de Cover con ?source=campaign_google) y casi 1:1 con sus page_view (feb-jun 2026: 493 reservar / 578 pv).
 - Prueba en navegador: al cargar /landing-page/ sin tocar nada, GA4 manda page_view y ~5 s después «reservar», sin parámetros. Lo dispara NGK54H7K (probablemente un temporizador o visibilidad). No mide reservas.
 - Consecuencia: no hay histórico real de reservas en GA4; no conviene reutilizar el nombre «reservar» para la reserva confirmada.
+- 19/12: Javi decide el nombre del evento de reserva en GA4: **reserva_confirmada** (con transaction_id = reserva_id y reserva_origen). Ya cambiado en la etiqueta de GTM-PMBTGC98, sin publicar. Va como evento clave.
