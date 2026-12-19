@@ -121,7 +121,8 @@ no quitar al usuario «F.». Carles (Mister Ads) gestiona las campañas sobre mi
    admite un contenedor; si se cambia, deja de cargar el que hay hoy. Plan de prueba segura (19/12):
    a) apuntar el ID que hay hoy y los otros campos de la pantalla (sin tocar);
    b) Tag Assistant en el módulo con reserva de prueba: qué dispara el GTM de Cover Manager y qué la web;
-   c) replicar en GTM-PMBTGC98 lo que dispare el actual (G-8JEQGRT5G0 no enviaba hits el 11/12);
+   c) el módulo es un iframe (verificado 19/12): contenedor aparte y mínimo en Cover Manager que pasa la
+      reserva a la web por postMessage; GTM-PMBTGC98 en la web la recibe y dispara (decisión de Javi 19/12);
    d) cambio en hora sin reservas, reserva de prueba, comprobar y, si algo falla, volver al ID anterior;
    e) liberar la reserva y apuntarlo aquí.
 4. Medir la reserva confirmada y que llegue a GA4, Google Ads y Meta (y luego CAPI).

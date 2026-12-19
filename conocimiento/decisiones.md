@@ -21,3 +21,9 @@ Lo más nuevo arriba.
 | 09/12/2026 | Postura con Bernardo: apretarme dentro de unos límites, a cambio de un compromiso por escrito de que la medición de sus clientes la hago siempre yo, y que él traiga qué quiere hacer y a qué precio. No bajo la tarifa por hora: recorto alcance | Javi, 09/12 |
 | 25/11/2026 | Si hay que rebajar, primero el precio normal y la rebaja como puntual («serían 600 €, para este primero me aprieto y lo dejo en 500»). No se negocia el segundo cliente sin haber primero. No le ofrezco medir su propia campaña gratis | Javi, 25/11 |
 | 25/11/2026 | Precio caso a caso según complejidad: ~1.000 € de setup como referencia, entre 500 y 1.500 | Fireflies 25/11 |
+
+## 19/12/2026 · La Baja: GTM en Cover Manager
+
+El módulo de reservas es un iframe de covermanager.com dentro de la web. No se pone el mismo GTM en la web y en
+Cover Manager (duplicaría page_view y sesiones). Cover Manager lleva un contenedor mínimo que solo pasa la
+reserva a la web por postMessage; todo se dispara desde GTM-PMBTGC98 en la web.

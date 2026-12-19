@@ -105,6 +105,17 @@ sabe que GTM-K5SP3SZ carga G-8JEQGRT5G0, que no enviaba hits; las dos «Conversi
 de Meta pueden venir de la web (/gracias-por-reservar/) y no del módulo: confirmarlo antes del cambio.
 Plan de prueba segura en tareas.md (tarea 11, paso 3).
 
+Verificado el 19/12 (código de la home): el módulo es un **iframe** de
+https://www.covermanager.com/reservation/module_restaurant/la-baja-marisqueria-restaurante-mexicano-madrid/spanish
+dentro de un módulo de código de Divi, con iframeResizer de Cover Manager. La home carga GTM-NGK54H7K y gtag
+de AW-16801398129.
+Decisión de Javi (19/12): no poner el mismo GTM en la web y en Cover Manager, porque con el módulo integrado
+duplica (page_view y sesión propios dentro del iframe). Propuesta: en Cover Manager, un contenedor aparte y
+mínimo que solo pase los eventos de la reserva a la web por postMessage; en la web, GTM-PMBTGC98 los recibe y
+dispara GA4, Ads y Meta (una sesión, consentimiento de CookieYes de la web). La conversión de reserva, desde un
+solo sitio (se quitará la de /gracias-por-reservar/). Pendiente: ver qué eventos mete Cover Manager en el
+dataLayer del iframe.
+
 ## WhatsApp con Bernardo (17/12, 13:41-13:56)
 
 - Cover Manager: «adelante» a que escriba yo a Hospitality y le copie.
