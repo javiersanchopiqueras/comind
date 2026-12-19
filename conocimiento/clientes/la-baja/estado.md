@@ -129,6 +129,13 @@ Manager), píxel de Meta 814326154178661 (origen sin confirmar: NGK54H7K u otro 
 Hoy ya hay doble page_view (web + iframe) en G-XLEEWYJWHE y AW. Hipótesis sin verificar: una de las dos
 «Conversion» de Ads de la reserva sale del módulo vía NGK54H7K. Si se cambia el campo, se pierde todo lo de
 NGK54H7K dentro del módulo.
+Prueba del 19/12 (~10:30 hora de Madrid): Javi cambió el campo a GTM-W6GDJ5VL unos minutos. Carga bien
+(con Standard) y desaparecen NGK54H7K y el píxel de Meta del módulo (el píxel venía de NGK54H7K). Con Tag
+Assistant, de fecha/hora/zona al formulario de datos Cover Manager **no mete eventos propios en el dataLayer**
+(solo Consent Initialisation, Initialisation, Container loaded, DOM Ready, Window Loaded). Sin reserva hecha.
+Consecuencia: la reserva no se puede escuchar del dataLayer del módulo. Vía probable: la página de la web
+/gracias-por-reservar/ (cs_est=true), donde ya dispara el Purchase de Meta (11/12); verificar que se llega ahí
+al confirmar.
 Contenedor de Cover Manager, de momento: **GTM-W6GDJ5VL** (en la cuenta de Javi, 19/12). El de la web es GTM-PMBTGC98.
 Respuesta de Hospitality (Bárbara Muñoz, Loyalty Specialist, 18/12 09:08 hora de Madrid, en el hilo del 17/12;
 en copia Bernardo, info@ y admin@labajamarisqueriamexicana.com), leída el 19/12:
