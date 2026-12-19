@@ -163,6 +163,18 @@ En GTM-PMBTGC98 (espacio 2), 19/12, sin publicar: activador 3 «Pageview - Todas
 reserva_confirmada en el dataLayer y redirige a la URL recibida si es de la web, a los 800 ms) y activador 4
 «CE - reserva_confirmada», donde irán GA4, Ads y Meta. Código en gtm/. Mientras la web cargue NGK54H7K, el
 receptor que actúa es el de NGK54H7K (mismo formato de mensaje).
+Implementación completa en GTM-PMBTGC98 con IDs FALSOS (19/12, sin publicar; compila en vista rápida):
+- Constantes: C - GA4 ID medición (G-TEST000000), C - Google Ads ID (solo número) (000000000), C - Google Ads
+  etiqueta conversión reserva (TEST_LABEL_RESERVA), C - Meta píxel ID (000000000000000), C - Meta evento reserva
+  (Schedule, por decidir). Para pasar a real: cambiar solo esas constantes.
+- Google tag GA4 y Google tag Ads (Initialization), vinculación de conversiones; GA4 eventos reserva
+  (transaction_id = reserva_id), click_llamar, click_como_llegar, click_whatsapp; conversión de Ads de reserva
+  (orderId = reserva_id); Meta base + PageView, Meta reserva (eventID = reserva_id) y Meta Contact, las de Meta
+  solo con ad_storage concedido.
+- El receptor genera reserva_id único por reserva.
+- Ojo: el Google tag de GA4 activó solo la recogida automática de datos proporcionados por el usuario
+  (email/teléfono/dirección): revisar y desactivar en el Google tag antes de producción.
+- Sin CMP todavía: las etiquetas de Meta no dispararán hasta que haya consentimiento (CookieYes).
 Pendiente: probarlo desde la web y confirmar la URL de redirección contra NGK54H7K.
 Contenedor de Cover Manager, de momento: **GTM-W6GDJ5VL** (en la cuenta de Javi, 19/12). El de la web es GTM-PMBTGC98.
 Respuesta de Hospitality (Bárbara Muñoz, Loyalty Specialist, 18/12 09:08 hora de Madrid, en el hilo del 17/12;
