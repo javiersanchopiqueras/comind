@@ -1,0 +1,15 @@
+<script>
+(function () {
+  try {
+    window.parent.postMessage({
+      type: 'event',
+      event: 'reservar',
+      parameters: {
+        event_category: 'reserva',
+        event_label: 'covermanager'
+      },
+      redirectUrl: 'https://www.labajamarisqueriamexicana.com/gracias-por-reservar/?cs_est=true'
+    }, '*');
+  } catch (e) {}
+})();
+</script>
