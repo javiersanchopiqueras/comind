@@ -155,6 +155,10 @@ Prueba 2 (19/12, ~10:43): en GTM-W6GDJ5VL, activador de visibilidad del elemento
 gtm.elementVisibility: **el activador detecta la confirmación dentro del iframe.** Siguiente: etiqueta que mande
 postMessage a la web con el mismo formato que ya escucha la web ({type:"event", event:"reservar", parameters,
 redirectUrl}), sin email ni teléfono en claro. Hay dos reservas de prueba que cancelar.
+Montado por mí en GTM-W6GDJ5VL (cuenta javiersanchopiqueras.com 1016500972, contenedor 328588504, espacio 2),
+19/12, sin publicar: activador 4 «Visibility - Reserva confirmada (info_end_txt)» (una vez por página, Click Text
+contiene «Gracias por reservar») y etiqueta 5 «cHTML - Puente reserva a la web (postMessage)» (código en gtm/).
+Pendiente: probarlo desde la web y confirmar la URL de redirección contra NGK54H7K.
 Contenedor de Cover Manager, de momento: **GTM-W6GDJ5VL** (en la cuenta de Javi, 19/12). El de la web es GTM-PMBTGC98.
 Respuesta de Hospitality (Bárbara Muñoz, Loyalty Specialist, 18/12 09:08 hora de Madrid, en el hilo del 17/12;
 en copia Bernardo, info@ y admin@labajamarisqueriamexicana.com), leída el 19/12:
