@@ -143,6 +143,13 @@ de clic, formulario ni visibilidad, así que GTM no generaba eventos automático
 Opciones para marcar la reserva: (a) la redirección de la web a /gracias-por-reservar/ (vista el 11/12 desde
 la web; ver si es un ajuste de Cover Manager); (b) en W6GDJ5VL, activador de visibilidad del texto «Gracias por
 reservar» y postMessage a la web.
+**Puente que ya existe (leído en la home el 19/12)**: la web tiene un Custom HTML (estilo GTM, seguramente de
+GTM-NGK54H7K) que escucha postMessage del iframe. Si llega {type:"event", event:"reservar", parameters:{event_category,
+event_label, email, phone, value}, redirectUrl}, hace dataLayer.push({event:"reservar", ...email, phone, value})
+y redirige a redirectUrl a los 400 ms (de ahí /gracias-por-reservar/?cs_est=true). Ojo: mete email y teléfono
+en claro en el dataLayer. Falta saber quién envía el mensaje desde el iframe: si es GTM-NGK54H7K dentro del
+módulo, al cambiar el campo de Cover Manager se pierden la redirección, el Purchase de Meta y las conversiones.
+En Cover Manager no hay ajuste de redirección (pestañas «Analítica y fidelización» y «Datos para integrar»).
 Contenedor de Cover Manager, de momento: **GTM-W6GDJ5VL** (en la cuenta de Javi, 19/12). El de la web es GTM-PMBTGC98.
 Respuesta de Hospitality (Bárbara Muñoz, Loyalty Specialist, 18/12 09:08 hora de Madrid, en el hilo del 17/12;
 en copia Bernardo, info@ y admin@labajamarisqueriamexicana.com), leída el 19/12:
