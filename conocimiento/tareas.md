@@ -144,3 +144,5 @@ Tag Assistant que todo dispara.
 | 11/12 | restauWant: confirmar si hay reunión el viernes (Bernardo la propuso; Stephanie no ha contestado) | Gmail 09/12 |
 | antes del 31/12 | La Baja: detectar si alguna cuenta es de Blended para traspasarla antes de que salgan | Gmail 10/12 |
 | confirmar | Contactos de paid media para Bernardo (pendiente desde el 03/11). El 16/12 Bernardo dice que Carles (Mister Ads), recomendación mía, hará la gestión de La Baja: confirmar con Javi si esto la cierra | Gmail 16/12 |
+
+- 19/12: esperar respuesta de Bernardo a la propuesta de conversiones (solo reserva; teléfono/email como eventos; WhatsApp/chatbot fase 2) y contestarle lo técnico de Cover Manager.

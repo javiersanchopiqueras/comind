@@ -307,3 +307,7 @@ cuenta de Ads, y si GTM-K5SP3SZ es suyo o de Cover Manager.
 - Comprobado: cargar /landing-page/ sin reservar NO dispara la conversión de Ads (solo el «reservar» falso de GA4).
 - GA4 (vía Chrome de Javi, cuenta info@, propiedad «La Baja Marisquería»): creada la dimensión personalizada de evento «ID de reserva» = parámetro `reserva_id`. En GTM-PMBTGC98 (etiqueta 20, sin publicar) el evento manda ahora `reserva_id` además de `transaction_id` (que GA4 no muestra fuera de comercio electrónico).
 - Evento clave `reserva_confirmada`: la interfaz nueva de GA4 solo deja marcar con la estrella eventos ya recibidos. Hay que marcarlo el día del cambio, en cuanto aparezca en Administrar → Eventos → Eventos recientes. En la propiedad solo existe `purchase` como evento clave por defecto (sin datos).
+
+### 19/12 16:09-16:12 — Emails a Bernardo (hilo «Comind / La Baja · Siguientes pasos»)
+- Resumen enviado: estado actual (sin cookies; «reservar» de GA4 falso; Ads y Meta como purchase), lo hecho (GTM nuevo, segundo GTM en Cover Manager por el ID de reserva para cruzar a futuro con TPV, Meta y CAPI por GTM) y lo que falta (de Poncho: admin GTM, CookieYes, Addingwell; acceso a Google Ads). Lo técnico de Cover Manager se contesta aparte.
+- Segundo email: web conectada a Claude (cambios de código/estilo a petición) y propuesta de conversiones: solo la reserva como conversión; teléfono y email clicables y medidos como eventos; WhatsApp según si lo atienden (chatbot como posible fase 2). Pendiente de respuesta de Bernardo.
