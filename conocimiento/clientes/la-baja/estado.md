@@ -136,6 +136,13 @@ Assistant, de fecha/hora/zona al formulario de datos Cover Manager **no mete eve
 Consecuencia: la reserva no se puede escuchar del dataLayer del módulo. Vía probable: la página de la web
 /gracias-por-reservar/ (cs_est=true), donde ya dispara el Purchase de Meta (11/12); verificar que se llega ahí
 al confirmar.
+Reserva de prueba con el módulo abierto suelto (no dentro de la web), 19/12: «Pepe Gonzalez», 17-02-2027 13:30,
+2 personas, Terraza (hay que cancelarla). La confirmación («Gracias por reservar…») se pinta en la misma URL,
+sin parámetros, y **tampoco mete ningún evento en el dataLayer**. Ojo: W6GDJ5VL estaba vacío, sin activadores
+de clic, formulario ni visibilidad, así que GTM no generaba eventos automáticos.
+Opciones para marcar la reserva: (a) la redirección de la web a /gracias-por-reservar/ (vista el 11/12 desde
+la web; ver si es un ajuste de Cover Manager); (b) en W6GDJ5VL, activador de visibilidad del texto «Gracias por
+reservar» y postMessage a la web.
 Contenedor de Cover Manager, de momento: **GTM-W6GDJ5VL** (en la cuenta de Javi, 19/12). El de la web es GTM-PMBTGC98.
 Respuesta de Hospitality (Bárbara Muñoz, Loyalty Specialist, 18/12 09:08 hora de Madrid, en el hilo del 17/12;
 en copia Bernardo, info@ y admin@labajamarisqueriamexicana.com), leída el 19/12:
