@@ -32,6 +32,8 @@ tarea en la tabla de horas de `clientes/la-baja/estado.md`.
 | 14 | Avisar a Bernardo y a Carles (Mister Ads) de las conversiones listas | Javi | 10, 13 | Bloqueada |
 | 15 | Ágora (venta) | Javi | 1 a 14 funcionando y horas que sobren | Más adelante |
 
+SiteGround (21/12): revisar copias de seguridad antes de tocar la web en producción (solo mirar). Bloqueado: el acceso pide un código que recibe Poncho; coordinar con él.
+
 Lo que hace Bernardo (no son tareas mías; solo seguimiento): Google Ads con Poncho (llamada 17/12, 17 h),
 seguimiento a Poncho de mi email. Cover Manager: el 17/12 abrió un grupo de WhatsApp con Alejandra
 (Cover Manager) y ella nos manda a Hospitality (ver tarea 11).

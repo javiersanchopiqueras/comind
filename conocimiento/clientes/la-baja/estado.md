@@ -55,6 +55,7 @@ Poncho mantiene la titularidad de todo; Bernardo y yo, permisos operativos.
 - Ágora: perfil «Consulta» con permisos limitados para Bernardo; él confirma acceso para externos.
 - Cookies: vía legal confirmada por Poncho. Yo elijo herramienta (básica o avanzada) y le paso el registro.
 - 16/12 (tarde): tengo aceptados todos los accesos: Business Profile, Meta, GA4, GTM, WordPress (usuario y contraseña) y SiteGround (usuario y contraseña). Falta Google Ads y Cover Manager.
+- 21/12: para entrar en SiteGround hace falta un código de verificación que le llega a Poncho: hay que coordinarse con él cada vez (o pedirle que añada mi correo como colaborador con acceso propio). Revisión de copias de seguridad pendiente de ese código.
 - Contrato COMIND-Poncho entre hoy y mañana; primer mes se factura en enero. Bernardo quiere avanzar el diagnóstico antes de agendar la siguiente sesión (intenta antes de Navidad). Vacaciones de Bernardo aprox. 30/12-3/1.
 - Quedé en escribir a Bernardo después para coordinarnos (min. 59:22).
 
