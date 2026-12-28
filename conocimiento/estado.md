@@ -1,4 +1,4 @@
-# Estado · a 19/12/2026
+# Estado · a 28/12/2026
 
 Índice corto: se lee al arrancar y se reescribe. El detalle, en la carpeta de cada cliente.
 
@@ -28,6 +28,11 @@
   Ads con Poncho a las 17 h; luego toca sacar el histórico de Ads. 19/12: ya tengo acceso a Cover Manager
   y sé dónde se cambia el GTM del módulo; antes de cambiarlo, prueba segura (tarea 11 en tareas.md). 19/12: el evento «reservar» de GA4 que manda
   GTM-NGK54H7K es falso: salta solo a los ~5 s de cargar /landing-page/; no hay histórico real de reservas en GA4.
+  21/12: Bernardo da el OK a las conversiones (solo la reserva; teléfono y email como eventos; chatbot de
+  WhatsApp, fase 2).
+  **28/12, esperando a otros**: Poncho (admin de GTM, CookieYes y Addingwell; recordatorio enviado el 28/12 a
+  las 9:00, no reenviar) y Bernardo (Google Ads, recordado el 21/12, y cómo coordinarse con Poncho para el
+  código de SiteGround). Sin respuesta en Gmail a 28/12.
 
 ## restauWant
 

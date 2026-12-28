@@ -311,5 +311,17 @@ cuenta de Ads, y si GTM-K5SP3SZ es suyo o de Cover Manager.
 
 ### 19/12 16:09-16:12 — Emails a Bernardo (hilo «Comind / La Baja · Siguientes pasos»)
 - Resumen enviado: estado actual (sin cookies; «reservar» de GA4 falso; Ads y Meta como purchase), lo hecho (GTM nuevo, segundo GTM en Cover Manager por el ID de reserva para cruzar a futuro con TPV, Meta y CAPI por GTM) y lo que falta (de Poncho: admin GTM, CookieYes, Addingwell; acceso a Google Ads). Lo técnico de Cover Manager se contesta aparte.
-- Segundo email: web conectada a Claude (cambios de código/estilo a petición) y propuesta de conversiones: solo la reserva como conversión; teléfono y email clicables y medidos como eventos; WhatsApp según si lo atienden (chatbot como posible fase 2). Pendiente de respuesta de Bernardo.
+- Segundo email: web conectada a Claude (cambios de código/estilo a petición) y propuesta de conversiones: solo la reserva como conversión; teléfono y email clicables y medidos como eventos; WhatsApp según si lo atienden (chatbot como posible fase 2). Bernardo da el OK el 21/12 (ver abajo).
 - 19/12 16:18: respuesta enviada a Cover Manager (Bárbara Muñoz, hospitality@), con copia a Bernardo y a info@/admin@ de La Baja. Explica el montaje con segundo GTM y postMessage, y pregunta: 1) si es como lo montan sus clientes; 2) si el módulo puede lanzar un evento propio al confirmar la reserva, con el ID (hoy se detecta por el texto en pantalla); 3) si hay eventos en los pasos intermedios (día/zona/hora → datos personales → envío). Hilo marcado como leído y con estrella. No se preguntó por el campo GTM en plan Standard frente a Premium.
+
+### 21/12 — Respuesta de Bernardo y mis contestaciones (hilo «Comind / La Baja · Siguientes pasos», Gmail 1a27fae78c854877)
+- Bernardo (12:01, hora de Madrid): OK a que solo la reserva sea conversión, con teléfono y email como eventos, y al chatbot de WhatsApp en una fase 2 (Poncho no tiene ahora cómo atenderlo). Pregunta si Cover Manager se puede conectar sin Premium y si tengo el código de la web en local.
+- Le contesto (12:39): el GTM en Cover Manager funciona con el plan actual y está montado, sin publicar; sin el paquete Premium no hay integración avanzada, con cada paso de la reserva como evento. Trabajo directamente en producción: antes de cada cambio compruebo que hay copia en SiteGround y después reviso la web (procedimiento en [web/cambios-en-produccion.md](web/cambios-en-produccion.md)). Le pregunto cómo coordinarnos con Poncho para el código de acceso a SiteGround.
+- Segundo email (12:40): le recuerdo que sigo esperando el acceso a Google Ads.
+- Sin respuesta de Bernardo en Gmail a 28/12.
+
+### 28/12 — Recordatorio a Poncho (hilo «Comind / La Baja», Gmail 1a28d9c50fc07490)
+- Enviado a las 9:00 (Barcelona) a marin.poncho@gmail.com, con Bernardo en copia. Pide lo mismo que el 19/12: administrador de GTM, CookieYes y Addingwell. Poncho no había contestado al del 19/12. **No reenviarlo.**
+- No hay en Gmail invitación de La Baja a CookieYes ni a Addingwell (28/12).
+- Mi rol en GTM está **sin confirmar**: el conector no puede leer roles. Se mira en https://tagmanager.google.com/ > Administrar > Gestión de usuarios.
+- Google Ads: sigue pendiente (recordado a Bernardo el 21/12).

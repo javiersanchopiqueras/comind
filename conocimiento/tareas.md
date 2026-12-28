@@ -16,7 +16,7 @@ tarea en la tabla de horas de `clientes/la-baja/estado.md`.
 
 | # | Tarea | Quién | Depende de / bloqueo | Estado |
 |---|---|---|---|---|
-| 1 | Email a Poncho (Bernardo en copia): admin de GTM, CookieYes y Addingwell | Javi | — | ✅ Enviado 19/12 (marin.poncho@gmail.com) |
+| 1 | Email a Poncho (Bernardo en copia): admin de GTM, CookieYes y Addingwell | Javi | — | ✅ Enviado 19/12 (marin.poncho@gmail.com). Recordatorio enviado 28/12, 9:00, en el mismo hilo: no reenviar. Sin respuesta de Poncho a 28/12 |
 | 2 | Ver cómo se carga GTM-NGK54H7K y hacer inventario de lo que mide | Javi | Nada | En curso (19/12): pegado a mano en header.php de Divi. Su «reservar» de GA4 salta solo a los ~5 s de cargar /landing-page/, sin interacción ni parámetros: NO es una reserva. Detalle en clientes/la-baja/estado.md |
 | 3 | Search Console: crear, validar con fichero y dar propietario a Poncho | Javi | Nada | Pendiente |
 | 4 | GA4: revisar propiedad, volumen de eventos y configurar | Javi | Nada | En curso (19/12): revisada (sin eventos clave ni dimensiones personalizadas; «reservar» falso). Nombre decidido (19/12): reserva_confirmada (cambiado en GTM-PMBTGC98, sin publicar). Dimensión «ID de reserva» (reserva_id) creada en GA4. Falta marcar reserva_confirmada como evento clave el día del cambio, cuando llegue el primer evento (Javi, a mano: Administrar → Eventos clave → Nuevo evento clave) |
@@ -24,15 +24,15 @@ tarea en la tabla de horas de `clientes/la-baja/estado.md`.
 | 6 | GTM nuevo (GTM-PMBTGC98): replicar lo antiguo + GA4 + Meta + Consent Mode v2 | Javi | 2, 4, 5 | Pendiente. Mientras Poncho no da admin, Javi lo monta en un GTM suyo y luego exporta/importa (19/12). Contenedor de Cover Manager de momento: GTM-W6GDJ5VL |
 | 7 | Botones de llamar y cómo llegar en la web | Javi | Nada | Pendiente |
 | 8 | Botón de WhatsApp | — | Poncho no puede atenderlo (salvo automatizarlo). Bernardo: por ahora no se mete | Descartada por ahora |
-| 9 | CookieYes: instalar banner y conectarlo a Consent Mode v2 | Javi | Poncho se registra y da acceso (tarea 1) | Bloqueada |
-| 10 | Google Ads: acceso, sacar el histórico, revisar doble conversión y crear conversiones | Javi | Bernardo con Poncho recupera el acceso (llamada 17/12, 17 h) | Bloqueada |
+| 9 | CookieYes: instalar banner y conectarlo a Consent Mode v2 | Javi | Poncho se registra y da acceso (tarea 1) | Bloqueada. Sin invitación en Gmail a 28/12 |
+| 10 | Google Ads: acceso, sacar el histórico, revisar doble conversión y crear conversiones | Javi | Bernardo con Poncho recupera el acceso (llamada 17/12, 17 h) | Bloqueada. Recordado a Bernardo el 21/12; sin respuesta en Gmail a 28/12 |
 | 11 | Cover Manager: email a Hospitality (acceso y GTM en el módulo con el paquete Standard) y, con respuesta, medir la reserva | Javi | Nada: acceso desde el 19/12 | En curso: prueba segura del cambio de GTM (paso 3) |
-| 12 | Meta CAPI con Addingwell (GTM server-side) | Javi | Poncho se registra en Addingwell (tarea 1) | Bloqueada |
+| 12 | Meta CAPI con Addingwell (GTM server-side) | Javi | Poncho se registra en Addingwell (tarea 1) | Bloqueada. Sin invitación en Gmail a 28/12 |
 | 13 | Publicar el GTM nuevo en la web y quitar GTM-NGK54H7K | Javi | 6 a 12 probadas | Bloqueada |
 | 14 | Avisar a Bernardo y a Carles (Mister Ads) de las conversiones listas | Javi | 10, 13 | Bloqueada |
 | 15 | Ágora (venta) | Javi | 1 a 14 funcionando y horas que sobren | Más adelante |
 
-SiteGround (21/12): revisar copias de seguridad antes de tocar la web en producción (solo mirar). Bloqueado: el acceso pide un código que recibe Poncho; coordinar con él. Procedimiento para cambios en producción: clientes/la-baja/web/cambios-en-produccion.md.
+SiteGround (21/12): revisar copias de seguridad antes de tocar la web en producción (solo mirar). Bloqueado: el acceso pide un código que recibe Poncho. El 21/12 pregunté a Bernardo cómo coordinarnos con él; sin respuesta en Gmail a 28/12. Procedimiento para cambios en producción: clientes/la-baja/web/cambios-en-produccion.md.
 
 Lo que hace Bernardo (no son tareas mías; solo seguimiento): Google Ads con Poncho (llamada 17/12, 17 h),
 seguimiento a Poncho de mi email. Cover Manager: el 17/12 abrió un grupo de WhatsApp con Alejandra
@@ -147,4 +147,6 @@ Tag Assistant que todo dispara.
 | antes del 31/12 | La Baja: detectar si alguna cuenta es de Blended para traspasarla antes de que salgan | Gmail 10/12 |
 | confirmar | Contactos de paid media para Bernardo (pendiente desde el 03/11). El 16/12 Bernardo dice que Carles (Mister Ads), recomendación mía, hará la gestión de La Baja: confirmar con Javi si esto la cierra | Gmail 16/12 |
 
-- 19/12: esperar respuesta de Bernardo a la propuesta de conversiones (solo reserva; teléfono/email como eventos; WhatsApp/chatbot fase 2) Esperar respuesta de Cover Manager a las 3 preguntas técnicas (enviadas el 19/12).
+- ✅ 21/12: Bernardo da el OK a la propuesta de conversiones (solo reserva; teléfono/email como eventos; chatbot de WhatsApp en fase 2).
+- Confirmar mi rol en GTM (SIN CONFIRMAR a 28/12; el conector no lee roles): https://tagmanager.google.com/ > Administrar > Gestión de usuarios.
+- Esperar respuesta de Cover Manager a las 3 preguntas técnicas (enviadas el 19/12).
