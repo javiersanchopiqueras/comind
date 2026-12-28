@@ -31,8 +31,11 @@
   21/12: Bernardo da el OK a las conversiones (solo la reserva; teléfono y email como eventos; chatbot de
   WhatsApp, fase 2).
   **28/12, esperando a otros**: Poncho (admin de GTM, CookieYes y Addingwell; recordatorio enviado el 28/12 a
-  las 9:00, no reenviar) y Bernardo (Google Ads, recordado el 21/12 y el 28/12 a las 9:02, no reenviar; y cómo coordinarse con Poncho para el
-  código de SiteGround). Sin respuesta en Gmail a 28/12.
+  las 9:00, no reenviar; sin respuesta) y Google Ads. Bernardo contesta el 28/12 a las 16:53: habla con Poncho el
+  29/12 y espera que termine accesos y altas esta semana, empezando por Google Ads. Viaja del 30/12 al 4/1
+  (disponible por WhatsApp) y retoma los pendientes el 5/1. El código de SiteGround se lo pido yo a Poncho por
+  email, con Bernardo en copia. Cover Manager (21/12) insiste en que GTM exige Premium y no contesta a mis
+  3 preguntas técnicas.
 
 ## restauWant
 

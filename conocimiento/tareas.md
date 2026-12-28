@@ -25,14 +25,14 @@ tarea en la tabla de horas de `clientes/la-baja/estado.md`.
 | 7 | Botones de llamar y cómo llegar en la web | Javi | Nada | Pendiente |
 | 8 | Botón de WhatsApp | — | Poncho no puede atenderlo (salvo automatizarlo). Bernardo: por ahora no se mete | Descartada por ahora |
 | 9 | CookieYes: instalar banner y conectarlo a Consent Mode v2 | Javi | Poncho se registra y da acceso (tarea 1) | Bloqueada. Sin invitación en Gmail a 28/12 |
-| 10 | Google Ads: acceso, sacar el histórico, revisar doble conversión y crear conversiones | Javi | Bernardo con Poncho recupera el acceso (llamada 17/12, 17 h) | Bloqueada. Recordado a Bernardo el 21/12 y el 28/12, 9:02 (no reenviar); sin respuesta en Gmail a 28/12 |
+| 10 | Google Ads: acceso, sacar el histórico, revisar doble conversión y crear conversiones | Javi | Bernardo con Poncho recupera el acceso (llamada 17/12, 17 h) | Bloqueada. Recordado a Bernardo el 21/12 y el 28/12, 9:02 (no reenviar). Bernardo (28/12, 16:53): sigue pendiente; habla con Poncho el 29/12 y espera tenerlo esta semana, lo primero |
 | 11 | Cover Manager: email a Hospitality (acceso y GTM en el módulo con el paquete Standard) y, con respuesta, medir la reserva | Javi | Nada: acceso desde el 19/12 | En curso: prueba segura del cambio de GTM (paso 3) |
 | 12 | Meta CAPI con Addingwell (GTM server-side) | Javi | Poncho se registra en Addingwell (tarea 1) | Bloqueada. Sin invitación en Gmail a 28/12 |
 | 13 | Publicar el GTM nuevo en la web y quitar GTM-NGK54H7K | Javi | 6 a 12 probadas | Bloqueada |
 | 14 | Avisar a Bernardo y a Carles (Mister Ads) de las conversiones listas | Javi | 10, 13 | Bloqueada |
 | 15 | Ágora (venta) | Javi | 1 a 14 funcionando y horas que sobren | Más adelante |
 
-SiteGround (21/12): revisar copias de seguridad antes de tocar la web en producción (solo mirar). Bloqueado: el acceso pide un código que recibe Poncho. El 21/12 pregunté a Bernardo cómo coordinarnos con él; sin respuesta en Gmail a 28/12. Procedimiento para cambios en producción: clientes/la-baja/web/cambios-en-produccion.md.
+SiteGround (21/12): revisar copias de seguridad antes de tocar la web en producción (solo mirar). Bloqueado: el acceso pide un código que recibe Poncho. Bernardo (28/12): escribir directamente a Poncho con él en copia. Email sin escribir ni enviar todavía. Procedimiento para cambios en producción: clientes/la-baja/web/cambios-en-produccion.md.
 
 Lo que hace Bernardo (no son tareas mías; solo seguimiento): Google Ads con Poncho (llamada 17/12, 17 h),
 seguimiento a Poncho de mi email. Cover Manager: el 17/12 abrió un grupo de WhatsApp con Alejandra
@@ -149,4 +149,5 @@ Tag Assistant que todo dispara.
 
 - ✅ 21/12: Bernardo da el OK a la propuesta de conversiones (solo reserva; teléfono/email como eventos; chatbot de WhatsApp en fase 2).
 - Confirmar mi rol en GTM (SIN CONFIRMAR a 28/12; el conector no lee roles): https://tagmanager.google.com/ > Administrar > Gestión de usuarios.
-- Esperar respuesta de Cover Manager a las 3 preguntas técnicas (enviadas el 19/12).
+- ✅ Cover Manager contestó el 21/12 (9:45): GTM exige Premium; con él pasan el manual y ayudan. No responde a las 3 preguntas técnicas del 19/12.
+- 05/01: Bernardo vuelve y retoma los pendientes con Poncho (viaja del 30/12 al 4/1; disponible por WhatsApp). Ese día, comprobar qué accesos han llegado.

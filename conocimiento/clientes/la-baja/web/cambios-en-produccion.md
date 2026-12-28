@@ -4,7 +4,7 @@ Acordado por Javi el 21/12/2026. La web (WordPress, Divi) está en SiteGround y 
 pequeños se hacen directamente en producción, siempre con este orden.
 
 1. Entrar en SiteGround: https://my.siteground.com/ (el login pide un código que le llega a Poncho:
-   coordinar con él antes).
+   pedírselo antes por email, con Bernardo en copia; así lo indicó Bernardo el 28/12).
 2. Comprobar que hay copia de seguridad reciente (Site Tools > Seguridad > Copias de seguridad) y, si se
    puede, hacer una copia manual justo antes del cambio. Apuntar la fecha de la copia.
 3. Hacer el cambio.

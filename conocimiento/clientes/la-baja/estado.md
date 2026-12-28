@@ -318,7 +318,7 @@ cuenta de Ads, y si GTM-K5SP3SZ es suyo o de Cover Manager.
 - Bernardo (12:01, hora de Madrid): OK a que solo la reserva sea conversión, con teléfono y email como eventos, y al chatbot de WhatsApp en una fase 2 (Poncho no tiene ahora cómo atenderlo). Pregunta si Cover Manager se puede conectar sin Premium y si tengo el código de la web en local.
 - Le contesto (12:39): el GTM en Cover Manager funciona con el plan actual y está montado, sin publicar; sin el paquete Premium no hay integración avanzada, con cada paso de la reserva como evento. Trabajo directamente en producción: antes de cada cambio compruebo que hay copia en SiteGround y después reviso la web (procedimiento en [web/cambios-en-produccion.md](web/cambios-en-produccion.md)). Le pregunto cómo coordinarnos con Poncho para el código de acceso a SiteGround.
 - Segundo email (12:40): le recuerdo que sigo esperando el acceso a Google Ads.
-- Sin respuesta de Bernardo en Gmail a 28/12. Ese día le vuelvo a escribir por Google Ads (ver abajo).
+- Bernardo contesta el 28/12, después de que le vuelva a escribir por Google Ads (ver abajo).
 
 ### 28/12 — Recordatorio a Poncho (hilo «Comind / La Baja», Gmail 1a28d9c50fc07490)
 - Enviado a las 9:00 (Barcelona) a marin.poncho@gmail.com, con Bernardo en copia. Pide lo mismo que el 19/12: administrador de GTM, CookieYes y Addingwell. Poncho no había contestado al del 19/12. **No reenviarlo.**
@@ -328,3 +328,13 @@ cuenta de Ads, y si GTM-K5SP3SZ es suyo o de Cover Manager.
 ### 28/12 — Seguimiento de Google Ads a Bernardo (hilo «Comind / La Baja · Siguientes pasos», Gmail 1a27fae78c854877)
 - Enviado a las 9:02 (Barcelona) a bernardo@comind.es: le pregunto si pudo ver con Poncho el acceso a Google Ads, pido que inviten a info@javiersanchopiqueras.com cuando lo tengan y ofrezco mirarlo juntos si hay problemas para recuperarlo. **No reenviarlo.**
 - El acceso a Google Ads sigue pendiente.
+
+### 28/12 — Respuesta de Bernardo (16:53, hora de Madrid, mismo hilo)
+- Lo que pedimos a Poncho sigue pendiente. Bernardo habla con él el 29/12 y espera que termine accesos y altas esta semana, empezando por Google Ads. A 28/12 no ha llegado ninguno.
+- Bernardo viaja el miércoles 30/12, vuelve el lunes 4/1 y retoma los pendientes con Poncho el martes 5/1. Mientras, está en WhatsApp.
+- Espera que esa semana Poncho lo haya dado todo y yo haya podido terminar, para pasar a la ejecución de campañas.
+- Código de SiteGround: escribir directamente a Poncho, con Bernardo en copia.
+
+### 21/12 — Respuesta de Cover Manager (Bárbara Muñoz, 9:45, hora de Madrid, Gmail 1a2844034dc448ba)
+- Repite que la integración con GTM exige el pack Premium; una vez contratado, pasan el manual y ayudan con la integración.
+- No responde a las 3 preguntas técnicas del 19/12. El puente montado en GTM-W6GDJ5VL se probó con el paquete Standard (19/12) y sigue sin publicar.
