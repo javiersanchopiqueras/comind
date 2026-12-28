@@ -31,7 +31,7 @@
   21/12: Bernardo da el OK a las conversiones (solo la reserva; teléfono y email como eventos; chatbot de
   WhatsApp, fase 2).
   **28/12, esperando a otros**: Poncho (admin de GTM, CookieYes y Addingwell; recordatorio enviado el 28/12 a
-  las 9:00, no reenviar) y Bernardo (Google Ads, recordado el 21/12, y cómo coordinarse con Poncho para el
+  las 9:00, no reenviar) y Bernardo (Google Ads, recordado el 21/12 y el 28/12 a las 9:02, no reenviar; y cómo coordinarse con Poncho para el
   código de SiteGround). Sin respuesta en Gmail a 28/12.
 
 ## restauWant
