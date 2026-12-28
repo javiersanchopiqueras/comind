@@ -28,6 +28,7 @@
   Ads con Poncho a las 17 h; luego toca sacar el histórico de Ads. 19/12: ya tengo acceso a Cover Manager
   y sé dónde se cambia el GTM del módulo; antes de cambiarlo, prueba segura (tarea 11 en tareas.md). 19/12: el evento «reservar» de GA4 que manda
   GTM-NGK54H7K es falso: salta solo a los ~5 s de cargar /landing-page/; no hay histórico real de reservas en GA4.
+  19/12: Claude conectado a WordPress por API (solo lectura por defecto); PixelYourSite activo pero sin píxel, no manda nada a Meta.
   21/12: Bernardo da el OK a las conversiones (solo la reserva; teléfono y email como eventos; chatbot de
   WhatsApp, fase 2).
   **28/12, esperando a otros**: Poncho (admin de GTM, CookieYes y Addingwell; recordatorio enviado el 28/12 a

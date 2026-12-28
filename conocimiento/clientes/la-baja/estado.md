@@ -294,6 +294,11 @@ cuenta de Ads, y si GTM-K5SP3SZ es suyo o de Cover Manager.
 - Borrada la etiqueta «Google Analytics G-TEST000000» (destino creado solo por Google, con el ID fijo).
 - 19/12 10:23: puestos los IDs reales en las constantes de GTM-PMBTGC98 (G-XLEEWYJWHE, 16801398129, ygjuCPClscgbEPH6w8s-, 814326154178661). Sin publicar. Javi vuelve a poner NGK54H7K en Cover Manager y quita PMBTGC98 de Divi hasta el cambio definitivo.
 
+### WordPress conectado a Claude y PixelYourSite (19/12)
+- Claude entra en WordPress por la API REST (usuario claude-bot, administrador). Probado el 19/12. Detalle en [web/wordpress-y-pixelyoursite.md](web/wordpress-y-pixelyoursite.md).
+- PixelYourSite 11.4.8 (gratis) está activo pero **sin ID de píxel**: no manda nada a Meta, ni navegador ni CAPI. El píxel lo pone GTM-NGK54H7K.
+- El «Conversions API System User» que vio Bernardo no sale de PixelYourSite. Falta mirar en el Administrador de eventos si hoy llega algo por servidor.
+
 ### GA4: el evento «reservar» actual NO es una reserva (verificado 19/12)
 - Propiedad GA4 La Baja: properties/514618034 (G-XLEEWYJWHE). Sin dimensiones personalizadas ni eventos clave.
 - Eventos desde 2025: page_view, session_start, first_visit, user_engagement, scroll, click, file_download, form_start, form_submit y «reservar» (504).
