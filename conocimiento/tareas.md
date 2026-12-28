@@ -32,7 +32,7 @@ tarea en la tabla de horas de `clientes/la-baja/estado.md`.
 | 14 | Avisar a Bernardo y a Carles (Mister Ads) de las conversiones listas | Javi | 10, 13 | Bloqueada |
 | 15 | Ágora (venta) | Javi | 1 a 14 funcionando y horas que sobren | Más adelante |
 
-SiteGround (21/12): revisar copias de seguridad antes de tocar la web en producción (solo mirar). Bloqueado: el acceso pide un código que recibe Poncho. Bernardo (28/12): escribir directamente a Poncho con él en copia. Le contesté a las 17:13 pidiendo que, al hablar con Poncho el 29/12, le saque día y hora para el código y su móvil para WhatsApp. Esperar respuesta; no reenviar. Procedimiento para cambios en producción: clientes/la-baja/web/cambios-en-produccion.md.
+SiteGround (21/12): revisar copias de seguridad antes de tocar la web en producción (solo mirar). Bloqueado: el acceso pide un código que recibe Poncho. Bernardo (28/12): escribir directamente a Poncho con él en copia. Le contesté a las 17:13 pidiendo que, al hablar con Poncho el 29/12, le saque día y hora para el código y su móvil para WhatsApp. Contesta a las 17:15 que se lo comenta y me avisa: esperar su aviso; no hay que contestarle. Procedimiento para cambios en producción: clientes/la-baja/web/cambios-en-produccion.md.
 
 Lo que hace Bernardo (no son tareas mías; solo seguimiento): Google Ads con Poncho (llamada 17/12, 17 h),
 seguimiento a Poncho de mi email. Cover Manager: el 17/12 abrió un grupo de WhatsApp con Alejandra
