@@ -334,6 +334,7 @@ cuenta de Ads, y si GTM-K5SP3SZ es suyo o de Cover Manager.
 - Bernardo viaja el miércoles 30/12, vuelve el lunes 4/1 y retoma los pendientes con Poncho el martes 5/1. Mientras, está en WhatsApp.
 - Espera que esa semana Poncho lo haya dado todo y yo haya podido terminar, para pasar a la ejecución de campañas.
 - Código de SiteGround: escribir directamente a Poncho, con Bernardo en copia.
+- Le contesto a las 17:13 (Gmail 1a2bd6db63552ac5): por mi parte no hay problema; para terminar dependo de Poncho (administrador de Tag Manager, CookieYes, Addingwell y Google Ads). Le pido que el 29/12, al hablar con él, le saque: 1) qué día y hora le va bien pasarme el código de SiteGround (tenemos que coincidir); 2) su móvil, para escribirle por WhatsApp. Esperar respuesta. **No reenviar.**
 
 ### 21/12 — Respuesta de Cover Manager (Bárbara Muñoz, 9:45, hora de Madrid, Gmail 1a2844034dc448ba)
 - Repite que la integración con GTM exige el pack Premium; una vez contratado, pasan el manual y ayudan con la integración.
