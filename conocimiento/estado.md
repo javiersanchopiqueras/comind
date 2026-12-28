@@ -33,7 +33,7 @@
   **28/12, esperando a otros**: Poncho (admin de GTM, CookieYes y Addingwell; recordatorio enviado el 28/12 a
   las 9:00, no reenviar; sin respuesta) y Google Ads. Bernardo contesta el 28/12 a las 16:53: habla con Poncho el
   29/12 y espera que termine accesos y altas esta semana, empezando por Google Ads. Viaja del 30/12 al 4/1
-  (disponible por WhatsApp) y retoma los pendientes el 5/1. Le contesto a las 17:13: que mañana le
+  (disponible por WhatsApp) y retoma los pendientes el 5/1. Le contesto a las 17:13: que el 29/12 le
   saque a Poncho día y hora para el código de SiteGround y su móvil. Esperar esa respuesta; no reenviar. Cover Manager (21/12) insiste en que GTM exige Premium y no contesta a mis
   3 preguntas técnicas.
 
