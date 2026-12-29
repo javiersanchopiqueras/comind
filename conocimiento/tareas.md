@@ -25,7 +25,7 @@ tarea en la tabla de horas de `clientes/la-baja/estado.md`.
 | 7 | Botones de llamar y cómo llegar en la web | Javi | Nada | Pendiente |
 | 8 | Botón de WhatsApp | — | Poncho no puede atenderlo (salvo automatizarlo). Bernardo: por ahora no se mete | Descartada por ahora |
 | 9 | CookieYes: instalar banner y conectarlo a Consent Mode v2 | Javi | Poncho se registra y da acceso (tarea 1) | Bloqueada. Sin invitación en Gmail a 28/12 |
-| 10 | Google Ads: acceso, sacar el histórico, revisar doble conversión y crear conversiones | Javi | Bernardo con Poncho recupera el acceso (llamada 17/12, 17 h) | Bloqueada. Recordado a Bernardo el 21/12 y el 28/12, 9:02 (no reenviar). Bernardo (28/12, 16:53): sigue pendiente; habla con Poncho el 29/12 y espera tenerlo esta semana, lo primero |
+| 10 | Google Ads: acceso, sacar el histórico, revisar las conversiones de reserva que ya existen y crear las que falten | Javi | Nada: acceso desde el 29/12 | Pendiente. ✅ Acceso conseguido el 29/12 (administrador, cuenta 328-495-0321). Falta revisar «Reserva Cover» y «Reserva de cita» **antes de crear otra**: propuesto a Javi el 29/12, sin respuesta; no empezar sin su OK. Falta también el histórico |
 | 11 | Cover Manager: email a Hospitality (acceso y GTM en el módulo con el paquete Standard) y, con respuesta, medir la reserva | Javi | Nada: acceso desde el 19/12 | En curso: prueba segura del cambio de GTM (paso 3) |
 | 12 | Meta CAPI con Addingwell (GTM server-side) | Javi | Poncho se registra en Addingwell (tarea 1) | Bloqueada. Sin invitación en Gmail a 28/12. 19/12: PixelYourSite no manda nada a Meta (sin píxel); falta ver en Meta si llegan eventos por servidor |
 | 13 | Publicar el GTM nuevo en la web y quitar GTM-NGK54H7K | Javi | 6 a 12 probadas | Bloqueada |
@@ -108,7 +108,8 @@ seguimiento a Poncho de mi email. Cover Manager: el 17/12 abrió un grupo de Wha
 **9. CookieYes**: cuando Poncho dé acceso. Instalar en WordPress, conectar a Consent Mode v2 y GTM,
 categorías de cookies y textos legales. Plan gratuito.
 
-**10. Google Ads**: cuando Poncho recupere el acceso. Entrar en https://ads.google.com/. Primero sacar el
+**10. Google Ads**: ✅ acceso desde el 29/12 (datos de la cuenta en `clientes/la-baja/estado.md`). El conector de Claude
+solo lee: crear conversiones se hace en la interfaz o por otra vía, sin probar. Entrar en https://ads.google.com/. Primero sacar el
 histórico de campañas y gasto (sobre todo enero-junio de 2026): Bernardo cree que la pauta explica la
 mejora de ventas del primer semestre. Después revisar por qué
 la reserva da dos «Conversion» (AW-16801398129), crear las conversiones (las creo yo, confirmado) y

@@ -244,6 +244,7 @@ cuenta de Ads, y si GTM-K5SP3SZ es suyo o de Cover Manager.
 | Qué | Estado |
 |---|---|
 | Admin de GA4, GTM, Google Ads y Meta Business | Irán a javier@comind.es, que crea Bernardo |
+| Google Ads (328-495-0321) | ✅ Administrador desde el 29/12 con info@javiersanchopiqueras.com |
 | WordPress | Acceso admin (16/12) |
 | Cover Manager: paquete, API, GTM/GCLID/UTM en el widget | Acceso de Javi desde el 19/12; GTM en el módulo, en prueba |
 | Ágora: cómo se asocia reserva y ticket | Lo investiga Bernardo |
@@ -345,3 +346,23 @@ cuenta de Ads, y si GTM-K5SP3SZ es suyo o de Cover Manager.
 ### 21/12 — Respuesta de Cover Manager (Bárbara Muñoz, 9:45, hora de Madrid, Gmail 1a2844034dc448ba)
 - Repite que la integración con GTM exige el pack Premium; una vez contratado, pasan el manual y ayudan con la integración.
 - No responde a las 3 preguntas técnicas del 19/12. El puente montado en GTM-W6GDJ5VL se probó con el paquete Standard (19/12) y sigue sin publicar.
+
+### 29/12 — Google Ads: acceso conseguido
+Leído el 29/12 con el conector de Google Ads (solo lectura). No se ha cambiado nada en la cuenta.
+- Cuenta **328-495-0321**, «La Baja Marisquería | Restaurante Mexicano Madrid». Moneda **MXN** (pesos mexicanos, no
+  euros: ojo con los valores de conversión y los costes). Zona horaria Europe/Madrid. No cuelga de ningún MCC en el listado.
+- info@javiersanchopiqueras.com es administrador desde el 29/12 a las 12:30 (invitó Poncho); bernardo@comind.es, desde las 12:29.
+- El conector solo lee. Para crear conversiones hay que hacerlo en la interfaz o por otra vía, aún sin probar.
+- Últimos 30 días: sin gasto ni clics. Campañas en pausa: PMAX, Campaña de Búsqueda, Auténticos Sabores de México,
+  [Talent] Local, [Talent] Campaña Búsqueda y [Talent] Campaña Inglés.
+
+| Conversión | ID | Categoría | Estado |
+|---|---|---|---|
+| Reserva Cover | 7060418137 | SIGNUP | Web, habilitada y principal |
+| Reserva de cita | 7399559920 | BOOK_APPOINTMENT | Web, habilitada y principal |
+| Envío de formulario para clientes potenciales | 6947026724 | Sin anotar | Web, habilitada y principal |
+| Reservacion | 7060489368 | Sin anotar | Eliminada |
+| Importadas de GA4 (dos purchase y una reserva) | Sin anotar | Sin anotar | HIDDEN |
+
+- **Sin comprobar**: si alguna recibe datos, qué etiqueta las dispara y a cuál corresponde `ygjuCPClscgbEPH6w8s-`.
+- Pendiente: revisar las de reserva antes de crear otra, para no duplicar. Propuesto a Javi el 29/12, sin respuesta: no empezar.
