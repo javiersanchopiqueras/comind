@@ -410,6 +410,8 @@ Leído el 29/12 con el conector de Google Ads (solo lectura). No se ha cambiado 
 - Compila en vista rápida. **Sin publicar y sin probar en la web.** GTM-PMBTGC98 no está instalado en la portada (comprobado el
   29/12: solo carga GTM-NGK54H7K), así que el banner no se ve todavía.
 - Al probar: el banner sale; al rechazar no dispara Meta; al aceptar, Meta PageView una sola vez; y la reserva.
-- Por revisar en el panel de CookieYes (https://app.cookieyes.com/): «Support GCM» activado; «Allow Google tags to fire before
-  consent» activado si se quieren los avisos sin cookies de Google (modo avanzado); dominio, idioma y textos del banner.
+- Script leído el 29/12 (sin abrir el panel): está registrado para www.labajamarisqueriamexicana.com; ya manda el consentimiento a
+  Google y el evento `cookie_consent_update`; publicado **solo en inglés**, sin enlace a la política de cookies; y con el modo avanzado de Google **desactivado**.
+- Por cambiar en el panel (https://app.cookieyes.com/): idioma español y «Allow Google tags to fire before consent» activado. Con
+  él apagado, CookieYes bloquea gtag.js hasta que se acepta, y lo decidido es que Google sí funcione sin cookies (Consent Mode v2).
 - Fuera del alcance del banner: lo que carga Cover Manager dentro de su iframe (GTM-K5SP3SZ), que es otro dominio.
