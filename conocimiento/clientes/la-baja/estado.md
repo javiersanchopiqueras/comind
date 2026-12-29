@@ -175,7 +175,7 @@ Implementación completa en GTM-PMBTGC98 con IDs FALSOS (19/12, sin publicar; co
 - El receptor genera reserva_id único por reserva.
 - Ojo: el Google tag de GA4 activó solo la recogida automática de datos proporcionados por el usuario
   (email/teléfono/dirección): revisar y desactivar en el Google tag antes de producción.
-- Sin CMP todavía: las etiquetas de Meta no dispararán hasta que haya consentimiento (CookieYes).
+- CMP: CookieYes montado el 29/12 sin publicar (ver «29/12 — CookieYes»). Las etiquetas de Meta solo disparan con consentimiento.
 Pendiente: probarlo desde la web y confirmar la URL de redirección contra NGK54H7K.
 Contenedor de Cover Manager: **GTM-5GMKJ5CZ** (cuenta de La Baja, creado el 29/12, sin publicar). El provisional era GTM-W6GDJ5VL (cuenta de Javi, 19/12). El de la web es GTM-PMBTGC98.
 Respuesta de Hospitality (Bárbara Muñoz, Loyalty Specialist, 18/12 09:08 hora de Madrid, en el hilo del 17/12;
@@ -395,3 +395,21 @@ Leído el 29/12 con el conector de Google Ads (solo lectura). No se ha cambiado 
 - **Corrección**: el provisional GTM-W6GDJ5VL no estaba «sin publicar»: su versión 2, con el puente, está publicada desde el
   19/12 a las 11:11 (hora de Madrid). No consta quién la publicó. Solo actúa donde esté instalado ese ID. Sin comprobar hoy qué ID
   hay en Cover Manager; según lo apuntado el 19/12, Javi volvía a poner GTM-NGK54H7K. El provisional no se ha tocado.
+
+### 29/12 — CookieYes: montado en GTM-PMBTGC98 (sin publicar)
+- Javi ya tiene el script de CookieYes (lo pega él el 29/12). Clave del sitio: `31b8575d457631ca2adc75241071d906`
+  (script: https://cdn-cookieyes.com/client_data/31b8575d457631ca2adc75241071d906/script.js). No consta si Javi tiene además
+  acceso al panel de CookieYes ni quién creó la cuenta.
+- Puesto por GTM, no pegado en la web, porque Consent Mode v2 va en el GTM nuevo (tareas 6 y 9). **No pegar también el script en
+  la web**: se cargaría dos veces.
+- En GTM-PMBTGC98 (espacio 2): plantilla oficial «CookieYes CMP» de la galería (cookieyeshq, versión 1cbd2d6; permisos: cargar su
+  script, leer su cookie, consentimiento y tres ajustes del dataLayer), activador 33 «Consent Initialization - Todas las páginas» y etiqueta 34
+  «CookieYes - CMP + Consent Mode v2». Por defecto todo denegado salvo security_storage; espera de 2.000 ms.
+- Activador 35 «CE - cookie_consent_update (CookieYes)», añadido a «Meta - Píxel base + PageView» para que mida también la página
+  en la que se acepta el banner (una vez por página).
+- Compila en vista rápida. **Sin publicar y sin probar en la web.** GTM-PMBTGC98 no está instalado en la portada (comprobado el
+  29/12: solo carga GTM-NGK54H7K), así que el banner no se ve todavía.
+- Al probar: el banner sale; al rechazar no dispara Meta; al aceptar, Meta PageView una sola vez; y la reserva.
+- Por revisar en el panel de CookieYes (https://app.cookieyes.com/): «Support GCM» activado; «Allow Google tags to fire before
+  consent» activado si se quieren los avisos sin cookies de Google (modo avanzado); dominio, idioma y textos del banner.
+- Fuera del alcance del banner: lo que carga Cover Manager dentro de su iframe (GTM-K5SP3SZ), que es otro dominio.
