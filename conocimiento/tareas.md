@@ -28,7 +28,7 @@ tarea en la tabla de horas de `clientes/la-baja/estado.md`.
 | 10 | Google Ads: acceso, sacar el histórico, revisar las conversiones de reserva que ya existen y crear las que falten | Javi | Nada: acceso desde el 29/12 | Pendiente. ✅ Acceso conseguido el 29/12 (administrador, cuenta 328-495-0321). Falta revisar «Reserva Cover» y «Reserva de cita» **antes de crear otra**: Javi lo deja para más adelante (29/12): no empezar hasta que lo pida. Falta también el histórico |
 | 11 | Cover Manager: email a Hospitality (acceso y GTM en el módulo con el paquete Standard) y, con respuesta, medir la reserva | Javi | Nada: acceso desde el 19/12 | En curso: prueba segura del cambio de GTM (paso 3) |
 | 12 | Meta CAPI con Addingwell (GTM server-side) | Javi | Código de SiteGround (Poncho) para el subdominio | Pendiente, sin configurar nada. ✅ Acceso a Addingwell desde el 29/12 (Javi). 19/12: PixelYourSite no manda nada a Meta (sin píxel); falta ver en Meta si llegan eventos por servidor |
-| 13 | Publicar el GTM nuevo en la web y quitar GTM-NGK54H7K | Javi | **OK de Bernardo** al email del 29/12, 13:19, y 6 a 12 probadas | Bloqueada: a la espera de su respuesta (no reenviar). Le pregunto si lo hago lo antes posible o lo sincronizamos. Apuntar la fecha del cambio: los datos de antes y después no serán comparables |
+| 13 | Publicar el GTM nuevo en la web y quitar GTM-NGK54H7K | Javi | **OK de Bernardo** al email del 29/12, 13:19, y 6 a 12 probadas | Bloqueada: Bernardo contesta el 29/12 con su calendario de campañas, pero no da el OK (no reenviar el email). Objetivo propuesto a Javi, **sin confirmar**: publicado y probado antes del 7/1. Le pregunto si lo hago lo antes posible o lo sincronizamos. Apuntar la fecha del cambio: los datos de antes y después no serán comparables |
 | 14 | Avisar a Bernardo y a Carles (Mister Ads) de las conversiones listas | Javi | 10, 13 | Bloqueada |
 | 15 | Ágora (venta) | Javi | 1 a 14 funcionando y horas que sobren | Más adelante |
 
@@ -155,3 +155,4 @@ Tag Assistant que todo dispara.
 - ✅ 29/12: Javi confirma que ya es administrador en el GTM de La Baja.
 - ✅ Cover Manager contestó el 21/12 (9:45): GTM exige Premium; con él pasan el manual y ayudan. No responde a las 3 preguntas técnicas del 19/12.
 - 05/01: Bernardo vuelve y retoma los pendientes con Poncho (viaja del 30/12 al 4/1; disponible por WhatsApp). Ese día, comprobar qué accesos han llegado.
+- 07/01 (jueves): Bernardo presenta a Poncho el diagnóstico y el plan de marca. Fechas tentativas de Bernardo: Google Ads después del 11/01 (si Poncho aprueba, con Carles), sesión de fotos el 12/01 y Meta después del 15/01.

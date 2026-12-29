@@ -450,3 +450,13 @@ Leído el 29/12 con el conector de Google Ads (solo lectura). No se ha cambiado 
   «reservar» actual de GA4 no mide reservas. Hay que apuntar la fecha del cambio.
 - Le pregunto si quiere más cambios en la web, y si lo hago lo antes posible o lo sincronizamos.
 - Antes, a las 12:35, Bernardo había contestado al email de las 12:33: el punto 4 (GTM) ya estaba y faltaban del 1 al 3.
+
+### 29/12 — Calendario de Bernardo (mensaje pegado por Javi en el chat; no está en el hilo del email)
+Todo tentativo, según Bernardo («así es más o menos como lo visualizo»):
+1. Jueves 7/1/2027: se reúne con Poncho para presentarle el diagnóstico y el plan de marca, que incluye qué campañas hacer y
+   su presupuesto variable. Si Poncho lo aprueba, Bernardo le da el brief a Carles para empezar la gestión.
+2. Google Ads: seguramente después del 11/1, según lo que tarde Carles en configurarlas.
+3. 12/1: sesión de fotos para las campañas y las redes.
+4. Meta: después del 15/1, más o menos.
+- **No contesta a lo que le pregunté**: ni da el OK a producción ni dice si lo hago ya o lo sincronizamos. **Producción sigue bloqueada.**
+- Objetivo propuesto a Javi, sin confirmar: tener la medición publicada y probada antes del 7/1.

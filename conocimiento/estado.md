@@ -37,6 +37,8 @@
   **29/12, 13:19, email enviado a Bernardo (no reenviar): espero su OK para pasar a producción.** Hasta entonces no se
   publica ni se toca nada en producción. Le cuento que ya tengo todos los accesos y qué haría en el cambio
   (detalle en [estado de La Baja](clientes/la-baja/estado.md)).
+  **Bernardo contesta el 29/12 con su calendario, pero sin dar el OK: producción sigue bloqueada.** Fechas tentativas suyas:
+  7/1 reunión con Poncho; Google Ads después del 11/1, si Poncho aprueba el plan; 12/1 sesión de fotos; Meta después del 15/1.
   **29/12: Javi ya tiene el script de CookieYes**; montado en GTM-PMBTGC98 con Consent Mode v2, sin publicar ni probar. De
   Poncho ya no falta nada: Javi tiene su móvil, SiteGround, GTM, CookieYes y Addingwell (29/12). **Consent Mode en modo
   básico** (decisión de Javi, 29/12).
