@@ -412,6 +412,23 @@ Leído el 29/12 con el conector de Google Ads (solo lectura). No se ha cambiado 
 - Al probar: el banner sale; al rechazar no dispara Meta; al aceptar, Meta PageView una sola vez; y la reserva.
 - Script leído el 29/12 (sin abrir el panel): está registrado para www.labajamarisqueriamexicana.com; ya manda el consentimiento a
   Google y el evento `cookie_consent_update`; publicado **solo en inglés**, sin enlace a la política de cookies; y con el modo avanzado de Google **desactivado**.
-- Por cambiar en el panel (https://app.cookieyes.com/): idioma español y «Allow Google tags to fire before consent» activado. Con
-  él apagado, CookieYes bloquea gtag.js hasta que se acepta, y lo decidido es que Google sí funcione sin cookies (Consent Mode v2).
+- Por cambiar en el panel (https://app.cookieyes.com/): idioma español y enlace a la política de cookies
+  (https://www.labajamarisqueriamexicana.com/politica-de-cookies/). «Allow Google tags to fire before consent» se queda
+  **desactivado** (modo básico, ver abajo).
 - Fuera del alcance del banner: lo que carga Cover Manager dentro de su iframe (GTM-K5SP3SZ), que es otro dominio.
+
+### 29/12 — Consent Mode en modo básico y accesos
+- **Decisión de Javi (29/12): modo básico, no avanzado**, por el poco tráfico. Si se acepta, se mide; si no, no se dispara nada, tampoco Google.
+  Los datos bajarán respecto a hoy, que se mide sin banner.
+- Aplicado en GTM-PMBTGC98, **sin publicar**: GA4 exige analytics_storage; Google Ads, vinculación de conversiones y Meta exigen
+  ad_storage. Las etiquetas base disparan al cargar si ya hay consentimiento, o al aceptar el banner, una vez por página.
+- GTM-5GMKJ5CZ no necesita cambios: solo avisa a la web de la reserva; no mide ni guarda cookies.
+- **Consentimiento y reserva**: el módulo es un iframe de www.covermanager.com en 7 páginas (portada, /reserva/, 4 landings y
+  /restaurante-mexicano-en-madrid/; código leído el 29/12). El consentimiento no llega al iframe, pero no hace falta: el iframe avisa por
+  postMessage y las etiquetas disparan en la web, donde está el consentimiento. No hay enlaces a Cover Manager fuera del iframe en el código de las páginas.
+- No se mediría la reserva hecha fuera de la web (enlace directo a Cover Manager, p. ej. desde la ficha de Google o Instagram).
+- Por probar: reserva aceptando (una de cada en GA4, Ads y Meta), rechazando (nada) y sin tocar el banner (nada); y aceptar solo
+  publicidad, porque CookieYes asocia gtag.js a la categoría de analítica y podría bloquear Google Ads en ese caso.
+- Accesos confirmados por Javi (29/12): móvil de Poncho (no se guarda en el repo), SiteGround (están el dominio y la web), administrador de
+  GTM, CookieYes y Addingwell. Ha visto copias de seguridad diarias en SiteGround; número y retención sin confirmar.
+- Paso a producción: **sin OK**; depende de lo que conteste Bernardo.

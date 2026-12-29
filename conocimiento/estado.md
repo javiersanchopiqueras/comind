@@ -38,7 +38,8 @@
   faltan CookieYes y su móvil para SiteGround, a ser posible antes del viaje del 30/12. Los otros dos puntos del
   email, administrador de GTM y acceso a Addingwell, ya están: Javi confirma el 29/12 que los tiene.
   **29/12: Javi ya tiene el script de CookieYes**; montado en GTM-PMBTGC98 con Consent Mode v2, sin publicar ni probar. De
-  Poncho queda solo su móvil para SiteGround.
+  Poncho ya no falta nada: Javi tiene su móvil, SiteGround, GTM, CookieYes y Addingwell (29/12). **Consent Mode en modo
+  básico** (decisión de Javi, 29/12). Producción, sin OK: depende de Bernardo.
   29/12: creado en la cuenta de La Baja el contenedor de Cover Manager, **GTM-5GMKJ5CZ**, sin publicar ni probar.
   **28/12, esperando a otros**: Poncho (CookieYes, ya resuelto el 29/12; recordatorio enviado el 28/12 a
   las 9:00, no reenviar; sin respuesta). Bernardo contesta el 28/12 a las 16:53: habla con Poncho el

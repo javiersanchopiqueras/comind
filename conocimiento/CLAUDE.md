@@ -33,7 +33,8 @@ Comind solo cuenta como canal de referidos.
   primero el precio normal y la rebaja como puntual. Referencia de setup por cliente: ~1.000 €, entre 500
   y 1.500 según el caso.
 - Consentimiento: sin consentimiento de marketing no se envía nada a Meta, TikTok ni Pinterest, aunque
-  vaya con hash. Lo único sin cookies es Google con Consent Mode v2.
+  vaya con hash. Lo único que puede ir sin cookies es Google con Consent Mode v2 avanzado.
+  Excepción, La Baja: modo básico, sin aceptación no se dispara nada, tampoco Google (29/12/2026).
 - Data Studio, nunca Looker Studio.
 - Frases prohibidas: «sin compromiso», «sin humo», «brutal», «cuello de botella», «hecho un lío»,
   «hablamos» como cierre.
