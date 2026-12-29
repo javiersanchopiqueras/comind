@@ -16,7 +16,7 @@ tarea en la tabla de horas de `clientes/la-baja/estado.md`.
 
 | # | Tarea | Quién | Depende de / bloqueo | Estado |
 |---|---|---|---|---|
-| 1 | Email a Poncho (Bernardo en copia): admin de GTM, CookieYes y Addingwell | Javi | — | ✅ Enviado 19/12 (marin.poncho@gmail.com). Recordatorio enviado 28/12, 9:00, en el mismo hilo: no reenviar. Sin respuesta de Poncho a 28/12. Reclamado a Bernardo el 29/12, 12:33 (no reenviar): a la espera. ✅ Admin de GTM conseguido (Javi, 29/12); faltan CookieYes y Addingwell |
+| 1 | Email a Poncho (Bernardo en copia): admin de GTM, CookieYes y Addingwell | Javi | — | ✅ Enviado 19/12 (marin.poncho@gmail.com). Recordatorio enviado 28/12, 9:00, en el mismo hilo: no reenviar. Sin respuesta de Poncho a 28/12. Reclamado a Bernardo el 29/12, 12:33 (no reenviar): a la espera. ✅ Admin de GTM y acceso a Addingwell conseguidos (Javi, 29/12); falta CookieYes |
 | 2 | Ver cómo se carga GTM-NGK54H7K y hacer inventario de lo que mide | Javi | Nada | En curso (19/12): pegado a mano en header.php de Divi. Su «reservar» de GA4 salta solo a los ~5 s de cargar /landing-page/, sin interacción ni parámetros: NO es una reserva. Detalle en clientes/la-baja/estado.md |
 | 3 | Search Console: crear, validar con fichero y dar propietario a Poncho | Javi | Nada | Pendiente |
 | 4 | GA4: revisar propiedad, volumen de eventos y configurar | Javi | Nada | En curso (19/12): revisada (sin eventos clave ni dimensiones personalizadas; «reservar» falso). Nombre decidido (19/12): reserva_confirmada (cambiado en GTM-PMBTGC98, sin publicar). Dimensión «ID de reserva» (reserva_id) creada en GA4. Falta marcar reserva_confirmada como evento clave el día del cambio, cuando llegue el primer evento (Javi, a mano: Administrar → Eventos clave → Nuevo evento clave) |
@@ -27,7 +27,7 @@ tarea en la tabla de horas de `clientes/la-baja/estado.md`.
 | 9 | CookieYes: instalar banner y conectarlo a Consent Mode v2 | Javi | Poncho se registra y da acceso (tarea 1) | Bloqueada. Sin invitación en Gmail a 28/12 |
 | 10 | Google Ads: acceso, sacar el histórico, revisar las conversiones de reserva que ya existen y crear las que falten | Javi | Nada: acceso desde el 29/12 | Pendiente. ✅ Acceso conseguido el 29/12 (administrador, cuenta 328-495-0321). Falta revisar «Reserva Cover» y «Reserva de cita» **antes de crear otra**: Javi lo deja para más adelante (29/12): no empezar hasta que lo pida. Falta también el histórico |
 | 11 | Cover Manager: email a Hospitality (acceso y GTM en el módulo con el paquete Standard) y, con respuesta, medir la reserva | Javi | Nada: acceso desde el 19/12 | En curso: prueba segura del cambio de GTM (paso 3) |
-| 12 | Meta CAPI con Addingwell (GTM server-side) | Javi | Poncho se registra en Addingwell (tarea 1) | Bloqueada. Sin invitación en Gmail a 28/12. 19/12: PixelYourSite no manda nada a Meta (sin píxel); falta ver en Meta si llegan eventos por servidor |
+| 12 | Meta CAPI con Addingwell (GTM server-side) | Javi | Código de SiteGround (Poncho) para el subdominio | Pendiente, sin configurar nada. ✅ Acceso a Addingwell desde el 29/12 (Javi). 19/12: PixelYourSite no manda nada a Meta (sin píxel); falta ver en Meta si llegan eventos por servidor |
 | 13 | Publicar el GTM nuevo en la web y quitar GTM-NGK54H7K | Javi | 6 a 12 probadas | Bloqueada |
 | 14 | Avisar a Bernardo y a Carles (Mister Ads) de las conversiones listas | Javi | 10, 13 | Bloqueada |
 | 15 | Ágora (venta) | Javi | 1 a 14 funcionando y horas que sobren | Más adelante |
@@ -131,7 +131,7 @@ no quitar al usuario «F.». Carles (Mister Ads) gestiona las campañas sobre mi
 4. Medir la reserva confirmada y que llegue a GA4, Google Ads y Meta (y luego CAPI).
 5. Probar con una reserva de prueba y liberarla.
 
-**12. Meta CAPI con Addingwell**: antes, en el Administrador de eventos, ver si hoy llegan eventos por la API de conversiones (19/12: PixelYourSite no los manda). Cuando Poncho dé acceso, crear el contenedor server-side, el
+**12. Meta CAPI con Addingwell**: antes, en el Administrador de eventos, ver si hoy llegan eventos por la API de conversiones (19/12: PixelYourSite no los manda). Con el acceso a Addingwell (✅ 29/12), crear el contenedor server-side, el
 subdominio en SiteGround (https://my.siteground.com/) y la etiqueta de CAPI con deduplicación.
 
 **13. Publicar**: con todo probado, cambiar en WordPress GTM-NGK54H7K por GTM-PMBTGC98 y verificar con

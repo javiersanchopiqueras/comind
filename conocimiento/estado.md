@@ -35,9 +35,9 @@
   en los últimos 30 días y todas las campañas en pausa. Ya hay conversiones que parecen de reserva: revisarlas
   antes de crear otra (Javi lo deja para más adelante). El conector solo lee.
   **29/12, 12:33, email enviado a Bernardo (no reenviar), a la espera de respuesta**: ya tengo Google Ads; de Poncho
-  faltan CookieYes, Addingwell y su móvil para SiteGround, a ser posible antes del viaje del 30/12. El cuarto punto del
-  email, administrador de GTM, ya está: Javi confirma el 29/12 que lo tiene.
-  **28/12, esperando a otros**: Poncho (CookieYes y Addingwell; recordatorio enviado el 28/12 a
+  faltan CookieYes y su móvil para SiteGround, a ser posible antes del viaje del 30/12. Los otros dos puntos del
+  email, administrador de GTM y acceso a Addingwell, ya están: Javi confirma el 29/12 que los tiene.
+  **28/12, esperando a otros**: Poncho (CookieYes; recordatorio enviado el 28/12 a
   las 9:00, no reenviar; sin respuesta). Bernardo contesta el 28/12 a las 16:53: habla con Poncho el
   29/12 y espera que termine accesos y altas esta semana, empezando por Google Ads. Viaja del 30/12 al 4/1
   (disponible por WhatsApp) y retoma los pendientes el 5/1. Le contesto a las 17:13: que el 29/12 le

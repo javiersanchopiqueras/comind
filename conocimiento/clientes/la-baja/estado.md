@@ -380,3 +380,7 @@ Leído el 29/12 con el conector de Google Ads (solo lectura). No se ha cambiado 
   puede leer los roles. Resuelve el punto 4 del email a Bernardo de las 12:33 y lo que estaba «sin confirmar» el 28/12.
 - De Poncho quedan tres cosas: CookieYes, Addingwell y su móvil para SiteGround.
 - El segundo contenedor (el de Cover Manager) ya se puede crear en la cuenta de La Baja. **Sin crear**: propuesto a Javi, sin respuesta.
+
+### 29/12 — Addingwell: acceso conseguido
+- Javi confirma que ya tiene acceso a Addingwell. Resuelve el punto 2 del email a Bernardo de las 12:33. No se ha configurado nada.
+- De Poncho quedan dos cosas: CookieYes y su móvil para SiteGround (hace falta también para el subdominio de la CAPI).
