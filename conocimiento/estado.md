@@ -33,7 +33,9 @@
   WhatsApp, fase 2).
   **29/12: acceso a Google Ads conseguido** (cuenta 328-495-0321, soy administrador; Bernardo también). Sin gasto
   en los últimos 30 días y todas las campañas en pausa. Ya hay conversiones que parecen de reserva: revisarlas
-  antes de crear otra (propuesto a Javi, sin respuesta). El conector solo lee.
+  antes de crear otra (Javi lo deja para más adelante). El conector solo lee.
+  **29/12, 12:33, email enviado a Bernardo (no reenviar), a la espera de respuesta**: ya tengo Google Ads; de Poncho
+  faltan CookieYes, Addingwell, su móvil para SiteGround y administrador de GTM, a ser posible antes del viaje del 30/12.
   **28/12, esperando a otros**: Poncho (admin de GTM, CookieYes y Addingwell; recordatorio enviado el 28/12 a
   las 9:00, no reenviar; sin respuesta). Bernardo contesta el 28/12 a las 16:53: habla con Poncho el
   29/12 y espera que termine accesos y altas esta semana, empezando por Google Ads. Viaja del 30/12 al 4/1

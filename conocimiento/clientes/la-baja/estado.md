@@ -365,4 +365,12 @@ Leído el 29/12 con el conector de Google Ads (solo lectura). No se ha cambiado 
 | Importadas de GA4 (dos purchase y una reserva) | Sin anotar | Sin anotar | HIDDEN |
 
 - **Sin comprobar**: si alguna recibe datos, qué etiqueta las dispara y a cuál corresponde `ygjuCPClscgbEPH6w8s-`.
-- Pendiente: revisar las de reserva antes de crear otra, para no duplicar. Propuesto a Javi el 29/12, sin respuesta: no empezar.
+- Pendiente: revisar las de reserva antes de crear otra, para no duplicar. Javi lo deja para más adelante (29/12): no empezar hasta que lo pida.
+
+### 29/12 — Email a Bernardo: qué falta de Poncho (12:33, hilo «Comind / La Baja · Siguientes pasos»)
+- Enviado con el «envíalo» de Javi. **No reenviarlo.** Estado: a la espera de respuesta.
+- Le digo que ya tengo acceso a Google Ads y que faltan cuatro cosas de Poncho, a ser posible antes de su viaje (30/12):
+  1. Registro en CookieYes y acceso.
+  2. Registro en Addingwell y acceso.
+  3. Su móvil, para coordinar la entrada a SiteGround.
+  4. Administrador en Google Tag Manager. Mi rol actual sigue sin comprobar: el conector da error de permisos al leer usuarios.

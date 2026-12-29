@@ -16,7 +16,7 @@ tarea en la tabla de horas de `clientes/la-baja/estado.md`.
 
 | # | Tarea | Quién | Depende de / bloqueo | Estado |
 |---|---|---|---|---|
-| 1 | Email a Poncho (Bernardo en copia): admin de GTM, CookieYes y Addingwell | Javi | — | ✅ Enviado 19/12 (marin.poncho@gmail.com). Recordatorio enviado 28/12, 9:00, en el mismo hilo: no reenviar. Sin respuesta de Poncho a 28/12 |
+| 1 | Email a Poncho (Bernardo en copia): admin de GTM, CookieYes y Addingwell | Javi | — | ✅ Enviado 19/12 (marin.poncho@gmail.com). Recordatorio enviado 28/12, 9:00, en el mismo hilo: no reenviar. Sin respuesta de Poncho a 28/12. Reclamado a Bernardo el 29/12, 12:33 (no reenviar): a la espera |
 | 2 | Ver cómo se carga GTM-NGK54H7K y hacer inventario de lo que mide | Javi | Nada | En curso (19/12): pegado a mano en header.php de Divi. Su «reservar» de GA4 salta solo a los ~5 s de cargar /landing-page/, sin interacción ni parámetros: NO es una reserva. Detalle en clientes/la-baja/estado.md |
 | 3 | Search Console: crear, validar con fichero y dar propietario a Poncho | Javi | Nada | Pendiente |
 | 4 | GA4: revisar propiedad, volumen de eventos y configurar | Javi | Nada | En curso (19/12): revisada (sin eventos clave ni dimensiones personalizadas; «reservar» falso). Nombre decidido (19/12): reserva_confirmada (cambiado en GTM-PMBTGC98, sin publicar). Dimensión «ID de reserva» (reserva_id) creada en GA4. Falta marcar reserva_confirmada como evento clave el día del cambio, cuando llegue el primer evento (Javi, a mano: Administrar → Eventos clave → Nuevo evento clave) |
@@ -25,14 +25,14 @@ tarea en la tabla de horas de `clientes/la-baja/estado.md`.
 | 7 | Botones de llamar y cómo llegar en la web | Javi | Nada | Pendiente |
 | 8 | Botón de WhatsApp | — | Poncho no puede atenderlo (salvo automatizarlo). Bernardo: por ahora no se mete | Descartada por ahora |
 | 9 | CookieYes: instalar banner y conectarlo a Consent Mode v2 | Javi | Poncho se registra y da acceso (tarea 1) | Bloqueada. Sin invitación en Gmail a 28/12 |
-| 10 | Google Ads: acceso, sacar el histórico, revisar las conversiones de reserva que ya existen y crear las que falten | Javi | Nada: acceso desde el 29/12 | Pendiente. ✅ Acceso conseguido el 29/12 (administrador, cuenta 328-495-0321). Falta revisar «Reserva Cover» y «Reserva de cita» **antes de crear otra**: propuesto a Javi el 29/12, sin respuesta; no empezar sin su OK. Falta también el histórico |
+| 10 | Google Ads: acceso, sacar el histórico, revisar las conversiones de reserva que ya existen y crear las que falten | Javi | Nada: acceso desde el 29/12 | Pendiente. ✅ Acceso conseguido el 29/12 (administrador, cuenta 328-495-0321). Falta revisar «Reserva Cover» y «Reserva de cita» **antes de crear otra**: Javi lo deja para más adelante (29/12): no empezar hasta que lo pida. Falta también el histórico |
 | 11 | Cover Manager: email a Hospitality (acceso y GTM en el módulo con el paquete Standard) y, con respuesta, medir la reserva | Javi | Nada: acceso desde el 19/12 | En curso: prueba segura del cambio de GTM (paso 3) |
 | 12 | Meta CAPI con Addingwell (GTM server-side) | Javi | Poncho se registra en Addingwell (tarea 1) | Bloqueada. Sin invitación en Gmail a 28/12. 19/12: PixelYourSite no manda nada a Meta (sin píxel); falta ver en Meta si llegan eventos por servidor |
 | 13 | Publicar el GTM nuevo en la web y quitar GTM-NGK54H7K | Javi | 6 a 12 probadas | Bloqueada |
 | 14 | Avisar a Bernardo y a Carles (Mister Ads) de las conversiones listas | Javi | 10, 13 | Bloqueada |
 | 15 | Ágora (venta) | Javi | 1 a 14 funcionando y horas que sobren | Más adelante |
 
-SiteGround (21/12): revisar copias de seguridad antes de tocar la web en producción (solo mirar). Bloqueado: el acceso pide un código que recibe Poncho. Bernardo (28/12): escribir directamente a Poncho con él en copia. Le contesté a las 17:13 pidiendo que, al hablar con Poncho el 29/12, le saque día y hora para el código y su móvil para WhatsApp. Contesta a las 17:15 que se lo comenta y me avisa: esperar su aviso; no hay que contestarle. Procedimiento para cambios en producción: clientes/la-baja/web/cambios-en-produccion.md.
+SiteGround (21/12): revisar copias de seguridad antes de tocar la web en producción (solo mirar). Bloqueado: el acceso pide un código que recibe Poncho. Bernardo (28/12): escribir directamente a Poncho con él en copia. Le contesté a las 17:13 pidiendo que, al hablar con Poncho el 29/12, le saque día y hora para el código y su móvil para WhatsApp. Contesta a las 17:15 que se lo comenta y me avisa: esperar su aviso; no hay que contestarle. 29/12, 12:33: le vuelvo a pedir el móvil de Poncho por email (no reenviar); a la espera. Procedimiento para cambios en producción: clientes/la-baja/web/cambios-en-produccion.md.
 
 Lo que hace Bernardo (no son tareas mías; solo seguimiento): Google Ads con Poncho (llamada 17/12, 17 h),
 seguimiento a Poncho de mi email. Cover Manager: el 17/12 abrió un grupo de WhatsApp con Alejandra
