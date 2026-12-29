@@ -136,7 +136,7 @@ no quitar al usuario «F.». Carles (Mister Ads) gestiona las campañas sobre mi
 **12. Meta CAPI con Addingwell**: antes, en el Administrador de eventos, ver si hoy llegan eventos por la API de conversiones (19/12: PixelYourSite no los manda). Con el acceso a Addingwell (✅ 29/12), crear el contenedor server-side, el
 subdominio en SiteGround (https://my.siteground.com/) y la etiqueta de CAPI con deduplicación.
 
-**13. Publicar**: antes, prueba de reserva con GTM-5GMKJ5CZ (vista previa) en Cover Manager. Con todo probado, publicar GTM-5GMKJ5CZ y ponerlo en el campo KEY de Cover Manager, publicar GTM-PMBTGC98 y cambiar en WordPress GTM-NGK54H7K por GTM-PMBTGC98 y verificar con
+**13. Publicar**: (el GTM antiguo se quita **a la vez** de la web y de Cover Manager, o seguiría midiendo sin consentimiento) antes, prueba de reserva con GTM-5GMKJ5CZ (vista previa) en Cover Manager. Con todo probado, publicar GTM-5GMKJ5CZ y ponerlo en el campo KEY de Cover Manager, publicar GTM-PMBTGC98 y cambiar en WordPress GTM-NGK54H7K por GTM-PMBTGC98 y verificar con
 Tag Assistant que todo dispara.
 
 **14. Avisar**: email a Bernardo (hilo «Comind / La Baja») con lo que está listo; enseñarlo antes.

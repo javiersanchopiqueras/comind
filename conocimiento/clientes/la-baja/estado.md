@@ -426,6 +426,10 @@ Leído el 29/12 con el conector de Google Ads (solo lectura). No se ha cambiado 
 - **Consentimiento y reserva**: el módulo es un iframe de www.covermanager.com en 7 páginas (portada, /reserva/, 4 landings y
   /restaurante-mexicano-en-madrid/; código leído el 29/12). El consentimiento no llega al iframe, pero no hace falta: el iframe avisa por
   postMessage y las etiquetas disparan en la web, donde está el consentimiento. No hay enlaces a Cover Manager fuera del iframe en el código de las páginas.
+- **Hoy el campo de Cover Manager lleva GTM-NGK54H7K** (HTML del módulo leído el 29/12). El día del cambio hay que ponerlo a la vez que en la
+  web: si se queda ahí, GA4, Ads y Meta seguirían disparando dentro del iframe sin pasar por el banner.
+- GTM-K5SP3SZ aparece fijo en el código del módulo, además del nuestro; todo apunta a que es de Cover Manager. Carga sin pasar por
+  el banner de La Baja y no lo puedo controlar desde nuestros contenedores.
 - No se mediría la reserva hecha fuera de la web (enlace directo a Cover Manager, p. ej. desde la ficha de Google o Instagram).
 - Por probar: reserva aceptando (una de cada en GA4, Ads y Meta), rechazando (nada) y sin tocar el banner (nada); y aceptar solo
   publicidad, porque CookieYes asocia gtag.js a la categoría de analítica y podría bloquear Google Ads en ese caso.
