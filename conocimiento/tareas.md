@@ -21,7 +21,7 @@ tarea en la tabla de horas de `clientes/la-baja/estado.md`.
 | 3 | Search Console: crear, validar con fichero y dar propietario a Poncho | Javi | Nada | Pendiente |
 | 4 | GA4: revisar propiedad, volumen de eventos y configurar | Javi | Nada | En curso (19/12): revisada (sin eventos clave ni dimensiones personalizadas; «reservar» falso). Nombre decidido (19/12): reserva_confirmada (cambiado en GTM-PMBTGC98, sin publicar). Dimensión «ID de reserva» (reserva_id) creada en GA4. Falta marcar reserva_confirmada como evento clave el día del cambio, cuando llegue el primer evento (Javi, a mano: Administrar → Eventos clave → Nuevo evento clave) |
 | 5 | Meta: revisar usuarios y cuenta publicitaria, y crear la conversión de reserva | Javi | Nada (no borrar a nadie) | Pendiente |
-| 6 | GTM nuevo (GTM-PMBTGC98): replicar lo antiguo + GA4 + Meta + Consent Mode v2 | Javi | 2, 4, 5 | Pendiente. ✅ Admin en el GTM de La Baja desde el 29/12: ya se puede crear ahí el segundo contenedor (el de Cover Manager) e importar lo montado en GTM-W6GDJ5VL (cuenta de Javi), que sigue siendo el de momento. Propuesto a Javi el 29/12: no empezar sin su OK |
+| 6 | GTM nuevo (GTM-PMBTGC98): replicar lo antiguo + GA4 + Meta + Consent Mode v2 | Javi | 2, 4, 5 | Pendiente. ✅ Admin en el GTM de La Baja desde el 29/12: ✅ creado ahí el contenedor definitivo de Cover Manager, **GTM-5GMKJ5CZ** (29/12), copia del provisional GTM-W6GDJ5VL; sin publicar y sin probar con una reserva |
 | 7 | Botones de llamar y cómo llegar en la web | Javi | Nada | Pendiente |
 | 8 | Botón de WhatsApp | — | Poncho no puede atenderlo (salvo automatizarlo). Bernardo: por ahora no se mete | Descartada por ahora |
 | 9 | CookieYes: instalar banner y conectarlo a Consent Mode v2 | Javi | Poncho se registra y da acceso (tarea 1) | Bloqueada. Sin invitación en Gmail a 28/12 |
@@ -134,7 +134,7 @@ no quitar al usuario «F.». Carles (Mister Ads) gestiona las campañas sobre mi
 **12. Meta CAPI con Addingwell**: antes, en el Administrador de eventos, ver si hoy llegan eventos por la API de conversiones (19/12: PixelYourSite no los manda). Con el acceso a Addingwell (✅ 29/12), crear el contenedor server-side, el
 subdominio en SiteGround (https://my.siteground.com/) y la etiqueta de CAPI con deduplicación.
 
-**13. Publicar**: con todo probado, cambiar en WordPress GTM-NGK54H7K por GTM-PMBTGC98 y verificar con
+**13. Publicar**: antes, prueba de reserva con GTM-5GMKJ5CZ (vista previa) en Cover Manager. Con todo probado, publicar GTM-5GMKJ5CZ y ponerlo en el campo KEY de Cover Manager, publicar GTM-PMBTGC98 y cambiar en WordPress GTM-NGK54H7K por GTM-PMBTGC98 y verificar con
 Tag Assistant que todo dispara.
 
 **14. Avisar**: email a Bernardo (hilo «Comind / La Baja») con lo que está listo; enseñarlo antes.

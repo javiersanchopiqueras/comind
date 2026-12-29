@@ -177,7 +177,7 @@ Implementación completa en GTM-PMBTGC98 con IDs FALSOS (19/12, sin publicar; co
   (email/teléfono/dirección): revisar y desactivar en el Google tag antes de producción.
 - Sin CMP todavía: las etiquetas de Meta no dispararán hasta que haya consentimiento (CookieYes).
 Pendiente: probarlo desde la web y confirmar la URL de redirección contra NGK54H7K.
-Contenedor de Cover Manager, de momento: **GTM-W6GDJ5VL** (en la cuenta de Javi, 19/12). El de la web es GTM-PMBTGC98.
+Contenedor de Cover Manager: **GTM-5GMKJ5CZ** (cuenta de La Baja, creado el 29/12, sin publicar). El provisional era GTM-W6GDJ5VL (cuenta de Javi, 19/12). El de la web es GTM-PMBTGC98.
 Respuesta de Hospitality (Bárbara Muñoz, Loyalty Specialist, 18/12 09:08 hora de Madrid, en el hilo del 17/12;
 en copia Bernardo, info@ y admin@labajamarisqueriamexicana.com), leída el 19/12:
 - Usuario: lo crean si les digo correo y contraseña (Javi ya tiene acceso por otra vía).
@@ -345,7 +345,7 @@ cuenta de Ads, y si GTM-K5SP3SZ es suyo o de Cover Manager.
 
 ### 21/12 — Respuesta de Cover Manager (Bárbara Muñoz, 9:45, hora de Madrid, Gmail 1a2844034dc448ba)
 - Repite que la integración con GTM exige el pack Premium; una vez contratado, pasan el manual y ayudan con la integración.
-- No responde a las 3 preguntas técnicas del 19/12. El puente montado en GTM-W6GDJ5VL se probó con el paquete Standard (19/12) y sigue sin publicar.
+- No responde a las 3 preguntas técnicas del 19/12. El puente montado en GTM-W6GDJ5VL se probó con el paquete Standard (19/12). Corrección del 29/12: ese contenedor sí tiene una versión publicada (ver 29/12).
 
 ### 29/12 — Google Ads: acceso conseguido
 Leído el 29/12 con el conector de Google Ads (solo lectura). No se ha cambiado nada en la cuenta.
@@ -379,8 +379,19 @@ Leído el 29/12 con el conector de Google Ads (solo lectura). No se ha cambiado 
 - Javi confirma que ya tiene administrador en el GTM de La Baja (cuenta 6260276072). Confirmado por él; el conector no
   puede leer los roles. Resuelve el punto 4 del email a Bernardo de las 12:33 y lo que estaba «sin confirmar» el 28/12.
 - De Poncho quedan tres cosas: CookieYes, Addingwell y su móvil para SiteGround.
-- El segundo contenedor (el de Cover Manager) ya se puede crear en la cuenta de La Baja. **Sin crear**: propuesto a Javi, sin respuesta.
+- El segundo contenedor (el de Cover Manager) ya se puede crear en la cuenta de La Baja. Creado el mismo día con el OK de Javi (ver abajo).
 
 ### 29/12 — Addingwell: acceso conseguido
 - Javi confirma que ya tiene acceso a Addingwell. Resuelve el punto 2 del email a Bernardo de las 12:33. No se ha configurado nada.
 - De Poncho quedan dos cosas: CookieYes y su móvil para SiteGround (hace falta también para el subdominio de la CAPI).
+
+### 29/12 — GTM: contenedor definitivo de Cover Manager creado (GTM-5GMKJ5CZ)
+- Con el «sí» de Javi. Cuenta de La Baja 6260276072, contenedor 330126704, espacio 2, nombre «labajamarisqueriamexicana.com - Cover Manager».
+- Copiado del provisional GTM-W6GDJ5VL: activador 3 «Visibility - Reserva confirmada (info_end_txt)», etiqueta 4
+  «cHTML - Puente reserva a la web (postMessage)» y las 13 variables integradas. Código en gtm/emisor-cover-5GMKJ5CZ.html.
+- Comprobado por API: misma configuración que el provisional y compila en vista rápida. **Sin publicar** (solo existe la
+  versión 1, vacía). **Sin probar** con una reserva: lo probado el 19/12 fue el provisional.
+- No está puesto en Cover Manager. En el cambio definitivo hay que publicarlo y poner GTM-5GMKJ5CZ en el campo KEY.
+- **Corrección**: el provisional GTM-W6GDJ5VL no estaba «sin publicar»: su versión 2, con el puente, está publicada desde el
+  19/12 a las 11:11 (hora de Madrid). No consta quién la publicó. Solo actúa donde esté instalado ese ID. Sin comprobar hoy qué ID
+  hay en Cover Manager; según lo apuntado el 19/12, Javi volvía a poner GTM-NGK54H7K. El provisional no se ha tocado.
