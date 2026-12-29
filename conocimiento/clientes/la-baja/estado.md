@@ -368,7 +368,7 @@ Leído el 29/12 con el conector de Google Ads (solo lectura). No se ha cambiado 
 - Pendiente: revisar las de reserva antes de crear otra, para no duplicar. Javi lo deja para más adelante (29/12): no empezar hasta que lo pida.
 
 ### 29/12 — Email a Bernardo: qué falta de Poncho (12:33, hilo «Comind / La Baja · Siguientes pasos»)
-- Enviado con el «envíalo» de Javi. **No reenviarlo.** Estado: a la espera de respuesta.
+- Enviado con el «envíalo» de Javi. **No reenviarlo.** Resuelto el mismo día: los cuatro puntos están (ver el email de las 13:19).
 - Le digo que ya tengo acceso a Google Ads y que faltan cuatro cosas de Poncho, a ser posible antes de su viaje (30/12):
   1. Registro en CookieYes y acceso.
   2. Registro en Addingwell y acceso.
@@ -436,3 +436,17 @@ Leído el 29/12 con el conector de Google Ads (solo lectura). No se ha cambiado 
 - Accesos confirmados por Javi (29/12): móvil de Poncho (no se guarda en el repo), SiteGround (están el dominio y la web), administrador de
   GTM, CookieYes y Addingwell. Ha visto copias de seguridad diarias en SiteGround; número y retención sin confirmar.
 - Paso a producción: **sin OK**; depende de lo que conteste Bernardo.
+
+### 29/12 — Email a Bernardo: OK para pasar a producción (13:19, hilo «Comind / La Baja · Siguientes pasos», Gmail 1a2c1bd6ef781b95)
+- Enviado con el «envía» de Javi. **No reenviarlo.** Estado: a la espera de su OK por ese email. **Hasta entonces no se publica
+  ni se toca nada en producción** (GTM, Cover Manager ni web).
+- Le digo que ya tengo todos los accesos: móvil de Poncho, SiteGround, copias diarias, GTM, CookieYes, Addingwell y Google Ads.
+- Lo que propongo:
+  1. Cambiar el GTM antiguo de la web por el nuevo y poner el de Cover Manager, después de probarlos.
+  2. Mantener lo que ya se mide. En GA4, Google Ads y Meta, la conversión será la reserva real, como reserva y no como «purchase».
+  3. Poner yo el teléfono y el email de la web como enlaces y medir los clics como eventos (tarea 7).
+  4. Aviso de cookies en modo básico: si se acepta, se mide; si no, no.
+- Le aviso de que los datos bajarán y de que el antes y el después no serán comparables: se deja de medir a quien no acepta, y el
+  «reservar» actual de GA4 no mide reservas. Hay que apuntar la fecha del cambio.
+- Le pregunto si quiere más cambios en la web, y si lo hago lo antes posible o lo sincronizamos.
+- Antes, a las 12:35, Bernardo había contestado al email de las 12:33: el punto 4 (GTM) ya estaba y faltaban del 1 al 3.

@@ -34,12 +34,12 @@
   **29/12: acceso a Google Ads conseguido** (cuenta 328-495-0321, soy administrador; Bernardo también). Sin gasto
   en los últimos 30 días y todas las campañas en pausa. Ya hay conversiones que parecen de reserva: revisarlas
   antes de crear otra (Javi lo deja para más adelante). El conector solo lee.
-  **29/12, 12:33, email enviado a Bernardo (no reenviar), a la espera de respuesta**: ya tengo Google Ads; de Poncho
-  faltan CookieYes y su móvil para SiteGround, a ser posible antes del viaje del 30/12. Los otros dos puntos del
-  email, administrador de GTM y acceso a Addingwell, ya están: Javi confirma el 29/12 que los tiene.
+  **29/12, 13:19, email enviado a Bernardo (no reenviar): espero su OK para pasar a producción.** Hasta entonces no se
+  publica ni se toca nada en producción. Le cuento que ya tengo todos los accesos y qué haría en el cambio
+  (detalle en [estado de La Baja](clientes/la-baja/estado.md)).
   **29/12: Javi ya tiene el script de CookieYes**; montado en GTM-PMBTGC98 con Consent Mode v2, sin publicar ni probar. De
   Poncho ya no falta nada: Javi tiene su móvil, SiteGround, GTM, CookieYes y Addingwell (29/12). **Consent Mode en modo
-  básico** (decisión de Javi, 29/12). Producción, sin OK: depende de Bernardo.
+  básico** (decisión de Javi, 29/12).
   29/12: creado en la cuenta de La Baja el contenedor de Cover Manager, **GTM-5GMKJ5CZ**, sin publicar ni probar.
   **28/12, esperando a otros**: Poncho (CookieYes, ya resuelto el 29/12; recordatorio enviado el 28/12 a
   las 9:00, no reenviar; sin respuesta). Bernardo contesta el 28/12 a las 16:53: habla con Poncho el
