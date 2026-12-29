@@ -374,3 +374,9 @@ Leído el 29/12 con el conector de Google Ads (solo lectura). No se ha cambiado 
   2. Registro en Addingwell y acceso.
   3. Su móvil, para coordinar la entrada a SiteGround.
   4. Administrador en Google Tag Manager. Mi rol actual sigue sin comprobar: el conector da error de permisos al leer usuarios.
+
+### 29/12 — GTM: administrador conseguido
+- Javi confirma que ya tiene administrador en el GTM de La Baja (cuenta 6260276072). Confirmado por él; el conector no
+  puede leer los roles. Resuelve el punto 4 del email a Bernardo de las 12:33 y lo que estaba «sin confirmar» el 28/12.
+- De Poncho quedan tres cosas: CookieYes, Addingwell y su móvil para SiteGround.
+- El segundo contenedor (el de Cover Manager) ya se puede crear en la cuenta de La Baja. **Sin crear**: propuesto a Javi, sin respuesta.
