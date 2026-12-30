@@ -166,4 +166,4 @@ Tag Assistant que todo dispara.
 - ✅ Cover Manager contestó el 21/12 (9:45): GTM exige Premium; con él pasan el manual y ayudan. No responde a las 3 preguntas técnicas del 19/12.
 - 05/01: Bernardo vuelve y retoma los pendientes con Poncho (viaja del 30/12 al 4/1; disponible por WhatsApp). Ese día, comprobar qué accesos han llegado.
 - 07/01 (jueves): Bernardo presenta a Poncho el diagnóstico y el plan de marca. Fechas tentativas de Bernardo: Google Ads después del 11/01 (si Poncho aprueba, con Carles), sesión de fotos el 12/01 y Meta después del 15/01.
-- Antes del 07/01: La Baja, Meta activa ese día los «eventos automáticos» (su IA añade eventos al píxel). Propuesta mía: rechazarlo en la configuración del píxel. Falta el OK de Javi.
+- ✅ La Baja: «eventos automáticos» de Meta rechazados el 30/12 (OK de Javi). Ya no se activan solos el 07/01.

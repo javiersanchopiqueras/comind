@@ -514,8 +514,8 @@ Todo tentativo, según Bernardo («así es más o menos como lo visualizo»):
 - Cambios que necesita GTM-PMBTGC98, escritos y sin aplicar: `gtm/capi-web-cambios-PMBTGC98.md`. Código del cliente: `gtm/cliente-capi-server-WRLKM4TK.tpl`.
 - **SiteGround**: se entra al editor de DNS; el dominio usa sus servidores de nombres. Subdominio propuesto: sgtm.labajamarisqueriamexicana.com, sin crear.
 - **Meta**: se llega al píxel y el botón de generar el token está activo (no pulsado). No confirmado que se pueda quitar la regla de Purchase.
-- **Ojo**: Meta avisa de que el 7/1/2027 activa los «eventos automáticos» (su IA añade eventos al píxel). Se rechaza en Configuración del píxel.
-  Decisión de Javi pendiente.
+- **Eventos automáticos de Meta: rechazados el 30/12** con el OK de Javi (Meta los iba a activar el 7/1/2027). Comprobado al recargar la Configuración
+  del píxel: interruptor en «No» y sin el aviso. No se ha tocado nada más del píxel.
 
 ### 30/12, noche — CAPI sin Addingwell: opción de un clic de Meta (mirada, no activada)
 - Javi pregunta si se puede sin Addingwell. En Configuración del píxel, Meta ofrece «API de conversiones con Meta» > «Conectar ahora». **No está activada.**
