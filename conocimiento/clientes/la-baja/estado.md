@@ -364,7 +364,11 @@ Leído el 29/12 con el conector de Google Ads (solo lectura). No se ha cambiado 
 | Reservacion | 7060489368 | Sin anotar | Eliminada |
 | Importadas de GA4 (dos purchase y una reserva) | Sin anotar | Sin anotar | HIDDEN |
 
-- **Sin comprobar**: si alguna recibe datos, qué etiqueta las dispara y a cuál corresponde `ygjuCPClscgbEPH6w8s-`.
+- ✅ **Comprobado el 30/12 (solo lectura)**: `ygjuCPClscgbEPH6w8s-`, la etiqueta que usa GTM-PMBTGC98, es la de **«Reserva de cita»** (7399559920), con el
+  ID 16801398129 de esta cuenta. Habilitada, principal, cuenta todas las conversiones y sin valor (0 MXN). Es la que sigue el GTM antiguo, así que el
+  histórico continúa en la misma acción. No hay que crear otra para publicar.
+- «Reserva de cita» registró 122 conversiones atribuidas a anuncios de enero a junio de 2026 (34, 12, 28, 12, 17 y 19); desde julio, ninguna.
+  «Reserva Cover» usa otra etiqueta (`TomRCNnc1aYaEPH6w8s-`) y no registra ninguna en 2026.
 - Pendiente: revisar las de reserva antes de crear otra, para no duplicar. Javi lo deja para más adelante (29/12): no empezar hasta que lo pida.
 
 ### 29/12 — Email a Bernardo: qué falta de Poncho (12:33, hilo «Comind / La Baja · Siguientes pasos»)

@@ -28,8 +28,8 @@ Bernardo da el OK el 29/12 a las 13:55. **Falta el «publica» de Javi**: hasta 
 
 La copia de SiteGround no hace falta para este cambio (Javi, 30/12): se guarda header.php antes de tocarlo.
 
-No bloquean la publicación, porque no están en el email aprobado: Search Console (3), histórico y conversiones antiguas de Ads (10, salvo comprobar que
-la etiqueta de conversión que usa el GTM es la buena), CAPI con Addingwell (12) y Ágora (15).
+No bloquean la publicación, porque no están en el email aprobado: Search Console (3), histórico y conversiones antiguas de Ads (10; ✅ la etiqueta
+de conversión que usa el GTM es la buena: «Reserva de cita», comprobado el 30/12), CAPI con Addingwell (12) y Ágora (15).
 
 ### Orden
 
