@@ -45,7 +45,7 @@ Estimación interna (no enviada): revisión 1 h, implementación 2-3, Blended y 
 Poncho mantiene la titularidad de todo; Bernardo y yo, permisos operativos.
 - Google Business Profile: propietario principal Víctor Ruiz Carmona (pendiente de regularizar). Poncho nos añade como gestores.
 - GA4: Poncho nos añade como editores y quita a Ana García (aviso de acceso recibido el 16/12).
-- Search Console: no existe. La creamos nosotros y le damos a Poncho el permiso de propietario (min. 19:13-20:12). El «crear propiedad de GA4» del resumen de Fireflies es en realidad esto: GA4 ya existe.
+- Search Console (✅ hecho el 30/12, ver el final; sí existía una de Ana García): no existe. La creamos nosotros y le damos a Poncho el permiso de propietario (min. 19:13-20:12). El «crear propiedad de GA4» del resumen de Fireflies es en realidad esto: GA4 ya existe.
 - GTM: tengo acceso (16/12) a la cuenta «La Baja Marisqueria Mexicana» (6260276072), con un único contenedor GTM-PMBTGC98 (creado en dic. 2024), vacío y NO instalado en la web. La web carga GTM-NGK54H7K, que no está en esa cuenta: es de otra persona. Plan: montar todo en GTM-PMBTGC98 y, ya probado, cambiar el snippet en WordPress (al quitar NGK54H7K se van la conversión de Ads y la GA4 que dispara).
 - Google Ads: Poncho nos invitó con acceso estándar, pero le pide llave de acceso (passkey); Google le manda el enlace de recuperación en 6 horas. El usuario «F.» (está en México) creó la cuenta, invitó a Poncho y entró hace dos días: no quitarlo por ahora. Bernardo cierra con Poncho el último paso mañana o pasado (10 min).
 - WordPress: acceso admin. Hosting en SiteGround: acceso para el subdominio de la CAPI.
@@ -535,3 +535,17 @@ Todo tentativo, según Bernardo («así es más o menos como lo visualizo»):
 - La política de privacidad tiene un hueco sin rellenar: «Email de contacto: (añadir email oficial)».
 - **Orden del 31/12, decidido por Javi (30/12, 21:59)**: del tirón, en lugar de probar antes en vista previa con los dos GTM. Guion rehecho en
   `pruebas-antes-de-publicar.md`. Matiz mío: publicar los contenedores justo antes de ponerlos, para no dejar ningún rato sin medir.
+
+### 30/12, noche — Search Console configurado
+- Propiedad de dominio `sc-domain:labajamarisqueriamexicana.com`, creada con la cuenta info@ de Javi y **verificada** por DNS. Cubre www, sin www, http y https.
+- DNS en SiteGround: solo se ha añadido un TXT, `google-site-verification=aWZSbSiiZ_tFZxj7_zq5EAF7ln-mmtxLvj78q9HMbyI`. **No borrarlo**: se perdería la
+  verificación. Los demás registros no se han tocado.
+- Usuarios: Javi, propietario verificado; Poncho (marin.poncho@gmail.com), propietario; Bernardo (bernardo@comind.es), permiso completo (nivel propuesto por Claude).
+- Sitemap: no ha hecho falta enviarlo. Ya constan `sitemap_index.xml` (enviado el 4/6/2026, leído el 24/12, correcto, 19 páginas) y `sitemap.xml`
+  (29/12/2025, correcto). `blog/sitemap_index.xml` da error de lectura; no se ha tocado.
+- Rendimiento: «Processing data, please check again in a day or so». **Sin datos todavía**; mirar el 31/12 y ver si trae histórico.
+- **Ya existía otra propiedad**, `https://www.labajamarisqueriamexicana.com/` (prefijo de URL), a la que Javi no tiene acceso. GA4 (cuenta 376269034, propiedad 514618034)
+  está vinculado a ella desde el 22/2/2026, por ana.garcia@talent-class.com. No se ha tocado. Para usar la nueva habría que quitar esa vinculación: pendiente de Javi.
+- Hay otros códigos de verificación de Google: dos TXT antiguos (uno, `_eFDV…`, de admin@labajamarisqueriamexicana.com; el otro, sin identificar) y una
+  metaetiqueta en la web. No borrarlos: pueden servir a Google Workspace u otros servicios.
+- El conector de Search Console de Claude usa otra cuenta de Javi y no ve esta propiedad.

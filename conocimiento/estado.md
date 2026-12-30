@@ -31,6 +31,7 @@
   19/12: Claude conectado a WordPress por API (solo lectura por defecto); PixelYourSite activo pero sin píxel, no manda nada a Meta.
   21/12: Bernardo da el OK a las conversiones (solo la reserva; teléfono y email como eventos; chatbot de
   WhatsApp, fase 2).
+  **30/12: Search Console en marcha**: propiedad de dominio verificada; Poncho propietario y Bernardo con permiso completo. Google aún procesa los datos.
   **29/12: acceso a Google Ads conseguido** (cuenta 328-495-0321, soy administrador; Bernardo también). Sin gasto
   en los últimos 30 días y todas las campañas en pausa. Ya hay conversiones que parecen de reserva: revisarlas
   antes de crear otra (Javi lo deja para más adelante). El conector solo lee.

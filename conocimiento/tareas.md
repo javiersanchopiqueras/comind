@@ -28,7 +28,7 @@ Bernardo da el OK el 29/12 a las 13:55. **Falta el «publica» de Javi**: hasta 
 
 La copia de SiteGround no hace falta para este cambio (Javi, 30/12): se guarda header.php antes de tocarlo.
 
-No bloquean la publicación, porque no están en el email aprobado: Search Console (3), histórico y conversiones antiguas de Ads (10; ✅ la etiqueta
+No bloquean la publicación, porque no están en el email aprobado: Search Console (3, ✅ 30/12), histórico y conversiones antiguas de Ads (10; ✅ la etiqueta
 de conversión que usa el GTM es la buena: «Reserva de cita», comprobado el 30/12), CAPI con Addingwell (12) y Ágora (15).
 
 ### Orden
@@ -37,7 +37,7 @@ de conversión que usa el GTM es la buena: «Reserva de cita», comprobado el 30
 |---|---|---|---|---|
 | 1 | Email a Poncho (Bernardo en copia): admin de GTM, CookieYes y Addingwell | Javi | — | ✅ Enviado 19/12 (marin.poncho@gmail.com). Recordatorio enviado 28/12, 9:00, en el mismo hilo: no reenviar. Sin respuesta de Poncho a 28/12. ✅ Admin de GTM y acceso a Addingwell conseguidos (Javi, 29/12). ✅ Script de CookieYes, 29/12 |
 | 2 | Ver cómo se carga GTM-NGK54H7K y hacer inventario de lo que mide | Javi | Nada | En curso (19/12): pegado a mano en header.php de Divi. Su «reservar» de GA4 salta solo a los ~5 s de cargar /landing-page/, sin interacción ni parámetros: NO es una reserva. Detalle en clientes/la-baja/estado.md |
-| 3 | Search Console: crear, validar con fichero y dar propietario a Poncho | Javi | Nada | Pendiente |
+| 3 | Search Console: crear, validar y dar acceso a Poncho y Bernardo | Javi | Nada | ✅ 30/12: propiedad de dominio verificada por DNS; Poncho propietario, Bernardo permiso completo; sitemap ya enviado. Falta: ver el 31/12 que salen datos, y decidir si la vinculación con GA4 (hoy, a la propiedad de Ana García) se cambia a la nueva |
 | 4 | GA4: revisar propiedad, volumen de eventos y configurar | Javi | Nada | En curso (19/12): revisada (sin eventos clave ni dimensiones personalizadas; «reservar» falso). Nombre decidido (19/12): reserva_confirmada (cambiado en GTM-PMBTGC98, sin publicar). Dimensión «ID de reserva» (reserva_id) creada en GA4. Falta marcar reserva_confirmada como evento clave el día del cambio, cuando llegue el primer evento (Javi, a mano: Administrar → Eventos clave → Nuevo evento clave) |
 | 5 | Meta: revisar usuarios y cuenta publicitaria, y crear la conversión de reserva | Javi | Nada (no borrar a nadie) | Pendiente |
 | 6 | GTM nuevo (GTM-PMBTGC98): replicar lo antiguo + GA4 + Meta + Consent Mode v2 | Javi | 2, 4, 5 | Pendiente. ✅ Admin en el GTM de La Baja desde el 29/12: ✅ creado ahí el contenedor definitivo de Cover Manager, **GTM-5GMKJ5CZ** (29/12), copia del provisional GTM-W6GDJ5VL; sin publicar y sin probar con una reserva |
@@ -80,16 +80,7 @@ seguimiento a Poncho de mi email. Cover Manager: el 17/12 abrió un grupo de Wha
 5. Dejar el inventario en `clientes/la-baja/estado.md`: es lo que hay que replicar en la tarea 6.
 
 **3. Search Console** (Bernardo: «Tú, adelante»)
-1. Ir a https://search.google.com/search-console y «Añadir propiedad» > Prefijo de la URL:
-   `https://www.labajamarisqueriamexicana.com/`
-2. Elegir verificación por «Archivo HTML» y descargar el fichero.
-3. Subirlo a la raíz de la web en SiteGround: https://my.siteground.com/ > Site Tools > Sitio >
-   Administrador de archivos > `public_html`.
-4. Abrir `https://www.labajamarisqueriamexicana.com/<fichero>.html` y comprobar que carga.
-5. Volver a Search Console y pulsar «Verificar».
-6. Ajustes > Usuarios y permisos: añadir a Poncho como **propietario**.
-7. Enviar el sitemap (Sitemaps > `sitemap_index.xml` o el que tenga WordPress) y vincular Search Console
-   con GA4 (GA4 > Administrar > Vinculaciones de Search Console).
+✅ Hecho el 30/12 con propiedad de dominio y registro TXT, no con fichero. Detalle en `clientes/la-baja/estado.md`.
 
 **4. GA4**
 1. Ir a https://analytics.google.com/ y localizar las propiedades de La Baja; confirmar cuál es la de

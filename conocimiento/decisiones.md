@@ -4,6 +4,7 @@ Lo más nuevo arriba.
 
 | Fecha | Decisión | Fuente |
 |---|---|---|
+| 30/12/2026 | La Baja, Search Console: se crea, el método de verificación lo elige Claude (dominio, por DNS) y se da acceso a Poncho y a Bernardo | Javi, 30/12 |
 | 30/12/2026 | La Baja, orden del 31/12: **del tirón**, sin tener los dos GTM a la vez. Se cambia el antiguo por el nuevo en la web y en Cover Manager, se publican los dos contenedores y se prueba en real; si va bien, los enlaces de teléfono y email, y la CAPI más adelante | Javi, 30/12, 21:59 |
 | 30/12/2026 | La Baja, publicación: montaje y pruebas el 31/12 a las 11:00 (falta el «publica»). El banner en español no bloquea y va después; sin copia de SiteGround, se guarda header.php; **Sin CAPI ese día**: solo GA4, Google Ads, Meta con píxel desde el GTM nuevo y banner. La CAPI, más adelante, cuando Poncho dé el permiso en Addingwell (última decisión) | Javi, 30/12 |
 | 29/12/2026 | La Baja: OK de Bernardo a pasar la medición a producción según el email de las 13:19, publicada antes del 7/1/2027 | Bernardo, Gmail 29/12, 13:55 |
