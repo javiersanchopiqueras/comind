@@ -508,3 +508,14 @@ Todo tentativo, según Bernardo («así es más o menos como lo visualizo»):
 - **Meta**: se llega al píxel y el botón de generar el token está activo (no pulsado). No confirmado que se pueda quitar la regla de Purchase.
 - **Ojo**: Meta avisa de que el 7/1/2027 activa los «eventos automáticos» (su IA añade eventos al píxel). Se rechaza en Configuración del píxel.
   Decisión de Javi pendiente.
+
+### 30/12, noche — CAPI sin Addingwell: opción de un clic de Meta (mirada, no activada)
+- Javi pregunta si se puede sin Addingwell. En Configuración del píxel, Meta ofrece «API de conversiones con Meta» > «Conectar ahora». **No está activada.**
+- Según la ayuda de Meta (https://www.facebook.com/business/help/433493041367251 y https://www.facebook.com/business/help/1861378164396295): gratis,
+  solo web, manda por servidor los mismos eventos y parámetros que comparte el píxel y deduplica sola. No se configura. Se puede desconectar.
+- Conecta todos los píxeles del porfolio de La Baja, presentes y futuros; hoy hay uno.
+- Consentimiento: la ayuda leída no lo trata. Deducción: si el píxel solo carga al aceptar, sin aceptar no debería salir nada. Comprobarlo al probar.
+- Coincidencia avanzada automática activada: los datos que el píxel recoja de formularios (email, teléfono, cifrados) irían también por servidor.
+- **No activarla antes de publicar el GTM nuevo**: copiaría lo del píxel actual, que mide sin consentimiento y manda el Purchase antiguo.
+- No usarla a la vez que GTM-WRLKM4TK: serían dos vías de servidor. PixelYourSite obligaría a pasar el píxel del GTM al plugin. La pasarela de Google es para etiquetas de Google.
+- Recomendación: la de un clic mañana, y GTM server en reserva por si se quiere mandar más datos, como la venta. **Pendiente de que Javi elija.**
