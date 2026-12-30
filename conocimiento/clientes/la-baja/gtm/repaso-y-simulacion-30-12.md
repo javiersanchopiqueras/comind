@@ -41,5 +41,5 @@ enlaza dominios con Cover Manager.
 
 ## Por comprobar en la vista previa
 - Que la reserva llegue de verdad a GA4 al redirigir: en la simulación se vio el envío, no la llegada.
-- La reserva en Meta: la etiqueta 26 depende de la 25, que ya habrá disparado, y esa dependencia no se ha simulado.
+- ✅ Simulado el 30/12 por la noche: la etiqueta 26 (reserva en Meta) dispara aunque la 25 ya haya disparado. Falta verlo con el píxel real.
 - La reserva completa con Cover Manager real y la redirección.

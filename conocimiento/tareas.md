@@ -22,7 +22,7 @@ Bernardo da el OK el 29/12 a las 13:55. **Falta el «publica» de Javi**: hasta 
 3. Añadir GTM-PMBTGC98 en la web, junto al antiguo, que se quita al publicar; GTM-5GMKJ5CZ en Cover Manager solo para las reservas de prueba. Probar en vista previa. Guion: `clientes/la-baja/pruebas-antes-de-publicar.md`.
 4. **«Publica» de Javi** y publicar los dos contenedores.
 5. Comprobar con una reserva, quitar la regla Purchase de Meta y marcar reserva_confirmada como evento clave en GA4 (tarea 4).
-6. Después de publicar: banner en español y enlace a la política de cookies (tarea 9), teléfono y email como enlaces (tarea 7) y desactivar la
+6. ✅ Banner en español (30/12). Después de publicar: activar la CAPI con Addingwell (tarea 12, otro hilo), enlace a la política de cookies (tarea 9), teléfono y email como enlaces (tarea 7) y desactivar la
    recogida automática de email en la etiqueta de Google. Confirmar también el evento de Meta, ahora «Schedule» (tarea 5).
 7. Avisar a Bernardo (tarea 14), con el texto aprobado por Javi.
 

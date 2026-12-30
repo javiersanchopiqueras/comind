@@ -485,3 +485,7 @@ Todo tentativo, según Bernardo («así es más o menos como lo visualizo»):
   solo carga si se acepta; pero se sumaría a Schedule. Quitarla justo después de publicar.
 - El píxel tiene activada la coincidencia avanzada automática (email, teléfono y otros datos de formularios). Por revisar con Javi.
 - GTM-NGK54H7K está en dos sitios de la cabecera: `web/cabecera-gtm-antes-del-cambio.md`.
+- **Banner de CookieYes en español** (30/12, 21:45): cambiado en el panel el idioma por defecto, de inglés a español, a petición de Javi. Comprobado
+  con el script real. Solo hay español: /en-landing-baja-marisqueria-mexicano-en-madrid/ también lo mostrará en español.
+- CookieYes está en prueba del plan Pro, que caduca en 13 días (hacia el 12/1/2027). Lo decidido es seguir con el gratuito: revisar el banner ese día.
+- La CAPI con Addingwell se activa también el 31/12, después de publicar y comprobar el GTM web (Javi, 30/12). Sustituye a «Meta sin Addingwell por ahora».

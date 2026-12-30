@@ -6,9 +6,10 @@ Rehecho el 30/12/2026 por la noche con la propuesta de Javi. **Nada hecho todav�
 - **Jueves 31/12, 11:00 (Barcelona)**, confirmado por Javi. Bernardo le ha dicho que cuanto antes mejor.
 
 ## Decidido por Javi (30/12)
-- El banner en español no bloquea: puede ir después de publicar. Mientras, el banner sale en inglés.
+- ✅ Banner en español desde el 30/12 (comprobado con el script real). Falta el enlace a la política de cookies; no bloquea.
 - Sin copia de SiteGround: el cambio son dos líneas de header.php. Se guarda el archivo antes de tocarlo.
-- Meta sin Addingwell por ahora: sale del GTM nuevo, solo con consentimiento.
+- Meta: píxel desde el GTM nuevo, solo con consentimiento. La **CAPI con Addingwell se activa también el 31/12**, después de publicar y comprobar
+  esto. La monta otro hilo («Montar CAPI de Meta con Addingwell»).
 
 ## 1. Poner los contenedores
 1. Abrir header.php y copiarlo entero en un archivo de texto, sin cambiar nada todavía:
@@ -49,8 +50,12 @@ Si se para sin publicar, devolver GTM-NGK54H7K a Cover Manager.
    aceptada manda Schedule y además Purchase. No quitarla antes de publicar.
 5. GA4: marcar reserva_confirmada como evento clave cuando aparezca en eventos recientes.
 
+## 4. CAPI de Meta (solo con lo anterior publicado y comprobado)
+La activa el otro hilo. El event_id común al píxel y al servidor es `reserva_id`: la etiqueta 26 ya lo manda como eventID, con el evento «Schedule».
+El PageView del píxel no lleva event_id: si también se manda por servidor, hay que añadirlo antes.
+
 ## Después
-Banner en español y enlace a la política de cookies; teléfono y email como enlaces; aviso a Bernardo con el texto aprobado por Javi.
+Enlace a la política de cookies; teléfono y email como enlaces; aviso a Bernardo con el texto aprobado por Javi.
 
 ## Vuelta atrás
 Pegar el header.php guardado, quitar GTM-PMBTGC98 de Divi → Integración si sigue ahí, vaciar la caché y volver a poner GTM-NGK54H7K en el campo KEY de Cover Manager.
