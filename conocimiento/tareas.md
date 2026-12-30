@@ -15,6 +15,7 @@ tarea en la tabla de horas de `clientes/la-baja/estado.md`.
 ### Hasta publicar (a 30/12/2026) · límite: publicado antes del 7/1
 
 Bernardo da el OK el 29/12 a las 13:55. **Falta el «publica» de Javi**: hasta entonces, nada en producción.
+Javi no está el 5 ni el 6/1: **último día útil, el lunes 4/1**. Fecha de publicación, sin cerrar. Pruebas: `clientes/la-baja/pruebas-antes-de-publicar.md`.
 
 1. **Javi**: banner de CookieYes en español y enlace a la política de cookies (tarea 9). Es el paso en curso.
 2. Cerrar qué mide hoy GTM-NGK54H7K, para no perder nada (tarea 2), y el nombre del evento de reserva en Meta: ahora «Schedule», por confirmar (tarea 5).
