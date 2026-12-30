@@ -533,3 +533,5 @@ Todo tentativo, según Bernardo («así es más o menos como lo visualizo»):
 - El teléfono y el email están en un solo módulo del pie común (18 de 26 páginas); el teléfono, además, en tres entradas del blog. Las landings no tienen pie.
 - GTM-PMBTGC98 no medía el clic en el email: añadidos el activador 39 y la etiqueta 40 (`click_email`, solo GA4), sin publicar.
 - La política de privacidad tiene un hueco sin rellenar: «Email de contacto: (añadir email oficial)».
+- **Orden del 31/12, decidido por Javi (30/12, 21:59)**: del tirón, en lugar de probar antes en vista previa con los dos GTM. Guion rehecho en
+  `pruebas-antes-de-publicar.md`. Matiz mío: publicar los contenedores justo antes de ponerlos, para no dejar ningún rato sin medir.

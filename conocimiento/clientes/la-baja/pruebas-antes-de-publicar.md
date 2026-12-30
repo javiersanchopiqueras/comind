@@ -1,63 +1,44 @@
 # La Baja · guion del cambio de medición
 
-Rehecho el 30/12/2026 por la noche con la propuesta de Javi. **Nada hecho todavía.** Se publica solo con el «publica» de Javi.
+**Jueves 31/12/2026, 11:00 (Barcelona).** Rehecho el 30/12 por la noche: Javi decide hacerlo **del tirón**, sin tener los dos GTM a la vez. **Nada hecho todavía.**
+Se sale con GA4, Google Ads, Meta con píxel y banner de CookieYes. Sin CAPI (tarea 12) y sin copia de SiteGround: se guarda header.php.
 
-## Fecha
-- **Jueves 31/12, 11:00 (Barcelona)**, confirmado por Javi. Bernardo le ha dicho que cuanto antes mejor.
-
-## Decidido por Javi (30/12)
-- ✅ Banner en español desde el 30/12 (comprobado con el script real). ✅ Con enlace a la política de cookies.
-- Sin copia de SiteGround: el cambio son dos líneas de header.php. Se guarda el archivo antes de tocarlo.
-- Se sale con GA4, Google Ads, Meta con píxel (solo con consentimiento) y el banner. **Sin CAPI**: va más adelante (tarea 12).
-
-## 1. Poner los contenedores
-1. Abrir header.php y copiarlo entero en un archivo de texto, sin cambiar nada todavía:
+## 1. El cambio
+1. Abrir header.php y **guardar una copia entera** en un archivo de texto:
    https://www.labajamarisqueriamexicana.com/wp-admin/theme-editor.php?file=header.php&theme=Divi
-   Ver también `web/cabecera-gtm-antes-del-cambio.md`.
-2. Divi → Opciones del tema → Integración → código del `<head>`: añadir GTM-PMBTGC98, como el 19/12, y vaciar la caché de Speed Optimizer:
-   https://www.labajamarisqueriamexicana.com/wp-admin/admin.php?page=et_divi_options
-   Sin publicar no hace nada a los visitantes. **GTM-NGK54H7K se queda** y sigue midiendo durante la prueba.
-3. Solo para los casos con reserva (4, 5 y 7), y el menor tiempo posible: Cover Manager, campo KEY, GTM-NGK54H7K por GTM-5GMKJ5CZ.
-   Mientras esté puesto sin publicar, las reservas de clientes funcionan, pero puede que no se midan ni redirijan a la página de gracias.
+2. Con el **«publica» de Javi**, publicar GTM-PMBTGC98 y GTM-5GMKJ5CZ: https://tagmanager.google.com/
+   Va antes de ponerlos porque aún no están en ningún sitio: publicarlos no afecta a nadie y así no hay ningún rato sin medir.
+3. En header.php, cambiar `GTM-NGK54H7K` por `GTM-PMBTGC98` en los **dos** sitios (script y noscript) y guardar.
+4. Enseguida, en Cover Manager, campo KEY: `GTM-NGK54H7K` por `GTM-5GMKJ5CZ`. Apuntar la hora.
+5. Vaciar la caché de Speed Optimizer y comprobar en el código de la web que solo queda GTM-PMBTGC98.
 
-## 2. Probar en vista previa (https://tagassistant.google.com/)
-Vista previa de GTM-PMBTGC98 y de GTM-5GMKJ5CZ. Cada caso, en una ventana de incógnito nueva.
+## 2. Las pruebas, en la web real
+Cada una en una ventana de incógnito nueva, mirando la pestaña de red (GA4: `collect`; Ads: `conversion`; Meta: `facebook.com/tr`).
 
-**Con los dos GTM en la web, mirar solo lo que dispara GTM-PMBTGC98** en Tag Assistant. El antiguo sigue mandando GA4, Ads y Meta aunque se
-rechace el banner, así que en la pestaña de red se verán envíos que no son del nuevo. También redirige él, a los 400 ms. Que no salga nada
-al rechazar solo se confirma del todo después de publicar, sin el antiguo. Los eventos de la prueba son datos reales.
-
-| Caso | Qué debe pasar en GTM-PMBTGC98 |
+| Prueba | Tiene que pasar |
 |---|---|
-| 1. Sin tocar el banner | Sale el banner. No dispara GA4, Ads ni Meta |
-| 2. Rechazar y navegar | No dispara nada, tampoco en la segunda página |
-| 3. Aceptar todo | GA4 + Ads, vinculación y Meta PageView, una vez cada una, en la misma página; en la siguiente, al cargar |
-| 4. Aceptar y reservar | `reserva_confirmada` una vez: GA4, conversión de Ads y Meta con el mismo reserva_id; redirige a /gracias-por-reservar/ |
-| 5. Rechazar y reservar | La reserva funciona y redirige; no se mide nada |
-| 6. Aceptar solo analítica | GA4; ni conversión de Ads ni Meta |
-| 7. Aceptar solo publicidad | Conversión de Ads y Meta; nada a GA4 |
+| 1. Entrar, no tocar el banner y luego rechazar | Sale el banner en español. No se envía nada a GA4, Ads ni Meta, tampoco en la segunda página |
+| 2. Aceptar todo y navegar | GA4 y Meta PageView, una vez por página, desde la página en la que se acepta |
+| 3. Aceptar y **reservar** | Llega a /gracias-por-reservar/ y sale una sola reserva: `reserva_confirmada` en GA4, conversión de Ads y Schedule en Meta |
+| 4. Rechazar y **reservar** | La reserva funciona, redirige y no se mide nada |
 
-Imprescindibles: 1 a 5. Cancelar después las reservas de prueba. Si algo falla y no se arregla en el momento, vuelta atrás.
-Si se para sin publicar, devolver GTM-NGK54H7K a Cover Manager.
+Cancelar las dos reservas de prueba. Son datos reales: la de la prueba 3 contará en GA4, Ads y Meta.
+En la prueba 3 Meta enviará además un Purchase: es la regla antigua del píxel (paso 3.1), no un fallo del GTM.
 
-## 3. Publicar (solo con el «publica» de Javi)
-1. Publicar GTM-PMBTGC98 y GTM-5GMKJ5CZ, seguidos, con GTM-5GMKJ5CZ en el campo KEY de Cover Manager. Apuntar la hora.
-2. Enseguida, para no medir doble: quitar GTM-PMBTGC98 de Divi → Integración, cambiar en header.php GTM-NGK54H7K por GTM-PMBTGC98 en los
-   dos sitios (script y noscript) y vaciar la caché. Comprobar que en el código de la web queda un solo GTM, el nuevo.
-3. Repetir los casos 1, 2 y 4 en la web, sin vista previa, mirando también la red: al rechazar no debe salir nada a GA4, Ads ni Meta.
-4. Meta: quitar la regla «Purchase» del píxel 814326154178661 en https://business.facebook.com/events_manager2/ Si se queda, cada reserva
-   aceptada manda Schedule y además Purchase. No quitarla antes de publicar.
-   Mirado el 30/12 sin tocar nada: Javi entra en la configuración del píxel, pero ahí no sale la regla. Queda probar en Configuración → «Abrir
-   herramienta de configuración de eventos», con la página /gracias-por-reservar/. **Sin confirmar que se pueda quitar**; no bloquea.
-5. Meta, misma pantalla de Configuración: con el OK de Javi, «Rechazar» los eventos automáticos, que Meta activa sola el 7/1/2027.
-6. GA4: marcar reserva_confirmada como evento clave cuando aparezca en eventos recientes.
-
-## 4. Teléfono, email y dirección como enlaces (31/12, con lo anterior ya publicado y comprobado)
-Confirmado por Javi para el 31/12. Cambio exacto, prueba y vuelta atrás en `web/enlaces-telefono-email.md`: un módulo del pie común y tres entradas del blog.
-Eventos en GTM-PMBTGC98: `click_llamar`, `click_email` (añadido el 30/12) y `click_como_llegar`.
-
-## Después
-Completar el texto de la política de cookies; aviso a Bernardo con el texto aprobado por Javi.
+**Volver atrás si** falla la reserva, no redirige o se mide al rechazar, y no se arregla en el momento.
 
 ## Vuelta atrás
-Pegar el header.php guardado, quitar GTM-PMBTGC98 de Divi → Integración si sigue ahí, vaciar la caché y volver a poner GTM-NGK54H7K en el campo KEY de Cover Manager.
+1. Pegar el header.php guardado: https://www.labajamarisqueriamexicana.com/wp-admin/theme-editor.php?file=header.php&theme=Divi
+2. Cover Manager, campo KEY: volver a `GTM-NGK54H7K`.
+3. Vaciar la caché. No hace falta despublicar nada: sin estar puestos, los contenedores nuevos no hacen nada.
+
+## 3. Si todo va bien
+1. Meta: quitar la regla «Purchase» del píxel 814326154178661 en https://business.facebook.com/events_manager2/ Si se queda, cada reserva aceptada manda
+   Schedule y Purchase. Probar en Configuración → «Abrir herramienta de configuración de eventos», con /gracias-por-reservar/. Sin confirmar que se pueda; no bloquea.
+2. Teléfono, email y dirección como enlaces: `web/enlaces-telefono-email.md`.
+3. GA4: marcar `reserva_confirmada` como evento clave cuando aparezca en eventos recientes.
+4. Meta: con el OK de Javi, «Rechazar» los eventos automáticos, que se activan solos el 7/1/2027.
+
+## Después
+CAPI, cuando Poncho dé el acceso (tarea 12). Texto de la política de cookies. Aviso a Bernardo con el texto aprobado por Javi.
+Casos menos frecuentes sin probar en real, solo en simulación: aceptar solo analítica o solo publicidad.
