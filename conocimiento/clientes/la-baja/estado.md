@@ -493,3 +493,18 @@ Todo tentativo, según Bernardo («así es más o menos como lo visualizo»):
   El botón para cambiar el consentimiento también sale.
 - Pendiente, no bloquea: esa página no nombra Google Ads, Meta ni CookieYes, ni lista las cookies concretas (dice que se pidan al responsable). Hay que
   completarla; es un cambio en la web, con OK de Javi, y el texto legal lo debe validar La Baja.
+
+### 30/12, noche — CAPI de Meta: GTM server creado, falta permiso en Addingwell
+- **Decide Javi (30/12)**: la CAPI se activa el 31/12, después de publicar y comprobar lo de las 11:00. Sustituye a «Meta sin Addingwell por ahora».
+- **Addingwell**: Javi entra, pero como «Member», que no puede configurar. El único «Owner» es Poncho. Hasta que le suba el rol
+  (https://app.addingwell.com/containers/la-baja/invite) no se puede montar el servidor. Plan Sandbox, 100.000 peticiones; 0 usadas.
+- **GTM server**: creado GTM-WRLKM4TK (cuenta 6260276072, contenedor 330388888, espacio 2), **sin publicar**. Tiene un cliente propio que recibe
+  en /ev (solo del dominio de La Baja y con consentimiento), la etiqueta oficial de Meta y un activador que exige el consentimiento.
+  El token está como «PENDIENTE» en la variable «C - Meta token CAPI»: se pega solo ahí.
+- Envía PageView, Schedule y Contact con el mismo event_id que el píxel. No manda email ni teléfono, solo lo del navegador (IP, user agent, _fbp, _fbc).
+- Probado en local con datos falsos: lógica del cliente, rechazo sin consentimiento y mismos ID en píxel y servidor. **Sin probar en un servidor real ni con Meta.**
+- Cambios que necesita GTM-PMBTGC98, escritos y sin aplicar: `gtm/capi-web-cambios-PMBTGC98.md`. Código del cliente: `gtm/cliente-capi-server-WRLKM4TK.tpl`.
+- **SiteGround**: se entra al editor de DNS; el dominio usa sus servidores de nombres. Subdominio propuesto: sgtm.labajamarisqueriamexicana.com, sin crear.
+- **Meta**: se llega al píxel y el botón de generar el token está activo (no pulsado). No confirmado que se pueda quitar la regla de Purchase.
+- **Ojo**: Meta avisa de que el 7/1/2027 activa los «eventos automáticos» (su IA añade eventos al píxel). Se rechaza en Configuración del píxel.
+  Decisión de Javi pendiente.
