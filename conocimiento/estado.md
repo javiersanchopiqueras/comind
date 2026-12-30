@@ -34,10 +34,9 @@
   **29/12: acceso a Google Ads conseguido** (cuenta 328-495-0321, soy administrador; Bernardo también). Sin gasto
   en los últimos 30 días y todas las campañas en pausa. Ya hay conversiones que parecen de reserva: revisarlas
   antes de crear otra (Javi lo deja para más adelante). El conector solo lee.
-  **29/12, 13:19, email enviado a Bernardo (no reenviar): espero su OK para pasar a producción.** Hasta entonces no se
-  publica ni se toca nada en producción. Le cuento que ya tengo todos los accesos y qué haría en el cambio
-  (detalle en [estado de La Baja](clientes/la-baja/estado.md)).
-  **Bernardo contesta el 29/12 con su calendario, pero sin dar el OK: producción sigue bloqueada.** Fechas tentativas suyas:
+  **OK de Bernardo a producción (29/12, 13:55), publicado antes del 7/1.** Falta el «publica» de Javi: hasta entonces no se toca nada.
+  Lo que falta, en orden, en [tareas.md](tareas.md) («Hasta publicar»); el siguiente paso es de Javi: banner de CookieYes en español.
+  Calendario tentativo de Bernardo:
   7/1 reunión con Poncho; Google Ads después del 11/1, si Poncho aprueba el plan; 12/1 sesión de fotos; Meta después del 15/1.
   **29/12: Javi ya tiene el script de CookieYes**; montado en GTM-PMBTGC98 con Consent Mode v2, sin publicar ni probar. De
   Poncho ya no falta nada: Javi tiene su móvil, SiteGround, GTM, CookieYes y Addingwell (29/12). **Consent Mode en modo

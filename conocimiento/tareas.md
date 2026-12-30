@@ -12,6 +12,24 @@ hora de Madrid), verificada en Gmail. Bernardo lo aprueba todo. Ver `decisiones.
 Horas: 10 h en total (400 € + IVA). Bernardo: «vamos viendo lo de las horas». Apuntar el tiempo de cada
 tarea en la tabla de horas de `clientes/la-baja/estado.md`.
 
+### Hasta publicar (a 30/12/2026) · límite: publicado antes del 7/1
+
+Bernardo da el OK el 29/12 a las 13:55. **Falta el «publica» de Javi**: hasta entonces, nada en producción.
+
+1. **Javi**: banner de CookieYes en español y enlace a la política de cookies (tarea 9). Es el paso en curso.
+2. Cerrar qué mide hoy GTM-NGK54H7K, para no perder nada (tarea 2), y el nombre del evento de reserva en Meta: ahora «Schedule», por confirmar (tarea 5).
+3. Revisar en el Google tag de GA4 la recogida automática de datos de usuario (email, teléfono) y desactivarla.
+4. Prueba en vista previa, sin publicar: aceptar, rechazar, no tocar el banner y aceptar solo publicidad; con reserva de prueba, que luego se cancela.
+   La prueba de la reserva exige poner un rato GTM-5GMKJ5CZ en Cover Manager y GTM-PMBTGC98 en la web: hora sin reservas y OK de Javi.
+5. **«Publica» de Javi** y comprobar la copia de seguridad del día en SiteGround.
+6. Cambio, todo seguido (tarea 13): publicar los dos contenedores, poner GTM-5GMKJ5CZ en Cover Manager y cambiar en la web GTM-NGK54H7K por GTM-PMBTGC98.
+7. Teléfono y email de la web como enlaces (tarea 7).
+8. Comprobar con Tag Assistant y una reserva real, marcar reserva_confirmada como evento clave en GA4 (tarea 4) y apuntar la fecha del cambio.
+9. Avisar a Bernardo (tarea 14), con el texto aprobado por Javi.
+
+No bloquean la publicación, porque no están en el email aprobado: Search Console (3), histórico y conversiones antiguas de Ads (10, salvo comprobar que
+la etiqueta de conversión que usa el GTM es la buena), CAPI con Addingwell (12) y Ágora (15).
+
 ### Orden
 
 | # | Tarea | Quién | Depende de / bloqueo | Estado |
@@ -22,13 +40,13 @@ tarea en la tabla de horas de `clientes/la-baja/estado.md`.
 | 4 | GA4: revisar propiedad, volumen de eventos y configurar | Javi | Nada | En curso (19/12): revisada (sin eventos clave ni dimensiones personalizadas; «reservar» falso). Nombre decidido (19/12): reserva_confirmada (cambiado en GTM-PMBTGC98, sin publicar). Dimensión «ID de reserva» (reserva_id) creada en GA4. Falta marcar reserva_confirmada como evento clave el día del cambio, cuando llegue el primer evento (Javi, a mano: Administrar → Eventos clave → Nuevo evento clave) |
 | 5 | Meta: revisar usuarios y cuenta publicitaria, y crear la conversión de reserva | Javi | Nada (no borrar a nadie) | Pendiente |
 | 6 | GTM nuevo (GTM-PMBTGC98): replicar lo antiguo + GA4 + Meta + Consent Mode v2 | Javi | 2, 4, 5 | Pendiente. ✅ Admin en el GTM de La Baja desde el 29/12: ✅ creado ahí el contenedor definitivo de Cover Manager, **GTM-5GMKJ5CZ** (29/12), copia del provisional GTM-W6GDJ5VL; sin publicar y sin probar con una reserva |
-| 7 | Teléfono y email de la web como enlaces (y cómo llegar), con los clics medidos como eventos | Javi | OK de Bernardo al email del 29/12, 13:19 | Bloqueada: no se toca la web hasta su OK. Lo pide Javi el 29/12. Le he preguntado a Bernardo si quiere más cambios en la web |
+| 7 | Teléfono y email de la web como enlaces (y cómo llegar), con los clics medidos como eventos | Javi | «Publica» de Javi | Pendiente. ✅ OK de Bernardo (29/12, 13:55); no pide más cambios en la web |
 | 8 | Botón de WhatsApp | — | Poncho no puede atenderlo (salvo automatizarlo). Bernardo: por ahora no se mete | Descartada por ahora |
 | 9 | CookieYes: instalar banner y conectarlo a Consent Mode v2 | Javi | Publicar depende de la tarea 13 | En curso. ✅ 29/12: Javi tiene el script; montado en GTM-PMBTGC98 con Consent Mode v2, **sin publicar ni probar**. Falta: en el panel de CookieYes, banner en español y enlace a la política de cookies (modo básico: «Allow Google tags to fire before consent» desactivado); después, probarlo en vista previa |
 | 10 | Google Ads: acceso, sacar el histórico, revisar las conversiones de reserva que ya existen y crear las que falten | Javi | Nada: acceso desde el 29/12 | Pendiente. ✅ Acceso conseguido el 29/12 (administrador, cuenta 328-495-0321). Falta revisar «Reserva Cover» y «Reserva de cita» **antes de crear otra**: Javi lo deja para más adelante (29/12): no empezar hasta que lo pida. Falta también el histórico |
 | 11 | Cover Manager: email a Hospitality (acceso y GTM en el módulo con el paquete Standard) y, con respuesta, medir la reserva | Javi | Nada: acceso desde el 19/12 | En curso: prueba segura del cambio de GTM (paso 3) |
 | 12 | Meta CAPI con Addingwell (GTM server-side) | Javi | Código de SiteGround (Poncho) para el subdominio | Pendiente, sin configurar nada. ✅ Acceso a Addingwell desde el 29/12 (Javi). 19/12: PixelYourSite no manda nada a Meta (sin píxel); falta ver en Meta si llegan eventos por servidor |
-| 13 | Publicar el GTM nuevo en la web y quitar GTM-NGK54H7K | Javi | **OK de Bernardo** al email del 29/12, 13:19, y 6 a 12 probadas | Bloqueada: Bernardo contesta el 29/12 con su calendario de campañas, pero no da el OK (no reenviar el email). Objetivo propuesto a Javi, **sin confirmar**: publicado y probado antes del 7/1. Le pregunto si lo hago lo antes posible o lo sincronizamos. Apuntar la fecha del cambio: los datos de antes y después no serán comparables |
+| 13 | Publicar el GTM nuevo en la web y quitar GTM-NGK54H7K | Javi | «Publica» de Javi y pruebas de 6, 9 y 11 | ✅ OK de Bernardo (29/12, 13:55), con límite: **publicado antes del 7/1**. Falta el «publica» de Javi y acabar las pruebas (ver «Hasta publicar»). Apuntar la fecha del cambio: los datos de antes y después no serán comparables |
 | 14 | Avisar a Bernardo y a Carles (Mister Ads) de las conversiones listas | Javi | 10, 13 | Bloqueada |
 | 15 | Ágora (venta) | Javi | 1 a 14 funcionando y horas que sobren | Más adelante |
 

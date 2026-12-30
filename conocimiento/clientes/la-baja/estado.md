@@ -435,11 +435,10 @@ Leído el 29/12 con el conector de Google Ads (solo lectura). No se ha cambiado 
   publicidad, porque CookieYes asocia gtag.js a la categoría de analítica y podría bloquear Google Ads en ese caso.
 - Accesos confirmados por Javi (29/12): móvil de Poncho (no se guarda en el repo), SiteGround (están el dominio y la web), administrador de
   GTM, CookieYes y Addingwell. Ha visto copias de seguridad diarias en SiteGround; número y retención sin confirmar.
-- Paso a producción: **sin OK**; depende de lo que conteste Bernardo.
+- Paso a producción: OK de Bernardo el 29/12 a las 13:55 (ver abajo); falta el «publica» de Javi.
 
 ### 29/12 — Email a Bernardo: OK para pasar a producción (13:19, hilo «Comind / La Baja · Siguientes pasos», Gmail 1a2c1bd6ef781b95)
-- Enviado con el «envía» de Javi. **No reenviarlo.** Estado: a la espera de su OK por ese email. **Hasta entonces no se publica
-  ni se toca nada en producción** (GTM, Cover Manager ni web).
+- Enviado con el «envía» de Javi. **No reenviarlo.** Estado: contestado con su OK el mismo día, a las 13:55 (ver abajo).
 - Le digo que ya tengo todos los accesos: móvil de Poncho, SiteGround, copias diarias, GTM, CookieYes, Addingwell y Google Ads.
 - Lo que propongo:
   1. Cambiar el GTM antiguo de la web por el nuevo y poner el de Cover Manager, después de probarlos.
@@ -458,5 +457,11 @@ Todo tentativo, según Bernardo («así es más o menos como lo visualizo»):
 2. Google Ads: seguramente después del 11/1, según lo que tarde Carles en configurarlas.
 3. 12/1: sesión de fotos para las campañas y las redes.
 4. Meta: después del 15/1, más o menos.
-- **No contesta a lo que le pregunté**: ni da el OK a producción ni dice si lo hago ya o lo sincronizamos. **Producción sigue bloqueada.**
+- Este mensaje no contesta a lo del email; el OK llegó aparte, por email (ver abajo).
 - Objetivo propuesto a Javi, sin confirmar: tener la medición publicada y probada antes del 7/1.
+
+### 29/12, 13:55 — OK de Bernardo a producción (Gmail 1a2c1df17478522f, mismo hilo)
+- «Tienes mi OK para pasar la medición a producción con lo que describes en este email y que quede publicada antes del 7 de enero.»
+- Cubre lo del email de las 13:19: GTM nuevo en la web y en Cover Manager, reserva como conversión, teléfono y email como enlaces, y
+  aviso de cookies en modo básico. No pide más cambios ni sincronizarlo.
+- **Javi aún no ha dicho que se publique**: nada en producción hasta que lo diga. Lo que falta, en orden, en `tareas.md` («Hasta publicar»).

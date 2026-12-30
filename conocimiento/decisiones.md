@@ -4,6 +4,7 @@ Lo más nuevo arriba.
 
 | Fecha | Decisión | Fuente |
 |---|---|---|
+| 29/12/2026 | La Baja: OK de Bernardo a pasar la medición a producción según el email de las 13:19, publicada antes del 7/1/2027 | Bernardo, Gmail 29/12, 13:55 |
 | 29/12/2026 | La Baja: Consent Mode v2 en modo básico, no avanzado, por el poco tráfico: si se acepta el banner, se mide; si no, no se dispara nada, tampoco Google. Las conversiones serán reservas, no purchases | Javi, 29/12 |
 | 21/12/2026 | La Baja, conversiones: solo la reserva es conversión. Teléfono y email, clicables en la web y medidos como eventos, no como conversiones. Chatbot de WhatsApp, en una fase 2 (Poncho no puede atender WhatsApp ahora) | Propuesta mía 19/12; OK de Bernardo, Gmail 21/12 |
 | 19/12/2026 | La Baja: el módulo de Cover Manager es un iframe de covermanager.com dentro de la web. No se pone el mismo GTM en la web y en Cover Manager (duplicaría page_view y sesiones). Cover Manager lleva un contenedor mínimo que solo pasa la reserva a la web por postMessage; todo se dispara desde GTM-PMBTGC98 en la web | Javi, hilo 19/12 |
