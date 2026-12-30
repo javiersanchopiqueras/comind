@@ -3,7 +3,7 @@
 Rehecho el 30/12/2026 por la noche con la propuesta de Javi. **Nada hecho todavía.** Se publica solo con el «publica» de Javi.
 
 ## Fecha
-- **Mañana, jueves 31/12**, propuesto por Javi; Bernardo le ha dicho que cuanto antes mejor. Falta fijar la hora: mejor una sin reservas.
+- **Jueves 31/12, 11:00 (Barcelona)**, confirmado por Javi. Bernardo le ha dicho que cuanto antes mejor.
 
 ## Decidido por Javi (30/12)
 - El banner en español no bloquea: puede ir después de publicar. Mientras, el banner sale en inglés.

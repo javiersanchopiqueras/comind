@@ -476,7 +476,7 @@ Todo tentativo, según Bernardo («así es más o menos como lo visualizo»):
 
 ### 30/12, noche — Plan para el 31/12 y Meta
 - Bernardo le ha dicho a Javi que cuanto antes y, si puede ser, el 31/12, para empezar el año con datos nuevos. Sustituye a las fechas de
-  arriba. Falta la hora y el «publica» de Javi.
+  arriba. Montaje y pruebas a las 11:00 (Barcelona), confirmado por Javi; falta su «publica», después de las pruebas.
 - Decide Javi: el banner en español va después; sin copia de SiteGround (se guarda header.php); Meta sin Addingwell por ahora.
 - **Meta, mirado en modo lectura**: PixelYourSite no manda nada. El píxel sale solo de GTM-NGK54H7K, sin consentimiento. En los últimos 7 días,
   224 PageView y 2 Purchase; por servidor, nada, nunca.

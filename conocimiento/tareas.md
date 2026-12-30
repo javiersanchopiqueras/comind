@@ -15,10 +15,10 @@ tarea en la tabla de horas de `clientes/la-baja/estado.md`.
 ### Hasta publicar (a 30/12/2026, noche) · previsto el jueves 31/12
 
 Bernardo da el OK el 29/12 a las 13:55. **Falta el «publica» de Javi**: hasta entonces, nada en producción.
-**Fecha: mañana, jueves 31/12**, propuesta por Javi el 30/12 por la noche; Bernardo le ha dicho que cuanto antes. Falta la hora. Pruebas: `clientes/la-baja/pruebas-antes-de-publicar.md`.
+**Fecha: mañana, jueves 31/12**, propuesta por Javi el 30/12 por la noche; Bernardo le ha dicho que cuanto antes. **Hora: 11:00** (Barcelona), confirmada por Javi. Pruebas: `clientes/la-baja/pruebas-antes-de-publicar.md`.
 
 1. ✅ 30/12: repasado GTM-NGK54H7K y simulado y corregido el nuevo, sin publicar (`clientes/la-baja/gtm/repaso-y-simulacion-30-12.md`).
-2. Javi: fijar la hora del 31/12.
+2. ✅ Hora fijada por Javi: 31/12, 11:00.
 3. Poner GTM-PMBTGC98 en la web y GTM-5GMKJ5CZ en Cover Manager, y probar en vista previa. Guion: `clientes/la-baja/pruebas-antes-de-publicar.md`.
 4. **«Publica» de Javi** y publicar los dos contenedores.
 5. Comprobar con una reserva, quitar la regla Purchase de Meta y marcar reserva_confirmada como evento clave en GA4 (tarea 4).
