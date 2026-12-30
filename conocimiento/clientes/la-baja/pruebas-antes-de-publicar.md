@@ -52,8 +52,12 @@ Si se para sin publicar, devolver GTM-NGK54H7K a Cover Manager.
 5. Meta, misma pantalla de Configuración: con el OK de Javi, «Rechazar» los eventos automáticos, que Meta activa sola el 7/1/2027.
 6. GA4: marcar reserva_confirmada como evento clave cuando aparezca en eventos recientes.
 
+## 4. Teléfono, email y dirección como enlaces (31/12, con lo anterior ya publicado y comprobado)
+Confirmado por Javi para el 31/12. Cambio exacto, prueba y vuelta atrás en `web/enlaces-telefono-email.md`: un módulo del pie común y tres entradas del blog.
+Eventos en GTM-PMBTGC98: `click_llamar`, `click_email` (añadido el 30/12) y `click_como_llegar`.
+
 ## Después
-Completar el texto de la política de cookies; teléfono y email como enlaces; aviso a Bernardo con el texto aprobado por Javi.
+Completar el texto de la política de cookies; aviso a Bernardo con el texto aprobado por Javi.
 
 ## Vuelta atrás
 Pegar el header.php guardado, quitar GTM-PMBTGC98 de Divi → Integración si sigue ahí, vaciar la caché y volver a poner GTM-NGK54H7K en el campo KEY de Cover Manager.

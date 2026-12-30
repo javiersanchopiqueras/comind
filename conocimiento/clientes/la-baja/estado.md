@@ -527,3 +527,9 @@ Todo tentativo, según Bernardo («así es más o menos como lo visualizo»):
 - **No activarla antes de publicar el GTM nuevo**: copiaría lo del píxel actual, que mide sin consentimiento y manda el Purchase antiguo.
 - No usarla a la vez que GTM-WRLKM4TK: serían dos vías de servidor. PixelYourSite obligaría a pasar el píxel del GTM al plugin. La pasarela de Google es para etiquetas de Google.
 - No se elige ahora: la CAPI queda aplazada. Esta vía sigue disponible si Addingwell se retrasa.
+
+## 30/12/2026 (noche) · Enlaces de teléfono y email, preparados
+- Javi confirma que se hacen el 31/12. Irían después de publicar y comprobar la medición. Cambio exacto y vuelta atrás en `web/enlaces-telefono-email.md`.
+- El teléfono y el email están en un solo módulo del pie común (18 de 26 páginas); el teléfono, además, en tres entradas del blog. Las landings no tienen pie.
+- GTM-PMBTGC98 no medía el clic en el email: añadidos el activador 39 y la etiqueta 40 (`click_email`, solo GA4), sin publicar.
+- La política de privacidad tiene un hueco sin rellenar: «Email de contacto: (añadir email oficial)».

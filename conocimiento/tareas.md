@@ -41,7 +41,7 @@ de conversión que usa el GTM es la buena: «Reserva de cita», comprobado el 30
 | 4 | GA4: revisar propiedad, volumen de eventos y configurar | Javi | Nada | En curso (19/12): revisada (sin eventos clave ni dimensiones personalizadas; «reservar» falso). Nombre decidido (19/12): reserva_confirmada (cambiado en GTM-PMBTGC98, sin publicar). Dimensión «ID de reserva» (reserva_id) creada en GA4. Falta marcar reserva_confirmada como evento clave el día del cambio, cuando llegue el primer evento (Javi, a mano: Administrar → Eventos clave → Nuevo evento clave) |
 | 5 | Meta: revisar usuarios y cuenta publicitaria, y crear la conversión de reserva | Javi | Nada (no borrar a nadie) | Pendiente |
 | 6 | GTM nuevo (GTM-PMBTGC98): replicar lo antiguo + GA4 + Meta + Consent Mode v2 | Javi | 2, 4, 5 | Pendiente. ✅ Admin en el GTM de La Baja desde el 29/12: ✅ creado ahí el contenedor definitivo de Cover Manager, **GTM-5GMKJ5CZ** (29/12), copia del provisional GTM-W6GDJ5VL; sin publicar y sin probar con una reserva |
-| 7 | Teléfono y email de la web como enlaces (y cómo llegar), con los clics medidos como eventos | Javi | «Publica» de Javi | Pendiente. ✅ OK de Bernardo (29/12, 13:55); no pide más cambios en la web |
+| 7 | Teléfono y email de la web como enlaces (y cómo llegar), con los clics medidos como eventos | Javi | «Publica» de Javi | **31/12, tras publicar y comprobar** (Javi, 30/12). Preparado en `clientes/la-baja/web/enlaces-telefono-email.md`; web sin tocar. ✅ OK de Bernardo (29/12, 13:55) |
 | 8 | Botón de WhatsApp | — | Poncho no puede atenderlo (salvo automatizarlo). Bernardo: por ahora no se mete | Descartada por ahora |
 | 9 | CookieYes: instalar banner y conectarlo a Consent Mode v2 | Javi | Publicar depende de la tarea 13 | En curso. ✅ 29/12: Javi tiene el script; montado en GTM-PMBTGC98 con Consent Mode v2, **sin publicar ni probar**. Falta: en el panel de CookieYes, banner en español y enlace a la política de cookies (modo básico: «Allow Google tags to fire before consent» desactivado); después, probarlo en vista previa |
 | 10 | Google Ads: acceso, sacar el histórico, revisar las conversiones de reserva que ya existen y crear las que falten | Javi | Nada: acceso desde el 29/12 | Pendiente. ✅ Acceso conseguido el 29/12 (administrador, cuenta 328-495-0321). Falta revisar «Reserva Cover» y «Reserva de cita» **antes de crear otra**: Javi lo deja para más adelante (29/12): no empezar hasta que lo pida. Falta también el histórico |
@@ -122,7 +122,7 @@ seguimiento a Poncho de mi email. Cover Manager: el 17/12 abrió un grupo de Wha
    para mejorar el modelo de Anthropic: comprobar antes que esa opción está desactivada).
 1. Entrar en https://www.labajamarisqueriamexicana.com/wp-admin/
 2. Hacer clicables el teléfono (`tel:`), el email (`mailto:`) y la dirección (enlace de Google Maps) donde aparezcan. Medir los
-   clics como eventos, no como conversiones. En GTM-PMBTGC98 no consta un evento de clic en el email: comprobarlo y añadirlo.
+   clics como eventos, no como conversiones. ✅ Evento de clic en el email añadido el 30/12 en GTM-PMBTGC98, sin publicar.
 3. Comprobar en móvil y escritorio. Apuntar el tiempo (cuenta en las 10 h).
 
 **8. Botón de WhatsApp**: descartado por ahora (17/12). Solo volvería si Poncho lo automatiza.
