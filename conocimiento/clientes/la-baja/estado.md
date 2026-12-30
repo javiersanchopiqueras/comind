@@ -497,6 +497,9 @@ Todo tentativo, según Bernardo («así es más o menos como lo visualizo»):
 ### 30/12, noche — CAPI de Meta: GTM server creado, falta permiso en Addingwell
 - **Decide Javi (30/12, 21:52)**: el 31/12 se sale sin CAPI. Se pide el permiso a Poncho por email, sin urgencia. Antes había dicho activarla el 31/12.
   Fecha propuesta, sin confirmar por Javi: probada y activa antes del 15/1.
+- **Email a Poncho enviado el 30/12**, con Bernardo en copia, en el hilo «Comind / La Baja»: pide cancelar las reservas de prueba (Javi se las pasa
+  por WhatsApp) y el rol de administrador en Addingwell. No reenviar; esperar respuesta.
+- **Salir sin CAPI no quita nada**: revisado el píxel el 30/12, ningún evento por servidor desde el 4/12, y Meta no registra ninguno anterior.
 - **Addingwell**: Javi entra, pero como «Member», que no puede configurar. El único «Owner» es Poncho. Hasta que le suba el rol
   (https://app.addingwell.com/containers/la-baja/invite) no se puede montar el servidor. Plan Sandbox, 100.000 peticiones; 0 usadas.
 - **GTM server**: creado GTM-WRLKM4TK (cuenta 6260276072, contenedor 330388888, espacio 2), **sin publicar**. Tiene un cliente propio que recibe
