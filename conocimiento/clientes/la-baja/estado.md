@@ -421,7 +421,7 @@ Leído el 29/12 con el conector de Google Ads (solo lectura). No se ha cambiado 
 - **Decisión de Javi (29/12): modo básico, no avanzado**, por el poco tráfico. Si se acepta, se mide; si no, no se dispara nada, tampoco Google.
   Los datos bajarán respecto a hoy, que se mide sin banner.
 - Aplicado en GTM-PMBTGC98, **sin publicar**: GA4 exige analytics_storage; Google Ads, vinculación de conversiones y Meta exigen
-  ad_storage. Las etiquetas base disparan al cargar si ya hay consentimiento, o al aceptar el banner, una vez por página.
+  ad_storage. Las etiquetas base disparan al cargar si ya hay consentimiento, o al aceptar el banner, una vez por página (activadores corregidos el 30/12, ver abajo).
 - GTM-5GMKJ5CZ no necesita cambios: solo avisa a la web de la reserva; no mide ni guarda cookies.
 - **Consentimiento y reserva**: el módulo es un iframe de www.covermanager.com en 7 páginas (portada, /reserva/, 4 landings y
   /restaurante-mexicano-en-madrid/; código leído el 29/12). El consentimiento no llega al iframe, pero no hace falta: el iframe avisa por
@@ -465,3 +465,11 @@ Todo tentativo, según Bernardo («así es más o menos como lo visualizo»):
 - Cubre lo del email de las 13:19: GTM nuevo en la web y en Cover Manager, reserva como conversión, teléfono y email como enlaces, y
   aviso de cookies en modo básico. No pide más cambios ni sincronizarlo.
 - **Javi aún no ha dicho que se publique**: nada en producción hasta que lo diga. Lo que falta, en orden, en `tareas.md` («Hasta publicar»).
+
+### 30/12 — Fecha de publicación y simulación del GTM nuevo
+- **Fecha propuesta a Bernardo, sin decidir**: jueves 7/1; alternativas, hoy 30/12 o el sábado 2/1 (email enviado el 30/12 con el «envía» de Javi). Falta que elija. Su límite era antes del 7/1. Días en que Javi no está: por confirmar (dijo 5 y 6/1; en el email, 4 y 5/1).
+- Javi había dicho antes el sábado 2/1; este email lo sustituye. No reenviarlo.
+- Repasado lo que mide GTM-NGK54H7K, y simulado GTM-PMBTGC98 sin tocar la web. Tenía fallos: no medía la página donde se acepta el
+  banner, podía contar dos veces la reserva y el ID de GA4 no cargaba solo. Corregidos y **sin publicar**; GTM lo compila sin errores.
+- Detalle, resultados y lo que queda por comprobar en real: `gtm/repaso-y-simulacion-30-12.md`. Pasos del cambio y vuelta atrás:
+  `pruebas-antes-de-publicar.md`.

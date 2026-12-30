@@ -2,20 +2,29 @@
 (function () {
   if (window.__cmReservaListener) return;
   window.__cmReservaListener = true;
+  var ultima = 0;
+  var redirigiendo = false;
   window.addEventListener('message', function (e) {
     try {
       if (e.origin !== 'https://www.covermanager.com') return;
       var d = e.data || {};
       if (d.type !== 'event' || d.event !== 'reservar') return;
       var p = d.parameters || {};
-      window.dataLayer = window.dataLayer || [];
-      window.dataLayer.push({
-        event: 'reserva_confirmada',
-        reserva_origen: 'covermanager',
-        reserva_categoria: p.event_category || 'reserva'
-      });
+      if (p.event_category === 'waiting_list') return;
+      var ahora = Date.now();
+      if (ahora - ultima > 10000) {
+        ultima = ahora;
+        window.dataLayer = window.dataLayer || [];
+        window.dataLayer.push({
+          event: 'reserva_confirmada',
+          reserva_id: 'cm-' + ahora + '-' + Math.random().toString(36).slice(2, 8),
+          reserva_origen: 'covermanager',
+          reserva_categoria: p.event_category || 'reserva'
+        });
+      }
       var url = d.redirectUrl || '';
-      if (url.indexOf('https://www.labajamarisqueriamexicana.com/') === 0) {
+      if (!redirigiendo && url.indexOf('https://www.labajamarisqueriamexicana.com/') === 0) {
+        redirigiendo = true;
         setTimeout(function () { window.location.assign(url); }, 800);
       }
     } catch (err) {}

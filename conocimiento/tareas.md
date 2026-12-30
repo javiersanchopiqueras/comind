@@ -12,13 +12,13 @@ hora de Madrid), verificada en Gmail. Bernardo lo aprueba todo. Ver `decisiones.
 Horas: 10 h en total (400 € + IVA). Bernardo: «vamos viendo lo de las horas». Apuntar el tiempo de cada
 tarea en la tabla de horas de `clientes/la-baja/estado.md`.
 
-### Hasta publicar (a 30/12/2026) · límite: publicado antes del 7/1
+### Hasta publicar (a 30/12/2026) · fecha pendiente de Bernardo
 
 Bernardo da el OK el 29/12 a las 13:55. **Falta el «publica» de Javi**: hasta entonces, nada en producción.
-Javi no está el 5 ni el 6/1: **último día útil, el lunes 4/1**. Fecha de publicación, sin cerrar. Pruebas: `clientes/la-baja/pruebas-antes-de-publicar.md`.
+**Fecha propuesta a Bernardo, sin decidir**: jueves 7/1; alternativas, hoy 30/12 o el sábado 2/1 (email enviado el 30/12 con el «envía» de Javi). Falta que elija. Su límite era antes del 7/1. Días en que Javi no está: por confirmar (dijo 5 y 6/1; en el email, 4 y 5/1). Pruebas: `clientes/la-baja/pruebas-antes-de-publicar.md`.
 
 1. **Javi**: banner de CookieYes en español y enlace a la política de cookies (tarea 9). Es el paso en curso.
-2. Cerrar qué mide hoy GTM-NGK54H7K, para no perder nada (tarea 2), y el nombre del evento de reserva en Meta: ahora «Schedule», por confirmar (tarea 5).
+2. ✅ 30/12: repasado GTM-NGK54H7K y simulado y corregido el nuevo, sin publicar (`clientes/la-baja/gtm/repaso-y-simulacion-30-12.md`). Falta el nombre del evento de reserva en Meta: ahora «Schedule», por confirmar (tarea 5).
 3. Revisar en el Google tag de GA4 la recogida automática de datos de usuario (email, teléfono) y desactivarla.
 4. Prueba en vista previa, sin publicar: aceptar, rechazar, no tocar el banner y aceptar solo publicidad; con reserva de prueba, que luego se cancela.
    La prueba de la reserva exige poner un rato GTM-5GMKJ5CZ en Cover Manager y GTM-PMBTGC98 en la web: hora sin reservas y OK de Javi.
