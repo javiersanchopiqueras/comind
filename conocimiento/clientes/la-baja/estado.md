@@ -488,14 +488,14 @@ Todo tentativo, según Bernardo («así es más o menos como lo visualizo»):
 - **Banner de CookieYes en español** (30/12, 21:45): cambiado en el panel el idioma por defecto, de inglés a español, a petición de Javi. Comprobado
   con el script real. Solo hay español: /en-landing-baja-marisqueria-mexicano-en-madrid/ también lo mostrará en español.
 - CookieYes está en prueba del plan Pro, que caduca en 13 días (hacia el 12/1/2027). Lo decidido es seguir con el gratuito: revisar el banner ese día.
-- La CAPI no sale el 31/12: aplazada (Javi, 30/12, noche; ver abajo).
+- **El 31/12 se sale sin CAPI** (Javi, 30/12, 21:52): solo GA4, Google Ads, Meta con píxel y banner.
 - **Enlace a la política de cookies puesto en el banner** (30/12, 21:48): /politica-de-cookies/, que abre y tiene contenido. Comprobado con el script real.
   El botón para cambiar el consentimiento también sale.
 - Pendiente, no bloquea: esa página no nombra Google Ads, Meta ni CookieYes, ni lista las cookies concretas (dice que se pidan al responsable). Hay que
   completarla; es un cambio en la web, con OK de Javi, y el texto legal lo debe validar La Baja.
 
 ### 30/12, noche — CAPI de Meta: GTM server creado, falta permiso en Addingwell
-- **Decide Javi (30/12, última decisión)**: el 31/12 se publica sin CAPI. Poncho recibe por email, sin prisa, la petición del rol en Addingwell.
+- **Decide Javi (30/12, 21:52)**: el 31/12 se sale sin CAPI. Se pide el permiso a Poncho por email, sin urgencia. Antes había dicho activarla el 31/12.
   Fecha propuesta, sin confirmar por Javi: probada y activa antes del 15/1.
 - **Addingwell**: Javi entra, pero como «Member», que no puede configurar. El único «Owner» es Poncho. Hasta que le suba el rol
   (https://app.addingwell.com/containers/la-baja/invite) no se puede montar el servidor. Plan Sandbox, 100.000 peticiones; 0 usadas.
