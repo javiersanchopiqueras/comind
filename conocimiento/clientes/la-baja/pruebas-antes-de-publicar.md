@@ -6,7 +6,7 @@ Rehecho el 30/12/2026 por la noche con la propuesta de Javi. **Nada hecho todav�
 - **Jueves 31/12, 11:00 (Barcelona)**, confirmado por Javi. Bernardo le ha dicho que cuanto antes mejor.
 
 ## Decidido por Javi (30/12)
-- ✅ Banner en español desde el 30/12 (comprobado con el script real). Falta el enlace a la política de cookies; no bloquea.
+- ✅ Banner en español desde el 30/12 (comprobado con el script real). ✅ Con enlace a la política de cookies.
 - Sin copia de SiteGround: el cambio son dos líneas de header.php. Se guarda el archivo antes de tocarlo.
 - Meta: píxel desde el GTM nuevo, solo con consentimiento. La **CAPI con Addingwell se activa también el 31/12**, después de publicar y comprobar
   esto. La monta otro hilo («Montar CAPI de Meta con Addingwell»).
@@ -55,7 +55,7 @@ La activa el otro hilo. El event_id común al píxel y al servidor es `reserva_i
 El PageView del píxel no lleva event_id: si también se manda por servidor, hay que añadirlo antes.
 
 ## Después
-Enlace a la política de cookies; teléfono y email como enlaces; aviso a Bernardo con el texto aprobado por Javi.
+Completar el texto de la política de cookies; teléfono y email como enlaces; aviso a Bernardo con el texto aprobado por Javi.
 
 ## Vuelta atrás
 Pegar el header.php guardado, quitar GTM-PMBTGC98 de Divi → Integración si sigue ahí, vaciar la caché y volver a poner GTM-NGK54H7K en el campo KEY de Cover Manager.

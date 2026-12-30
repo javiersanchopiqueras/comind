@@ -489,3 +489,7 @@ Todo tentativo, según Bernardo («así es más o menos como lo visualizo»):
   con el script real. Solo hay español: /en-landing-baja-marisqueria-mexicano-en-madrid/ también lo mostrará en español.
 - CookieYes está en prueba del plan Pro, que caduca en 13 días (hacia el 12/1/2027). Lo decidido es seguir con el gratuito: revisar el banner ese día.
 - La CAPI con Addingwell se activa también el 31/12, después de publicar y comprobar el GTM web (Javi, 30/12). Sustituye a «Meta sin Addingwell por ahora».
+- **Enlace a la política de cookies puesto en el banner** (30/12, 21:48): /politica-de-cookies/, que abre y tiene contenido. Comprobado con el script real.
+  El botón para cambiar el consentimiento también sale.
+- Pendiente, no bloquea: esa página no nombra Google Ads, Meta ni CookieYes, ni lista las cookies concretas (dice que se pidan al responsable). Hay que
+  completarla; es un cambio en la web, con OK de Javi, y el texto legal lo debe validar La Baja.
