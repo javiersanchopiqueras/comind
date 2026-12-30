@@ -9,7 +9,7 @@ contenedor; no se envió ningún dato. **No sustituye a la prueba en vista previ
 3. Vinculación de conversiones, con enlace entre dominios a covermanager.com.
 4. Google tag AW-16801398129 en todas las páginas.
 5. Código que escucha el aviso del iframe, mete `reservar` en el dataLayer con email y teléfono en claro, y redirige a la página de gracias.
-6. Píxel de Meta 814326154178661: PageView. El Purchase que se ve en la página de gracias no sale de este contenedor; origen sin verificar.
+6. Píxel de Meta 814326154178661: PageView. El Purchase de la página de gracias no sale de este contenedor: es una regla del propio píxel (ver `estado.md`, 30/12, Meta).
 
 Diferencias del nuevo: no manda el email a Google Ads (sin conversiones mejoradas), cuenta todas las reservas con consentimiento y no
 enlaza dominios con Cover Manager.

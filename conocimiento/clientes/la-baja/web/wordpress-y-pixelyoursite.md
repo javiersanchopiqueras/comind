@@ -22,8 +22,8 @@ y con el código de la home y de /gracias-por-reservar/:
   pero **sin ningún ID de píxel** (`pixels: []`). Tampoco hay ID de GA4 ni de GTM en el plugin.
 - En la web, `pysOptions.staticEvents` está vacío y no carga `fbevents.js`: **PixelYourSite no manda
   nada a Meta, ni desde el navegador ni por servidor.** Es un plugin instalado y sin configurar.
-- El píxel 814326154178661 (PageView y el Purchase de /gracias-por-reservar/) lo pone GTM-NGK54H7K,
-  no PixelYourSite.
+- El píxel 814326154178661 lo pone GTM-NGK54H7K, no PixelYourSite. El Purchase de /gracias-por-reservar/ es una regla
+  creada en Meta (30/12, ver `../estado.md`). Vuelto a mirar el 30/12: PixelYourSite sigue sin mandar nada.
 - Sin eventos personalizados ni eventos automáticos activos.
 
 ## «Conversions API System User» en el píxel (lo que vio Bernardo)
@@ -31,7 +31,7 @@ y con el código de la home y de /gracias-por-reservar/:
 - No sale de PixelYourSite tal como está hoy. Ese usuario lo crea Meta cuando alguien genera un token
   de la API de conversiones (en el Administrador de eventos o desde una integración). Puede ser de una
   configuración antigua (agencia de enero-junio o Blended) que ya no se usa.
-- Sin verificar: si hoy llega algún evento por servidor. Se mira en el Administrador de eventos
+- ✅ 30/12: Meta no registra ningún evento por servidor en este píxel, nunca. Se mira en el Administrador de eventos
   (https://business.facebook.com/events_manager2/) > píxel 814326154178661 > Información general,
   columna «Conexiones» / método «API de conversiones», últimos 28 días.
 

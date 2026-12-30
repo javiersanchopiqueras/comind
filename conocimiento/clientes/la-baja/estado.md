@@ -473,3 +473,15 @@ Todo tentativo, según Bernardo («así es más o menos como lo visualizo»):
   banner, podía contar dos veces la reserva y el ID de GA4 no cargaba solo. Corregidos y **sin publicar**; GTM lo compila sin errores.
 - Detalle, resultados y lo que queda por comprobar en real: `gtm/repaso-y-simulacion-30-12.md`. Pasos del cambio y vuelta atrás:
   `pruebas-antes-de-publicar.md`.
+
+### 30/12, noche — Plan para el 31/12 y Meta
+- Bernardo le ha dicho a Javi que cuanto antes y, si puede ser, el 31/12, para empezar el año con datos nuevos. Sustituye a las fechas de
+  arriba. Falta la hora y el «publica» de Javi.
+- Decide Javi: el banner en español va después; sin copia de SiteGround (se guarda header.php); Meta sin Addingwell por ahora.
+- **Meta, mirado en modo lectura**: PixelYourSite no manda nada. El píxel sale solo de GTM-NGK54H7K, sin consentimiento. En los últimos 7 días,
+  224 PageView y 2 Purchase; por servidor, nada, nunca.
+- **El Purchase de /gracias-por-reservar/** es una regla del píxel creada a mano en Meta el 26/11/2025 (herramienta de configuración de eventos,
+  id 1193932619496312): salta al abrir esa página con el píxel cargado. No se salta el consentimiento con el GTM nuevo, porque el píxel
+  solo carga si se acepta; pero se sumaría a Schedule. Quitarla justo después de publicar.
+- El píxel tiene activada la coincidencia avanzada automática (email, teléfono y otros datos de formularios). Por revisar con Javi.
+- GTM-NGK54H7K está en dos sitios de la cabecera: `web/cabecera-gtm-antes-del-cambio.md`.

@@ -12,21 +12,21 @@ hora de Madrid), verificada en Gmail. Bernardo lo aprueba todo. Ver `decisiones.
 Horas: 10 h en total (400 € + IVA). Bernardo: «vamos viendo lo de las horas». Apuntar el tiempo de cada
 tarea en la tabla de horas de `clientes/la-baja/estado.md`.
 
-### Hasta publicar (a 30/12/2026) · fecha pendiente de Bernardo
+### Hasta publicar (a 30/12/2026, noche) · previsto el jueves 31/12
 
 Bernardo da el OK el 29/12 a las 13:55. **Falta el «publica» de Javi**: hasta entonces, nada en producción.
-**Fecha propuesta a Bernardo, sin decidir**: jueves 7/1; alternativas, hoy 30/12 o el sábado 2/1 (email enviado el 30/12 con el «envía» de Javi). Falta que elija. Su límite era antes del 7/1. Días en que Javi no está: por confirmar (dijo 5 y 6/1; en el email, 4 y 5/1). Pruebas: `clientes/la-baja/pruebas-antes-de-publicar.md`.
+**Fecha: mañana, jueves 31/12**, propuesta por Javi el 30/12 por la noche; Bernardo le ha dicho que cuanto antes. Falta la hora. Pruebas: `clientes/la-baja/pruebas-antes-de-publicar.md`.
 
-1. **Javi**: banner de CookieYes en español y enlace a la política de cookies (tarea 9). Es el paso en curso.
-2. ✅ 30/12: repasado GTM-NGK54H7K y simulado y corregido el nuevo, sin publicar (`clientes/la-baja/gtm/repaso-y-simulacion-30-12.md`). Falta el nombre del evento de reserva en Meta: ahora «Schedule», por confirmar (tarea 5).
-3. Revisar en el Google tag de GA4 la recogida automática de datos de usuario (email, teléfono) y desactivarla.
-4. Prueba en vista previa, sin publicar: aceptar, rechazar, no tocar el banner y aceptar solo publicidad; con reserva de prueba, que luego se cancela.
-   La prueba de la reserva exige poner un rato GTM-5GMKJ5CZ en Cover Manager y GTM-PMBTGC98 en la web: hora sin reservas y OK de Javi.
-5. **«Publica» de Javi** y comprobar la copia de seguridad del día en SiteGround.
-6. Cambio, todo seguido (tarea 13): publicar los dos contenedores, poner GTM-5GMKJ5CZ en Cover Manager y cambiar en la web GTM-NGK54H7K por GTM-PMBTGC98.
-7. Teléfono y email de la web como enlaces (tarea 7).
-8. Comprobar con Tag Assistant y una reserva real, marcar reserva_confirmada como evento clave en GA4 (tarea 4) y apuntar la fecha del cambio.
-9. Avisar a Bernardo (tarea 14), con el texto aprobado por Javi.
+1. ✅ 30/12: repasado GTM-NGK54H7K y simulado y corregido el nuevo, sin publicar (`clientes/la-baja/gtm/repaso-y-simulacion-30-12.md`).
+2. Javi: fijar la hora del 31/12.
+3. Poner GTM-PMBTGC98 en la web y GTM-5GMKJ5CZ en Cover Manager, y probar en vista previa. Guion: `clientes/la-baja/pruebas-antes-de-publicar.md`.
+4. **«Publica» de Javi** y publicar los dos contenedores.
+5. Comprobar con una reserva, quitar la regla Purchase de Meta y marcar reserva_confirmada como evento clave en GA4 (tarea 4).
+6. Después de publicar: banner en español y enlace a la política de cookies (tarea 9), teléfono y email como enlaces (tarea 7) y desactivar la
+   recogida automática de email en la etiqueta de Google. Confirmar también el evento de Meta, ahora «Schedule» (tarea 5).
+7. Avisar a Bernardo (tarea 14), con el texto aprobado por Javi.
+
+La copia de SiteGround no hace falta para este cambio (Javi, 30/12): se guarda header.php antes de tocarlo.
 
 No bloquean la publicación, porque no están en el email aprobado: Search Console (3), histórico y conversiones antiguas de Ads (10, salvo comprobar que
 la etiqueta de conversión que usa el GTM es la buena), CAPI con Addingwell (12) y Ágora (15).
