@@ -8,8 +8,7 @@ Rehecho el 30/12/2026 por la noche con la propuesta de Javi. **Nada hecho todav�
 ## Decidido por Javi (30/12)
 - ✅ Banner en español desde el 30/12 (comprobado con el script real). ✅ Con enlace a la política de cookies.
 - Sin copia de SiteGround: el cambio son dos líneas de header.php. Se guarda el archivo antes de tocarlo.
-- Meta: píxel desde el GTM nuevo, solo con consentimiento. La **CAPI con Addingwell se activa también el 31/12**, después de publicar y comprobar
-  esto. La monta otro hilo («Montar CAPI de Meta con Addingwell»).
+- Meta: píxel desde el GTM nuevo, solo con consentimiento. **Sin CAPI el 31/12**: aplazada por Javi (tarea 12).
 
 ## 1. Poner los contenedores
 1. Abrir header.php y copiarlo entero en un archivo de texto, sin cambiar nada todavía:
@@ -53,11 +52,8 @@ Si se para sin publicar, devolver GTM-NGK54H7K a Cover Manager.
 5. Meta, misma pantalla de Configuración: con el OK de Javi, «Rechazar» los eventos automáticos, que Meta activa sola el 7/1/2027.
 6. GA4: marcar reserva_confirmada como evento clave cuando aparezca en eventos recientes.
 
-## 4. CAPI de Meta (otro hilo; solo con lo anterior publicado y comprobado)
-- Parada: Javi es solo «Member» en Addingwell y Poncho tiene que subirle el rol. **No frena lo de las 11:00.**
-- Necesita una segunda publicación de GTM-PMBTGC98, con su OK: event_id en PageView y Contact, y envío al servidor (etiquetas 25, 26 y 27).
-  Código en `gtm/capi-web-cambios-PMBTGC98.md`. No aplicarlo antes de la primera publicación.
-- event_id de la reserva: `reserva_id`, que la etiqueta 26 ya manda como eventID.
+## 4. CAPI de Meta
+Aplazada: no se activa el 31/12 (Javi, 30/12, noche). Ver la tarea 12 en `tareas.md`.
 
 ## Después
 Completar el texto de la política de cookies; teléfono y email como enlaces; aviso a Bernardo con el texto aprobado por Javi.

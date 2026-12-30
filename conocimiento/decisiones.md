@@ -4,6 +4,7 @@ Lo más nuevo arriba.
 
 | Fecha | Decisión | Fuente |
 |---|---|---|
+| 30/12/2026 | La Baja: el 31/12 se publica **sin CAPI** (igual que hoy: por servidor no llega nada). Sin urgencia: a Poncho se le pide por email el rol de Addingwell. Sustituye a activarla el 31/12 | Javi, 30/12, noche |
 | 30/12/2026 | La Baja, publicación: montaje y pruebas el 31/12 a las 11:00 (falta el «publica»). El banner en español no bloquea y va después; sin copia de SiteGround, se guarda header.php; Meta, desde el GTM nuevo. La CAPI con Addingwell se activa también el 31/12, después de publicar y comprobar (sustituye a «sin Addingwell por ahora») | Javi, 30/12 |
 | 29/12/2026 | La Baja: OK de Bernardo a pasar la medición a producción según el email de las 13:19, publicada antes del 7/1/2027 | Bernardo, Gmail 29/12, 13:55 |
 | 29/12/2026 | La Baja: Consent Mode v2 en modo básico, no avanzado, por el poco tráfico: si se acepta el banner, se mide; si no, no se dispara nada, tampoco Google. Las conversiones serán reservas, no purchases | Javi, 29/12 |

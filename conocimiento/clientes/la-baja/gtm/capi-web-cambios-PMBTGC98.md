@@ -1,6 +1,6 @@
 # La Baja · cambios del GTM web para la CAPI (sin aplicar)
 
-Se aplican en GTM-PMBTGC98 **después** de la salida de las 11:00 del 31/12, ya comprobada, y en una segunda publicación con el OK de Javi.
+Se aplican en GTM-PMBTGC98 **después** de la salida del 31/12, ya comprobada (la CAPI está aplazada, sin fecha confirmada), y en una segunda publicación con el OK de Javi.
 Cada evento sale con el mismo event_id por el píxel y por el servidor, para que Meta cuente uno.
 
 Variable nueva «C - URL servidor»: constante `https://sgtm.labajamarisqueriamexicana.com` (subdominio propuesto, sin crear).
