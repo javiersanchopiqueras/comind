@@ -19,7 +19,7 @@ Bernardo da el OK el 29/12 a las 13:55. **Falta el «publica» de Javi**: hasta 
 
 1. ✅ 30/12: repasado GTM-NGK54H7K y simulado y corregido el nuevo, sin publicar (`clientes/la-baja/gtm/repaso-y-simulacion-30-12.md`).
 2. ✅ Hora fijada por Javi: 31/12, 11:00.
-3. Poner GTM-PMBTGC98 en la web y GTM-5GMKJ5CZ en Cover Manager, y probar en vista previa. Guion: `clientes/la-baja/pruebas-antes-de-publicar.md`.
+3. Añadir GTM-PMBTGC98 en la web, junto al antiguo, que se quita al publicar; GTM-5GMKJ5CZ en Cover Manager solo para las reservas de prueba. Probar en vista previa. Guion: `clientes/la-baja/pruebas-antes-de-publicar.md`.
 4. **«Publica» de Javi** y publicar los dos contenedores.
 5. Comprobar con una reserva, quitar la regla Purchase de Meta y marcar reserva_confirmada como evento clave en GA4 (tarea 4).
 6. Después de publicar: banner en español y enlace a la política de cookies (tarea 9), teléfono y email como enlaces (tarea 7) y desactivar la

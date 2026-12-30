@@ -11,16 +11,21 @@ Rehecho el 30/12/2026 por la noche con la propuesta de Javi. **Nada hecho todav�
 - Meta sin Addingwell por ahora: sale del GTM nuevo, solo con consentimiento.
 
 ## 1. Poner los contenedores
-1. Abrir header.php: https://www.labajamarisqueriamexicana.com/wp-admin/theme-editor.php?file=header.php&theme=Divi
-   Copiarlo entero en un archivo de texto. Ver también `web/cabecera-gtm-antes-del-cambio.md`.
-2. Cambiar GTM-NGK54H7K por GTM-PMBTGC98 en los dos sitios (script y noscript) y vaciar la caché de Speed Optimizer.
-3. Cover Manager, campo KEY: GTM-NGK54H7K por GTM-5GMKJ5CZ.
-
-Desde aquí y hasta publicar, **no se mide a los visitantes** y las reservas funcionan, pero puede que no redirijan a la página de gracias.
-Se sustituye, y no se añade al lado, para que el GTM antiguo no dispare a la vez y ensucie la prueba. Los eventos de la prueba son datos reales.
+1. Abrir header.php y copiarlo entero en un archivo de texto, sin cambiar nada todavía:
+   https://www.labajamarisqueriamexicana.com/wp-admin/theme-editor.php?file=header.php&theme=Divi
+   Ver también `web/cabecera-gtm-antes-del-cambio.md`.
+2. Divi → Opciones del tema → Integración → código del `<head>`: añadir GTM-PMBTGC98, como el 19/12, y vaciar la caché de Speed Optimizer:
+   https://www.labajamarisqueriamexicana.com/wp-admin/admin.php?page=et_divi_options
+   Sin publicar no hace nada a los visitantes. **GTM-NGK54H7K se queda** y sigue midiendo durante la prueba.
+3. Solo para los casos con reserva (4, 5 y 7), y el menor tiempo posible: Cover Manager, campo KEY, GTM-NGK54H7K por GTM-5GMKJ5CZ.
+   Mientras esté puesto sin publicar, las reservas de clientes funcionan, pero puede que no se midan ni redirijan a la página de gracias.
 
 ## 2. Probar en vista previa (https://tagassistant.google.com/)
 Vista previa de GTM-PMBTGC98 y de GTM-5GMKJ5CZ. Cada caso, en una ventana de incógnito nueva.
+
+**Con los dos GTM en la web, mirar solo lo que dispara GTM-PMBTGC98** en Tag Assistant. El antiguo sigue mandando GA4, Ads y Meta aunque se
+rechace el banner, así que en la pestaña de red se verán envíos que no son del nuevo. También redirige él, a los 400 ms. Que no salga nada
+al rechazar solo se confirma del todo después de publicar, sin el antiguo. Los eventos de la prueba son datos reales.
 
 | Caso | Qué debe pasar en GTM-PMBTGC98 |
 |---|---|
@@ -33,16 +38,19 @@ Vista previa de GTM-PMBTGC98 y de GTM-5GMKJ5CZ. Cada caso, en una ventana de inc
 | 7. Aceptar solo publicidad | Conversión de Ads y Meta; nada a GA4 |
 
 Imprescindibles: 1 a 5. Cancelar después las reservas de prueba. Si algo falla y no se arregla en el momento, vuelta atrás.
+Si se para sin publicar, devolver GTM-NGK54H7K a Cover Manager.
 
 ## 3. Publicar (solo con el «publica» de Javi)
-1. Publicar GTM-PMBTGC98 y GTM-5GMKJ5CZ, seguidos, y apuntar la hora.
-2. Repetir los casos 1, 2 y 4 en la web, sin vista previa.
-3. Meta: quitar la regla «Purchase» del píxel 814326154178661 en https://business.facebook.com/events_manager2/ Si se queda, cada reserva
+1. Publicar GTM-PMBTGC98 y GTM-5GMKJ5CZ, seguidos, con GTM-5GMKJ5CZ en el campo KEY de Cover Manager. Apuntar la hora.
+2. Enseguida, para no medir doble: quitar GTM-PMBTGC98 de Divi → Integración, cambiar en header.php GTM-NGK54H7K por GTM-PMBTGC98 en los
+   dos sitios (script y noscript) y vaciar la caché. Comprobar que en el código de la web queda un solo GTM, el nuevo.
+3. Repetir los casos 1, 2 y 4 en la web, sin vista previa, mirando también la red: al rechazar no debe salir nada a GA4, Ads ni Meta.
+4. Meta: quitar la regla «Purchase» del píxel 814326154178661 en https://business.facebook.com/events_manager2/ Si se queda, cada reserva
    aceptada manda Schedule y además Purchase. No quitarla antes de publicar.
-4. GA4: marcar reserva_confirmada como evento clave cuando aparezca en eventos recientes.
+5. GA4: marcar reserva_confirmada como evento clave cuando aparezca en eventos recientes.
 
 ## Después
 Banner en español y enlace a la política de cookies; teléfono y email como enlaces; aviso a Bernardo con el texto aprobado por Javi.
 
 ## Vuelta atrás
-Pegar el header.php guardado, vaciar la caché y volver a poner GTM-NGK54H7K en el campo KEY de Cover Manager.
+Pegar el header.php guardado, quitar GTM-PMBTGC98 de Divi → Integración si sigue ahí, vaciar la caché y volver a poner GTM-NGK54H7K en el campo KEY de Cover Manager.
