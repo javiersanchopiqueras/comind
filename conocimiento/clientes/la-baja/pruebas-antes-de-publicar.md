@@ -48,11 +48,16 @@ Si se para sin publicar, devolver GTM-NGK54H7K a Cover Manager.
 3. Repetir los casos 1, 2 y 4 en la web, sin vista previa, mirando también la red: al rechazar no debe salir nada a GA4, Ads ni Meta.
 4. Meta: quitar la regla «Purchase» del píxel 814326154178661 en https://business.facebook.com/events_manager2/ Si se queda, cada reserva
    aceptada manda Schedule y además Purchase. No quitarla antes de publicar.
-5. GA4: marcar reserva_confirmada como evento clave cuando aparezca en eventos recientes.
+   Mirado el 30/12 sin tocar nada: Javi entra en la configuración del píxel, pero ahí no sale la regla. Queda probar en Configuración → «Abrir
+   herramienta de configuración de eventos», con la página /gracias-por-reservar/. **Sin confirmar que se pueda quitar**; no bloquea.
+5. Meta, misma pantalla de Configuración: con el OK de Javi, «Rechazar» los eventos automáticos, que Meta activa sola el 7/1/2027.
+6. GA4: marcar reserva_confirmada como evento clave cuando aparezca en eventos recientes.
 
-## 4. CAPI de Meta (solo con lo anterior publicado y comprobado)
-La activa el otro hilo. El event_id común al píxel y al servidor es `reserva_id`: la etiqueta 26 ya lo manda como eventID, con el evento «Schedule».
-El PageView del píxel no lleva event_id: si también se manda por servidor, hay que añadirlo antes.
+## 4. CAPI de Meta (otro hilo; solo con lo anterior publicado y comprobado)
+- Parada: Javi es solo «Member» en Addingwell y Poncho tiene que subirle el rol. **No frena lo de las 11:00.**
+- Necesita una segunda publicación de GTM-PMBTGC98, con su OK: event_id en PageView y Contact, y envío al servidor (etiquetas 25, 26 y 27).
+  Código en `gtm/capi-web-cambios-PMBTGC98.md`. No aplicarlo antes de la primera publicación.
+- event_id de la reserva: `reserva_id`, que la etiqueta 26 ya manda como eventID.
 
 ## Después
 Completar el texto de la política de cookies; teléfono y email como enlaces; aviso a Bernardo con el texto aprobado por Javi.
