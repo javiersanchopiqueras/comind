@@ -1,0 +1,47 @@
+[et_pb_section fb_built="1" _builder_version="4.9.4" _module_preset="default"][et_pb_row _builder_version="4.9.4" _module_preset="default"][et_pb_column type="4_4" _builder_version="4.9.4" _module_preset="default"][et_pb_text _builder_version="4.9.4" _module_preset="default" header_font_size="11px" hover_enabled="0" sticky_enabled="0"]<h1 class="text-text-100 mt-3 -mb-1 text-[1.375rem] font-bold">Restaurante mexicano en Chueca, Madrid</h1>
+<p class="font-claude-response-body break-words whitespace-normal leading-[1.7]">
+<h2 class="text-text-100 mt-3 -mb-1 text-[1.125rem] font-bold">Chueca tiene mucho. Un mexicano de marisco como este, no.</h2>
+<p class="font-claude-response-body break-words whitespace-normal leading-[1.7]">En Chueca caben todos los planes y todas las cocinas. Es uno de esos barrios donde puedes elegir entre veinte opciones en tres calles. Pero hay una cosa que no abunda en Chueca ni en el barrio de Justicia: la cocina mexicana de mar. La que viene de la costa del Pacífico. La que huele a limón, a chile tostado y a marisco recién cortado.</p>
+<p class="font-claude-response-body break-words whitespace-normal leading-[1.7]">Para eso, lo más cerca que puedes estar es <strong>La Baja Marisquería</strong>, en la calle Alcalá 105. A poco más de un cuarto de hora a pie desde el corazón de Chueca, o quince minutos en metro desde Gran Vía.</p>
+<p class="font-claude-response-body break-words whitespace-normal leading-[1.7]">No es desvío. Es destino.</p>[/et_pb_text][et_pb_text _builder_version="4.9.4" _module_preset="default" hover_enabled="0" sticky_enabled="0"]<h2 class="text-text-100 mt-3 -mb-1 text-[1.125rem] font-bold">Lo que hace diferente a La Baja</h2>
+<p class="font-claude-response-body break-words whitespace-normal leading-[1.7]">Madrid tiene mexicanos. Los hay buenos, los hay regulares, los hay que llevan décadas y los hay recién abiertos. Pero La Baja ocupa un espacio propio: el de la <strong>cocina bajacaliforniana</strong>, que en México es la cocina de los mercados junto al mar, de las cevicherías con vistas al Pacífico, de los tacos de pescado en papel de periódico.</p>
+<p class="font-claude-response-body break-words whitespace-normal leading-[1.7]">Aquí eso se traduce en aguachiles de langostinos macerados en lima y chile verde, en ceviches con mango y en tostadas de atún con mayo chipotle que te dejan con ganas de pedir otra ronda. Todo ello en un espacio relajado, con buena coctelería y una propuesta pensada para compartir.</p>
+<p class="font-claude-response-body break-words whitespace-normal leading-[1.7]">El resultado: más de <strong>1.600 reseñas en Google con una valoración de 4,8</strong>. Y una clientela que repite.</p>
+<hr class="border-border-200 border-t-0.5 my-3 mx-1.5" />
+<h2 class="text-text-100 mt-3 -mb-1 text-[1.125rem] font-bold">La carta que te espera</h2>
+<h3 class="text-text-100 mt-2 -mb-1 text-base font-bold">La Barra Fría — para entender la cocina</h3>
+<ul class="[li_&amp;]:mb-0 [li_&amp;]:mt-1 [li_&amp;]:gap-1 [&amp;:not(:last-child)_ul]:pb-1 [&amp;:not(:last-child)_ol]:pb-1 list-disc flex flex-col gap-1 pl-8 mb-3">
+<li class="font-claude-response-body whitespace-normal break-words pl-2"><strong>Aguachile de Langostinos</strong> (negro o rojo) — macerados en lima, con pepino y cebolla. 18€</li>
+<li class="font-claude-response-body whitespace-normal break-words pl-2"><strong>Ceviche de Atún</strong> — con mango, cebolla, cilantro y pepino. 17€</li>
+<li class="font-claude-response-body whitespace-normal break-words pl-2"><strong>Torre de Mariscos ⭐</strong> — atún, pulpo y langostinos con aguacate en salsa marisquera. 19€</li>
+<li class="font-claude-response-body whitespace-normal break-words pl-2"><strong>Tostada de Atún Rosarito</strong> — la que pide todo el mundo la primera vez. 8€</li>
+</ul>
+<h3 class="text-text-100 mt-2 -mb-1 text-base font-bold">Los tacos</h3>
+<ul class="[li_&amp;]:mb-0 [li_&amp;]:mt-1 [li_&amp;]:gap-1 [&amp;:not(:last-child)_ul]:pb-1 [&amp;:not(:last-child)_ol]:pb-1 list-disc flex flex-col gap-1 pl-8 mb-3">
+<li class="font-claude-response-body whitespace-normal break-words pl-2"><strong>Taco Ensenada ⭐</strong> — pescado o langostino rebozado en cerveza con col y mayo chipotle. 10€ (2 uds)</li>
+<li class="font-claude-response-body whitespace-normal break-words pl-2"><strong>Pastor de Langostinos La Baja</strong> — al pastor marino, con piña y cilantro. 10€ (2 uds)</li>
+<li class="font-claude-response-body whitespace-normal break-words pl-2"><strong>Puerto Nuevo ⭐</strong> — frijoles refritos, langostinos, mayonesa de langostino y guajillo. 12€ (2 uds)</li>
+<li class="font-claude-response-body whitespace-normal break-words pl-2"><strong>Taco de San Felipe</strong> — para quienes prefieren ternera, aguacate y cilantro. 10€ (2 uds)</li>
+</ul>
+<h3 class="text-text-100 mt-2 -mb-1 text-base font-bold">Las margaritas que ya son leyenda</h3>
+<p class="font-claude-response-body break-words whitespace-normal leading-[1.7]">En Chueca se sabe distinguir un buen cóctel de uno que no lo es. Las margaritas de La Baja tienen su propia sección de fans: la <strong>Frozen Clásica</strong>, la de <strong>Tamarindo</strong>, la de <strong>Maracuyá</strong> o la <strong>Paloma Spritz</strong> con Aperol y Cava. La coctelería está a la altura de la cocina.</p>
+<hr class="border-border-200 border-t-0.5 my-3 mx-1.5" />
+<h2 class="text-text-100 mt-3 -mb-1 text-[1.125rem] font-bold">Un plan completo para una noche desde Chueca</h2>
+<p class="font-claude-response-body break-words whitespace-normal leading-[1.7]">Si vienes de Chueca o Justicia, La Baja funciona perfectamente como plan de tarde-noche. El restaurante abre a mediodía pero el ambiente de los jueves, viernes y sábados aguanta hasta bien entrada la madrugada (cierre a las 00:30).</p>
+<p class="font-claude-response-body break-words whitespace-normal leading-[1.7]">El formato de la carta —platos para compartir, tacos, cócteles— lo hace ideal tanto para una cena de dos como para un grupo con ganas de alargar la noche. También hay <strong>salón privado</strong> para grupos y celebraciones, si lo que se busca es privacidad.</p>
+<hr class="border-border-200 border-t-0.5 my-3 mx-1.5" />
+<h2 class="text-text-100 mt-3 -mb-1 text-[1.125rem] font-bold">Cómo llegar desde Chueca o Justicia</h2>
+<p class="font-claude-response-body break-words whitespace-normal leading-[1.7]"><strong>A pie:</strong> desde la Plaza de Chueca o Tribunal, por Gran Vía hasta Alcalá y luego hacia el este. Unos 15-18 minutos caminando.</p>
+<p class="font-claude-response-body break-words whitespace-normal leading-[1.7]"><strong>En metro:</strong></p>
+<ul class="[li_&amp;]:mb-0 [li_&amp;]:mt-1 [li_&amp;]:gap-1 [&amp;:not(:last-child)_ul]:pb-1 [&amp;:not(:last-child)_ol]:pb-1 list-disc flex flex-col gap-1 pl-8 mb-3">
+<li class="font-claude-response-body whitespace-normal break-words pl-2">Desde <strong>Gran Vía</strong> (líneas 1 y 5): tomar línea 5 hasta Goya y caminar 8 minutos, o línea 1 hasta Retiro y caminar 5.</li>
+<li class="font-claude-response-body whitespace-normal break-words pl-2">Desde <strong>Tribunal</strong> (líneas 1 y 10): línea 1 hasta Retiro, 5 minutos a pie.</li>
+</ul>
+<p class="font-claude-response-body break-words whitespace-normal leading-[1.7]">La parada más cómoda es <strong>Retiro</strong> (línea 9) o <strong>Manuel Becerra</strong> (líneas 2 y 9).</p>
+<p class="font-claude-response-body break-words whitespace-normal leading-[1.7]"><strong>Horario:</strong> Lunes a miércoles: 13:30–23:00 Jueves a sábado: 13:00–00:30 Domingo: 13:00–23:00</p>[/et_pb_text][et_pb_text _builder_version="4.9.4" _module_preset="default"]<h2 class="text-text-100 mt-3 -mb-1 text-[1.125rem] font-bold">Reserva tu mesa</h2>
+<p class="font-claude-response-body break-words whitespace-normal leading-[1.7]">Con 1.600 reseñas y un local que llena los fines de semana, reservar con antelación es lo más prudente.</p>
+<p class="font-claude-response-body break-words whitespace-normal leading-[1.7]">👉 <a class="underline underline underline-offset-2 decoration-1 decoration-current/40 hover:decoration-current focus:decoration-current" href="https://www.covermanager.com/reservation/module_restaurant/la-baja-marisqueria-restaurante-mexicano-madrid/spanish/?source=post_atocha_lavapies">Reserva tu mesa en La Baja</a></p>
+<p class="font-claude-response-body break-words whitespace-normal leading-[1.7]"><strong>La Baja Marisquería Mexicana</strong> C/ Alcalá 105, Madrid (El Retiro) 📞 919 48 52 35</p>[/et_pb_text][/et_pb_column][/et_pb_row][et_pb_row _builder_version="4.9.4" _module_preset="default"][et_pb_column type="4_4" _builder_version="4.9.4" _module_preset="default"][et_pb_text _builder_version="4.9.4" _module_preset="default" custom_margin="|5px||5px|false|true" custom_padding="|5px||5px|false|true" border_radii="on|5px|5px|5px|5px" border_width_all="1px" border_color_all="#880103" box_shadow_style="preset1"]<p><strong>Dirección</strong></p>
+<p><span>C/ Alcalá 105, Madrid (El Retiro)</span></p>
+<p><span><strong>Horario</strong></span></p>
+<p><span>Lun-Mar: 13:30–23:00 · Mié-Dom: 13:00–23:00/0:30</span></p>[/et_pb_text][/et_pb_column][/et_pb_row][/et_pb_section]

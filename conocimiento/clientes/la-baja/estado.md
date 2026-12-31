@@ -564,8 +564,11 @@ Los pasos los hace Javi a mano, de uno en uno; yo solo miro desde fuera. Horas d
   (sid 1798712907) y la reserva lleva los UTM en la URL. **Sin probar**: cambiar de página antes de aceptar. En modo básico no se manda nada hasta
   aceptar, así que ahí es de esperar que se pierda el origen de la campaña.
 - ✅ Prueba 4, rechazar y reservar, **en GA4**: la reserva llega a /gracias-por-reservar/ y no sale `reserva_confirmada` (0 de 137 peticiones).
-  ⏳ Javi está mirando Meta y Google Ads en esa misma ventana.
+  ✅ En Meta y Google Ads tampoco sale nada (Javi). **Las cuatro pruebas, superadas.**
 - ❗ **Tres reservas de prueba por cancelar**: una el 01/03/2027 a las 13:30 (2 personas, terraza, «Prueba Reserva») y otras dos de fecha sin apuntar.
   Las dos hechas aceptando salen en la medición como reservas reales; hay que descontarlas al mirar los datos del 31/12.
-- Falta: quitar la regla Purchase de Meta, evento clave en GA4 y enlaces de teléfono y email.
+- ✅ **Teléfono, email y dirección como enlaces** (encargo de Javi, 31/12): pie común (18 páginas) y entradas 870, 864 y 857. Comprobado desde fuera: aceptando salen
+  `click_llamar`, `click_email` y `click_como_llegar` a GA4; rechazando, nada. **Sin comprobar**: `Contact` de Meta (Facebook está bloqueado en mi entorno). Mis clics de prueba pueden haber dejado algún evento en GA4 el 31/12.
+- ✅ **Banner con los colores de La Baja** (encargo de Javi, 31/12): franja a todo el ancho abajo, rojo #870204, textos en «tú». El consentimiento funciona igual. Detalle y vuelta atrás en `web/banner-cookieyes.md`.
+- Falta: quitar la regla Purchase de Meta y evento clave en GA4 (con Javi).
 - Dentro del módulo sigue GTM-K5SP3SZ, que carga G-8JEQGRT5G0 sin pasar por el banner. Parece de Cover Manager; no se le han visto envíos.

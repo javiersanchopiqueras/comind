@@ -1,8 +1,8 @@
 # La Baja · teléfono, email y dirección como enlaces
 
-Preparado el 30/12/2026 mirando la web desde fuera (26 páginas y entradas). **Nada cambiado en la web.** Se hace el 31/12, después de publicar y comprobar la medición (confirmado por Javi).
+Preparado el 30/12/2026 mirando la web desde fuera (26 páginas y entradas). ✅ **Hecho el 31/12/2026** en el pie y en las tres entradas, sin purgar la caché: se ve desde fuera en las 18 páginas. Lo que había coincidía con el «Antes» de abajo; copia de las tres entradas en `copias/`. Clics probados: los tres salen en GA4 al aceptar y nada al rechazar; `Contact` de Meta, sin comprobar.
 
-## Dónde están hoy (ningún enlace `tel:` ni `mailto:` en toda la web)
+## Dónde estaban antes del cambio (ningún enlace `tel:` ni `mailto:` en toda la web)
 | Sitio | Qué hay | Páginas |
 |---|---|---|
 | **Pie común de Divi** (plantilla 412 según la clase `tb-412`, primer módulo de texto, bajo el logo) | Dirección, teléfono y email | 18 de las 26: portada, carta (es, en, fr), reserva, contacto, gracias, blog, legales y 7 entradas |
@@ -36,7 +36,7 @@ En cada una, tercer módulo de texto de Divi: `📞 919 48 52 35` pasa a `📞 <
 - https://www.labajamarisqueriamexicana.com/wp-admin/post.php?post=864&action=edit
 - https://www.labajamarisqueriamexicana.com/wp-admin/post.php?post=857&action=edit
 
-## Qué mide GTM-PMBTGC98 (sin publicar)
+## Qué mide GTM-PMBTGC98 (publicado, versión 2)
 | Clic | GA4 (con analítica aceptada) | Meta (con publicidad aceptada) |
 |---|---|---|
 | Teléfono (`tel:`) | `click_llamar` | `Contact` |
