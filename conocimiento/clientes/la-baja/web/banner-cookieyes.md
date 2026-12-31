@@ -24,6 +24,28 @@ Sin tocar: fondo #FFFFFF, título y mensaje #212121, texto de los botones #FFFFF
 Ahora dicen lo mismo en «tú».
 
 ## Pendiente
-- La prueba Pro acaba hacia el 12/1/2027: mirar entonces que el banner siga igual con el plan gratuito. Sin comprobar qué ajustes conserva.
+- **Elegir plan antes del 12/1/2027** (ver «Fin de la prueba Pro»). Decide Javi con el cliente.
 - El panel avisa de cookies sin categorizar («Uncategorised cookies detected»): sin revisar.
 - «Mostrar más», en preferencias, sigue en azul.
+
+## Fin de la prueba Pro (mirado el 31/12/2026, sin cambiar nada)
+**No pasa sola al plan gratuito.** La cuenta está a nombre de La Baja y tiene una tarjeta guardada (Billing & Invoices). Según CookieYes, al acabar los 14 días
+se suscribe al plan elegido y se cobra, salvo que se cancele antes. Elegido: Pro, 25 $/mes más impuestos en pago mensual (sin ver si se eligió mensual o anual). El panel da 12 días: hacia el 12/1/2027.
+
+| | Gratis | Basic | Pro |
+|---|---|---|---|
+| Precio al mes por dominio, sin impuestos | 0 $ | 10 $ | 25 $ |
+| Colores propios | **No** | Sí | Sí |
+| Diseños | 2 | 2 | 3 (añade Popup) |
+| Textos propios | Sí | Sí | Sí |
+| Varios idiomas a la vez | No | Sí | Sí |
+| Consent Mode v2 y GTM | Sí | Sí | Sí |
+| Páginas vistas al mes | **5.000** | 100.000 | 300.000 |
+| Al pasar el límite | El banner deja de salir hasta el mes siguiente | 0,30 $ por cada 1.000 más | Igual que Basic |
+
+- **Gratis**: se pierde el rojo. La franja debería quedarse (un artículo de CookieYes dice que los 2 diseños son caja y franja; la tabla de precios no los nombra). El español, uno solo, también. No dicen qué pasa con los colores ya puestos.
+- **Páginas vistas** (GA4, 2026, con el GTM antiguo, sin banner): unas 1.000 al mes de julio a diciembre; máximo, 4.029 en marzo. Hoy cabe en 5.000, pero una campaña puede pasarlo. CookieYes cuenta todas las cargas, también las de quien rechaza.
+- **Riesgo de pasarse en Gratis**: sin banner nadie nuevo puede aceptar, y en modo básico sin aceptar no se mide nada.
+- **Recomendación: Basic**. Conserva todo lo que usa La Baja; de Pro no se usa nada que falte en Basic.
+
+Fuentes: https://www.cookieyes.com/pricing/ · https://www.cookieyes.com/documentation/pageview-pricing/ · https://www.cookieyes.com/documentation/what-happens-after-free-trial-ends/ · panel de la cuenta · GA4 514618034
