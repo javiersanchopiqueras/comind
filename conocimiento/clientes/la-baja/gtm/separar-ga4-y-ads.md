@@ -19,7 +19,8 @@ Espacio de trabajo 5 de GTM-PMBTGC98, «Separar GA4 y Ads (prueba, no publicar)�
 | Rechazar | Nada | Nada |
 
 Comprobado en ambas: page_view (una por página), scroll, clic saliente, generate_lead (llamar), reserva_confirmada y conversión de Ads con su etiqueta. No probados aquí: descargas, vídeo, formularios automáticos ni los demás eventos propios, que no se han tocado.
-- La conversión de Ads llevaba el parámetro `em` (datos del usuario); en la prueba ya no.
+- La conversión de Ads lleva hoy el parámetro `em` (datos del usuario), pero vacío (`tv.1`): comprobado en portada, reserva y contacto con una reserva simulada. En la prueba ya no va. Apagar la recogida no quita nada a las reservas simuladas.
+  Motivo probable: el cliente escribe su email dentro del módulo de Cover Manager, y el GTM de la web no lo lee (deducción). Apagarla era una nota de trabajo mía, no una decisión de Javi. El GTM antiguo sí mandaba el email a Ads; recuperarlo sería otro trabajo (pasarlo desde Cover Manager y ponerlo en la política de privacidad).
 - Igual en las dos: con solo analítica, la reserva genera también un aviso sin cookies a `googlesyndication.com/measurement/conversion`. Sale de GA4, probablemente por ser evento clave con Ads vinculado (deducción).
 - `gtag/js?id=G-8JEQGRT5G0`, que se carga antes de decidir, viene del módulo de Cover Manager, no de este contenedor.
 
