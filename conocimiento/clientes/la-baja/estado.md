@@ -584,7 +584,7 @@ Los pasos los hace Javi a mano, de uno en uno; yo solo miro desde fuera. Horas d
 - Dentro del módulo sigue GTM-K5SP3SZ, que carga G-8JEQGRT5G0 sin pasar por el banner. Parece de Cover Manager; no se le han visto envíos.
 
 ### 31/12 — Eventos `generate_lead` y `click_cta`, y casilla de privacidad
-- **GTM-PMBTGC98, versión 3 publicada por Javi**: `generate_lead` (con `lead_type`) sustituye a los `click_*` y mide también el formulario; `click_cta` (con `cta_type`) mide los botones. Probado en la web ya publicado; dimensiones `lead_type` y `cta_type` registradas en GA4. Falta ver el primer evento real en GA4. Detalle: `gtm/eventos-generate-lead-click-cta.md`.
+- **GTM-PMBTGC98, versión 3 publicada por Javi**: `generate_lead` (con `lead_type`) sustituye a los `click_*` y mide también el formulario; `click_cta` (con `cta_type`) mide los botones. Probado en la web ya publicado; dimensiones `lead_type` y `cta_type` registradas en GA4. `click_cta` visto en GA4 Tiempo real con un clic de Javi (31/12); `generate_lead` aún no se ha visto llegar. Detalle: `gtm/eventos-generate-lead-click-cta.md`.
 - **En producción**: casilla obligatoria de privacidad en el formulario de contacto. Detalle: `web/formulario-contacto.md`.
 - **Pendiente**: el email que falta en la política de privacidad (dos sitios).
 
@@ -592,3 +592,16 @@ Los pasos los hace Javi a mano, de uno en uno; yo solo miro desde fuera. Horas d
 - **Es una propuesta, no está en la web.** Javi quiere enseñársela antes a Bernardo; solo se pone si él dice que sí.
 - Montaje: `web/capturas/propuesta-boton-reservar-movil.png`.
 - Si se pone: comprobar que `click_cta` lo mide como `reservar` (lo hace si el enlace acaba en `#reserva`, `#iframe` o `/reserva/`).
+
+### 31/12, sobre las 12:47 — Email de estado a Bernardo
+Enviado en el hilo «Siguientes pasos», con el OK de Javi y el montaje del botón adjunto.
+- **Esperamos que Bernardo decida**:
+  1. Plan de CookieYes, antes del 12/1/2027. El 16/12 se acordó el gratuito; ahora se recomienda el Basic, 10 $ al mes (`web/banner-cookieyes.md`).
+  2. Qué mejoras de la web quiere.
+- **Mejoras propuestas, ninguna aprobada. No tocar la web hasta su sí**:
+  1. Completar la política de privacidad: email de Poncho y herramientas que se usan.
+  2. Botón «Reservar» en la cabecera del móvil.
+  3. Cabecera en una línea: «Sobre La Baja» cae ahora a una segunda.
+  4. Pie más compacto, con blog y textos legales alineados.
+  5. Horario alineado con el mapa en la portada.
+- **Por comprobar en Meta**, con las próximas reservas: que no entra ningún Purchase nuevo.

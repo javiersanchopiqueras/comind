@@ -28,7 +28,7 @@ Navegador simulado, sin mandar nada a GA4 ni enviar el formulario de verdad.
 ## Comprobado con la versión 3 publicada (31/12)
 - Repetida la prueba en la web real: mismos resultados, aceptando y rechazando. Los envíos a GA4 se interceptaron para no meter datos falsos.
 - Registradas en GA4 las dimensiones de evento «Tipo de contacto» (`lead_type`) y «Tipo de CTA» (`cta_type`). Solo cuentan desde el 31/12.
-- **Falta ver el primer evento real en GA4**: al mirarlo, en tiempo real aún no había ninguno.
+- `click_cta` visto en GA4 Tiempo real con un clic de Javi (31/12); `generate_lead` aún no se ha visto llegar.
 
 ## Código
 Variable 41, `JS - lead_type`:

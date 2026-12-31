@@ -24,10 +24,12 @@ Bernardo da el OK el 29/12 a las 13:55. ✅ **31/12, 11:14-11:17: publicado y pu
 5. ✅ Reserva comprobada y `reserva_confirmada` marcada como evento clave en GA4 (31/12). ✅ Regla Purchase de Meta quitada (31/12).
 6. ✅ Banner en español (30/12). Después de publicar: completar el texto de la política de cookies (tarea 9; el enlace ya está), teléfono y email como enlaces (tarea 7) y desactivar la
    recogida automática de email en la etiqueta de Google. Confirmar también el evento de Meta, ahora «Schedule» (tarea 5).
-7. Avisar a Bernardo (tarea 14), con el texto aprobado por Javi.
-8. ✅ 31/12: publicados `generate_lead` y `click_cta` (versión 3) y registrados `lead_type` y `cta_type` en GA4. Falta ver el primer evento real en GA4 (`clientes/la-baja/gtm/eventos-generate-lead-click-cta.md`). ✅ Casilla de privacidad en el formulario (31/12).
-9. **Email de la política de privacidad**: falta en dos sitios; que lo confirme el cliente (`clientes/la-baja/web/formulario-contacto.md`).
-10. **Proponer a Bernardo el botón «Reservar» en la cabecera, solo en móvil.** No ponerlo en la web sin su sí (`clientes/la-baja/web/capturas/propuesta-boton-reservar-movil.png`).
+7. ✅ 31/12, sobre las 12:47: email de estado enviado a Bernardo (tarea 14), en el hilo «Siguientes pasos».
+8. ✅ 31/12: publicados `generate_lead` y `click_cta` (versión 3) y registrados `lead_type` y `cta_type` en GA4. `click_cta` visto en GA4 Tiempo real con un clic de Javi (31/12); `generate_lead` aún no se ha visto llegar (`clientes/la-baja/gtm/eventos-generate-lead-click-cta.md`). ✅ Casilla de privacidad en el formulario (31/12).
+9. **Esperar a Bernardo: plan de CookieYes**, antes del 12/1/2027. Recomendado el Basic, 10 $ al mes (el 16/12 se acordó el gratuito).
+10. **Esperar a Bernardo: qué mejoras de la web quiere.** Ninguna aprobada; no tocar la web hasta su sí: política de privacidad (email de Poncho y herramientas), botón «Reservar» en el móvil, cabecera en una línea, pie más compacto y horario alineado con el mapa (`clientes/la-baja/estado.md`).
+11. **Comprobar en Meta**, con las próximas reservas, que no entra ningún Purchase nuevo.
+12. **Ver llegar `generate_lead` a GA4.**
 
 La copia de SiteGround no hace falta para este cambio (Javi, 30/12): se guarda header.php antes de tocarlo.
 
@@ -153,7 +155,7 @@ subdominio en SiteGround (https://my.siteground.com/) y la etiqueta de CAPI con 
 **13. Publicar**: (el GTM antiguo se quita **a la vez** de la web y de Cover Manager, o seguiría midiendo sin consentimiento) antes, prueba de reserva con GTM-5GMKJ5CZ (vista previa) en Cover Manager. Con todo probado, publicar GTM-5GMKJ5CZ y ponerlo en el campo KEY de Cover Manager, publicar GTM-PMBTGC98 y cambiar en WordPress GTM-NGK54H7K por GTM-PMBTGC98 y verificar con
 Tag Assistant que todo dispara.
 
-**14. Avisar**: email a Bernardo (hilo «Comind / La Baja») con lo que está listo; enseñarlo antes.
+**14. Avisar** (✅ enviado el 31/12): email a Bernardo (hilo «Comind / La Baja») con lo que está listo; enseñarlo antes.
 
 ## Otras tareas
 

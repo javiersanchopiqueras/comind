@@ -24,7 +24,7 @@ Sin tocar: fondo #FFFFFF, título y mensaje #212121, texto de los botones #FFFFF
 Ahora dicen lo mismo en «tú».
 
 ## Pendiente
-- **Elegir plan antes del 12/1/2027** (ver «Fin de la prueba Pro»). Decide Javi con el cliente.
+- **Elegir plan antes del 12/1/2027** (ver «Fin de la prueba Pro»). Preguntado a Bernardo en el email del 31/12: el 16/12 se acordó el gratuito; ahora recomiendo el Basic, 10 $ al mes. Sin respuesta aún.
 - El panel avisa de cookies sin categorizar («Uncategorised cookies detected»): sin revisar.
 - «Mostrar más», en preferencias, sigue en azul.
 
