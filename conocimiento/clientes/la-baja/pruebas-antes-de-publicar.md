@@ -1,6 +1,6 @@
 # La Baja · guion del cambio de medición
 
-**Jueves 31/12/2026, 11:00 (Barcelona).** Rehecho el 30/12 por la noche: Javi decide hacerlo **del tirón**, sin tener los dos GTM a la vez. **31/12: cambio hecho; pruebas 1, 2 y 3 superadas, la 4 en curso** (avance en `estado.md`).
+**Jueves 31/12/2026, 11:00 (Barcelona).** Rehecho el 30/12 por la noche: Javi decide hacerlo **del tirón**, sin tener los dos GTM a la vez. **31/12: cambio hecho; pruebas 1, 2 y 3 superadas; la 4, superada en GA4 y pendiente de confirmar en Meta y Ads** (avance en `estado.md`).
 Se sale con GA4, Google Ads, Meta con píxel y banner de CookieYes. Sin CAPI (tarea 12) y sin copia de SiteGround: se guarda header.php.
 
 ## 1. El cambio

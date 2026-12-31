@@ -560,6 +560,12 @@ Los pasos los hace Javi a mano, de uno en uno; yo solo miro desde fuera. Horas d
 - ✅ Prueba 2, aceptar, solo en la portada (Javi): page_view a G-XLEEWYJWHE, etiqueta AW-16801398129 y un único PageView del píxel 814326154178661.
 - ✅ Prueba 3, aceptar y reservar (Javi, con capturas): una sola reserva, `cm-1798712571831-mk6ni3`, con el mismo ID en GA4 (`reserva_confirmada`, recibida en
   Tiempo real), Meta (`Schedule`) y Google Ads (etiqueta `ygjuCPClscgbEPH6w8s-`), con consentimiento (`gcs=G111`). Sale también el Purchase de la regla antigua, como se esperaba.
-- ❗ **Cancelar la reserva de prueba**: 01/03/2027, 13:30, 2 personas, terraza, «Prueba Reserva». Cuenta como conversión real en las tres plataformas.
-- ⏳ Prueba 4, rechazar y reservar: en curso. Después, quitar la regla Purchase, evento clave en GA4 y enlaces de teléfono y email.
+- ✅ Prueba con UTM (`prueba` / `test` / `prueba_javi`), aceptando y reservando: el page_view y la reserva `cm-1798713067239-c7ei6n` van en la misma sesión
+  (sid 1798712907) y la reserva lleva los UTM en la URL. **Sin probar**: cambiar de página antes de aceptar. En modo básico no se manda nada hasta
+  aceptar, así que ahí es de esperar que se pierda el origen de la campaña.
+- ✅ Prueba 4, rechazar y reservar, **en GA4**: la reserva llega a /gracias-por-reservar/ y no sale `reserva_confirmada` (0 de 137 peticiones).
+  ⏳ Javi está mirando Meta y Google Ads en esa misma ventana.
+- ❗ **Tres reservas de prueba por cancelar**: una el 01/03/2027 a las 13:30 (2 personas, terraza, «Prueba Reserva») y otras dos de fecha sin apuntar.
+  Las dos hechas aceptando salen en la medición como reservas reales; hay que descontarlas al mirar los datos del 31/12.
+- Falta: quitar la regla Purchase de Meta, evento clave en GA4 y enlaces de teléfono y email.
 - Dentro del módulo sigue GTM-K5SP3SZ, que carga G-8JEQGRT5G0 sin pasar por el banner. Parece de Cover Manager; no se le han visto envíos.
