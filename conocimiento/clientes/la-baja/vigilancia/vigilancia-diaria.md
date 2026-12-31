@@ -6,8 +6,10 @@ Encargo de Javi (31/12/2026). Tarea programada «Vigilancia diaria de La Baja»:
 
 ## Pasos
 
-1. **Web**: `timeout 150 node conocimiento/clientes/la-baja/vigilancia/revisar-web.js` (desde la raíz del repo). Mira 4 páginas, el módulo de Cover Manager, los dos GTM,
-   el banner, que sin aceptar no salga nada y que al aceptar salgan GA4, Ads y Meta. Intercepta los envíos: no ensucia los datos. No hace reservas.
+1. **Web**: `timeout 110 node conocimiento/clientes/la-baja/vigilancia/revisar-web.js` (desde la raíz del repo, unos 20 s). Mira 4 páginas, el módulo de Cover Manager,
+   los dos GTM, el banner (con cualquier formato) y qué sale con cada permiso: sin aceptar, nada; todo, GA4, Ads y Meta; solo analítica, solo GA4; solo publicidad, Ads y Meta.
+   Intercepta los envíos: no ensucia los datos. No hace reservas. Salida 2 («sin mirar»): no ha podido abrir la web, por ejemplo por el antibot de SiteGround. No es un fallo de medición:
+   repetir más tarde y avisar solo si pasa dos días seguidos.
 2. **GA4**, conector `GA4`, propiedad 514618034, últimos 7 días:
    - `date` + `eventName` con `eventCount` y `keyEvents`: page_view, reserva_confirmada, generate_lead, click_cta.
    - Duplicados: `date` + `customEvent:reserva_id` + `transactionId` con `eventCount`, filtrando reserva_confirmada.
@@ -21,8 +23,8 @@ Encargo de Javi (31/12/2026). Tarea programada «Vigilancia diaria de La Baja»:
 - Cualquier FALLO del script que se repita al volver a lanzarlo. Una versión nueva de GTM no es fallo si está apuntada en el repo; si no lo está, avisar.
 - GA4: 0 page_view en un día completo ya procesado (mirar anteayer, no ayer) o caída muy fuerte y sostenida frente a los días **posteriores** al 31/12.
 - GA4: un mismo ID de reserva con más de 1 evento, o reservas sin ID.
-- Meta: **cualquier Purchase** posterior al 31/12 a las 13:00, o 0 PageView en 48 h mientras GA4 sí tiene visitas.
-- Reservas: GA4 tiene reservas y Meta o Google Ads ninguna en los mismos días (o al revés), pasadas 48 h.
+- Meta: **cualquier Purchase** posterior al 31/12 a las 13:00, o 0 PageView en 72 h mientras GA4 sí tiene visitas a diario.
+- Reservas: GA4 tiene **3 o más** reservas y Meta o Google Ads ninguna en los mismos días (o al revés), pasadas 48 h. Con 1 o 2 puede ser el permiso elegido.
 - «Reserva de cita» deja de estar activa (ENABLED).
 - 14 días sin ninguna `reserva_confirmada`: no prueba un fallo, pero conviene una reserva de prueba. Avisar una vez.
 
@@ -30,6 +32,8 @@ Encargo de Javi (31/12/2026). Tarea programada «Vigilancia diaria de La Baja»:
 
 - Un día sin reservas, sin `generate_lead` o sin `click_cta`: hay unas 1.000 páginas al mes.
 - Menos page_view que antes del 31/12: desde entonces solo se mide a quien acepta las cookies. No comparar con diciembre.
+- Que GA4, Meta y Google Ads no cuadren entre sí: desde la versión 4 de GTM-PMBTGC98 (31/12, sobre las 17:50) GA4 sale solo con el permiso de analítica, y Ads y Meta solo con el de publicidad.
+- Que cambie el aspecto o el formato del banner: Javi lo está ajustando el 31/12. Sí es fallo que no salga o que falte aceptar o rechazar.
 - Que falten los datos de ayer en los informes de GA4: tardan 24-48 h.
 - En Google Ads, `all_conversions` solo suma lo atribuido a anuncios, y las campañas están en pausa. Se mira la fecha del último envío recibido.
 - El 31/12: 2 reservas de prueba (`cm-1798712571831-mk6ni3` y `cm-1798713067239-c7ei6n`), 2 Schedule y 2 Purchase entre las 11:00 y las 12:00.
@@ -48,6 +52,11 @@ Encargo de Javi (31/12/2026). Tarea programada «Vigilancia diaria de La Baja»:
 | GA4 | Sí | Tiempo real: 9 page_view y 3 click_cta. Los informes aún no traen las reservas de hoy (sin procesar): duplicados, sin comprobar con datos |
 | Meta | Sí | Entre las 11:00 y las 12:00, 8 PageView, 2 Schedule y 2 Purchase, estos antes de quitar la regla. Ningún evento posterior todavía |
 | Google Ads | Sí | «Reserva de cita» activa; último envío recibido hoy a las 11:31 |
+
+## Ajuste del 31/12, 18:00 (versión 4 de GTM y banner)
+
+Criterios y script adaptados a GA4 y Ads por separado (`../gtm/separar-ga4-y-ads.md`). Comprobado con la versión 4 publicada: todo bien, un solo page_view, y cada permiso envía solo lo suyo.
+El script abre ahora la web como un navegador: con peticiones sueltas, SiteGround contestó una vez con un 202 (parece su antibot) y daba fallos falsos.
 
 ## Incidencias
 
