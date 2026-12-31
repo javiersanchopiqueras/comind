@@ -28,7 +28,8 @@ Comprobado en ambas: page_view (una por página), scroll, clic saliente, generat
 
 ## Llegada a GA4 con la versión 4 (31/12, 17:57)
 Dos visitas abiertas en el Chrome de Javi (portada y contacto, con las cookies ya aceptadas) han salido con G-XLEEWYJWHE y han aparecido en Tiempo real en menos de un minuto. En contacto, Ads también ha salido con su ID y respuesta 200.
-Sin aclarar: una visita de Javi de las 17:54, aceptando el banner, no aparece en Tiempo real. En ese Chrome las cookies estaban aceptadas desde antes, así que probablemente la hizo en otra ventana o navegador; falta que lo confirme. La prueba de aceptar desde cero, con los envíos cortados, sí saca el page_view.
+Sin aclarar: una visita de Javi de las 17:54 no aparece en Tiempo real. La hizo en un Chrome donde las cookies ya estaban decididas (no recuerda si aceptadas o rechazadas) y luego las aceptó con CookieYes. He probado esos dos casos (aceptadas antes; rechazadas antes y aceptadas después con el botón de CookieYes) y en ambos sale el page_view.
+Comparadas las versiones 3 y 4 en tres páginas: GA4 sale en las dos y con los mismos tiempos (unos 4,5 s en la primera página y unos 7 s en las siguientes, así que una visita muy corta puede no contarse, igual que antes). La separación no explica la visita que falta.
 
 ## Vuelta atrás
 Republicar la versión 3 en GTM (Versions). La API de GTM no tiene permiso para publicar: se publica desde el navegador.
