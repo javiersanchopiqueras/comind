@@ -565,10 +565,20 @@ Los pasos los hace Javi a mano, de uno en uno; yo solo miro desde fuera. Horas d
   aceptar, así que ahí es de esperar que se pierda el origen de la campaña.
 - ✅ Prueba 4, rechazar y reservar, **en GA4**: la reserva llega a /gracias-por-reservar/ y no sale `reserva_confirmada` (0 de 137 peticiones).
   ✅ En Meta y Google Ads tampoco sale nada (Javi). **Las cuatro pruebas, superadas.**
-- ❗ **Tres reservas de prueba por cancelar**: una el 01/03/2027 a las 13:30 (2 personas, terraza, «Prueba Reserva») y otras dos de fecha sin apuntar.
+- **Tres reservas de prueba por cancelar** (Javi, 31/12: ya se las ha pasado todas a Poncho, falta que las cancele): una el 01/03/2027 a las 13:30 (2 personas, terraza, «Prueba Reserva») y otras dos de fecha sin apuntar.
   Las dos hechas aceptando salen en la medición como reservas reales; hay que descontarlas al mirar los datos del 31/12.
 - ✅ **Teléfono, email y dirección como enlaces** (encargo de Javi, 31/12): pie común (18 páginas) y entradas 870, 864 y 857. Comprobado desde fuera: aceptando salen
   `click_llamar`, `click_email` y `click_como_llegar` a GA4; rechazando, nada. **Sin comprobar**: `Contact` de Meta (Facebook está bloqueado en mi entorno). Mis clics de prueba pueden haber dejado algún evento en GA4 el 31/12.
 - ✅ **Banner con los colores de La Baja** (encargo de Javi, 31/12): franja a todo el ancho abajo, rojo #870204, textos en «tú». El consentimiento funciona igual. Detalle y vuelta atrás en `web/banner-cookieyes.md`.
-- Falta: quitar la regla Purchase de Meta y evento clave en GA4 (con Javi).
+- ✅ **`reserva_confirmada` marcada como evento clave en GA4** (encargo de Javi, 31/12): una vez por evento y sin valor por defecto. No salía aún en eventos
+  recientes, así que se creó por su nombre con «Crear evento → Crear con código». Comprobado tras recargar. Los eventos clave son ahora ese y `purchase` (el de serie, sin datos).
+  Las reservas de prueba hechas antes de marcarlo no cuentan como evento clave en Tiempo real (visto: 1 evento, 0 eventos clave).
+- **Lo que había antes en GA4**: `reservar` saltaba solo al cargar /landing-page/ (509 veces entre 11/2025 y 12/2026, todas ahí), no era una reserva y nunca fue evento clave.
+  Ningún evento ha contado nunca como clave. `reservar` sigue en la lista, sin marcar, y ya no se envía.
+- ⏳ **Regla Purchase de Meta: sin quitar.** Encargada por Javi. Falta aceptar el banner de cookies en su Chrome, en /gracias-por-reservar/, porque sin eso el píxel no carga
+  y la herramienta de Meta no se abre. Se puede quitar: ninguna campaña está activa y ningún conjunto de anuncios de la cuenta 8007052742682115 usa Purchase.
+  - Para rehacerla: evento Purchase, sin parámetros, creada con la herramienta de configuración de eventos, id 1193932619496312, URL
+    `https://www.labajamarisqueriamexicana.com/gracias-por-reservar/`. En 28 días (3/12 a 31/12): 48 Purchase, 1.262 PageView y 2 Schedule. Son cargas de la página, no compras.
+  - **No tocar** la conversión personalizada «Gracias por reservar» (818721217826022): cuenta PageView de esa página, no Purchase, y la usan campañas en pausa
+    (tipo CompleteRegistration). Con el banner solo cuenta a quien acepta. Si se reactivan campañas, pasarlas a Schedule.
 - Dentro del módulo sigue GTM-K5SP3SZ, que carga G-8JEQGRT5G0 sin pasar por el banner. Parece de Cover Manager; no se le han visto envíos.

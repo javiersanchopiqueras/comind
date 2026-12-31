@@ -37,7 +37,7 @@ En la prueba 3 Meta enviará además un Purchase: es la regla antigua del píxel
    Schedule y Purchase. Probar en Configuración → «Abrir herramienta de configuración de eventos», con /gracias-por-reservar/. Sin confirmar que se pueda; no bloquea.
    Antes, aceptar el banner en esa página, o el píxel no carga. Y mirar que ninguna campaña ni conversión personalizada use Purchase.
 2. Teléfono, email y dirección como enlaces: `web/enlaces-telefono-email.md`.
-3. GA4: marcar `reserva_confirmada` como evento clave cuando aparezca en eventos recientes.
+3. ✅ 31/12. GA4: `reserva_confirmada` marcada como evento clave, una vez por evento.
 
 ## Después
 CAPI, cuando Poncho dé el acceso (tarea 12). Texto de la política de cookies. Aviso a Bernardo con el texto aprobado por Javi.
