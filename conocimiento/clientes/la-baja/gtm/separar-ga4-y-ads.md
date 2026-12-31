@@ -26,6 +26,10 @@ Comprobado en ambas: page_view (una por página), scroll, clic saliente, generat
 
 - El «Page view, Google Ads Event» sin ID que se ve en Tag Assistant sale de «Google Ads - Vinculación de conversiones». Ya salía con la versión 3 y no duplica nada.
 
+## Llegada a GA4 con la versión 4 (31/12, 17:57)
+Dos visitas abiertas en el Chrome de Javi (portada y contacto, con las cookies ya aceptadas) han salido con G-XLEEWYJWHE y han aparecido en Tiempo real en menos de un minuto. En contacto, Ads también ha salido con su ID y respuesta 200.
+Sin aclarar: una visita de Javi de las 17:54, aceptando el banner, no aparece en Tiempo real. En ese Chrome las cookies estaban aceptadas desde antes, así que probablemente la hizo en otra ventana o navegador; falta que lo confirme. La prueba de aceptar desde cero, con los envíos cortados, sí saca el page_view.
+
 ## Vuelta atrás
 Republicar la versión 3 en GTM (Versions). La API de GTM no tiene permiso para publicar: se publica desde el navegador.
 
