@@ -23,7 +23,7 @@ Bernardo da el OK el 29/12 a las 13:55. ✅ **31/12, 11:14-11:17: publicado y pu
 4. ✅ 31/12: publicados los dos contenedores (versión 2) y cambiado el GTM en la web y en Cover Manager. Pruebas de rechazar, aceptar y aceptar con reserva, bien. Rechazar con reserva, bien también (nada en GA4, Meta ni Ads). **Cancelar las 3 reservas de prueba** (Javi ya se las ha pasado a Poncho; una, el 01/03/2027 a las 13:30, «Prueba Reserva»; las otras dos, sin fecha apuntada).
 5. ✅ Reserva comprobada y `reserva_confirmada` marcada como evento clave en GA4 (31/12). ✅ Regla Purchase de Meta quitada (31/12).
 6. ✅ Banner en español (30/12). Después de publicar: completar el texto de la política de cookies (tarea 9; el enlace ya está), teléfono y email como enlaces (tarea 7) y desactivar la
-   recogida automática de email en la etiqueta de Google (resuelto en el espacio de trabajo 5 de GTM, pendiente de publicar; ver punto 14). Confirmar también el evento de Meta, ahora «Schedule» (tarea 5).
+   recogida automática de email en la etiqueta de Google (era una nota mía: no apagarla sin que Javi lo decida; ver punto 14). Confirmar también el evento de Meta, ahora «Schedule» (tarea 5).
 7. ✅ 31/12, sobre las 12:47: email de estado enviado a Bernardo (tarea 14), en el hilo «Siguientes pasos».
 8. ✅ 31/12: publicados `generate_lead` y `click_cta` (versión 3) y registrados `lead_type` y `cta_type` en GA4. `click_cta` visto en GA4 Tiempo real con un clic de Javi (31/12); `generate_lead` aún no se ha visto llegar (`clientes/la-baja/gtm/eventos-generate-lead-click-cta.md`). ✅ Casilla de privacidad en el formulario (31/12).
 9. **Esperar a Bernardo: plan de CookieYes**, antes del 12/1/2027. Recomendado el Basic, 10 $ al mes (el 16/12 se acordó el gratuito).

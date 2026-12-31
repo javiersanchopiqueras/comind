@@ -612,4 +612,4 @@ Primera pasada bien; la web, GA4, Meta y Google Ads se alcanzan desde la nube. P
 
 ### 31/12 — GA4 y Google Ads en etiquetas separadas: montado, SIN PUBLICAR
 Petición de Javi. GA4 con el permiso de analítica y Ads con el de publicidad, en el espacio de trabajo 5 de GTM-PMBTGC98. Probado y sin duplicados. Falta su «publica»; en la web sigue la versión 3. Detalle: `gtm/separar-ga4-y-ads.md`.
-Al publicar queda apagada también la recogida automática de email en este contenedor, sin necesitar un administrador de la etiqueta de Google.
+La recogida automática de email sigue encendida, como estaba: decide Javi. Al publicar se podrá apagar desde este contenedor, sin un administrador de la etiqueta de Google.

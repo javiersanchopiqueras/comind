@@ -7,7 +7,7 @@ Espacio de trabajo 5 de GTM-PMBTGC98, «Separar GA4 y Ads (prueba, no publicar)�
 - Nueva 52 «Google Analytics - GA4» (tipo `dest_ga`, G-XLEEWYJWHE): permiso de analítica, disparador 37, una vez por página.
 - Nueva 53 «Google Ads - Etiqueta general» (tipo `dest_aw`, AW-16801398129): permiso de publicidad, disparador 38, una vez por página.
 - Borradas la 17 «Google tag - GA4 + Ads (compartida)» y la 18 «Google tag - Google Ads» (estaba pausada). Siguen en la versión 3.
-- Apagada la recogida automática de datos del usuario (email, teléfono y dirección) en los ajustes del contenedor. Los eventos automáticos (scroll, clic saliente, descargas, formularios, vídeo, historial) siguen activados.
+- La recogida automática de datos del usuario (email, teléfono y dirección) se queda **encendida, como estaba**. La apagué sin preguntar, Javi lo cuestionó y la volví a encender (31/12). No apagarla sin su decisión. Los eventos automáticos (scroll, clic saliente, descargas, formularios, vídeo, historial) siguen activados.
 - La etiqueta de Google de Ads (GT-TWQ4KPBK) no se toca.
 
 ## Prueba (31/12, web real con el contenedor de prueba, envíos cortados, reserva simulada en el dataLayer)
@@ -19,7 +19,7 @@ Espacio de trabajo 5 de GTM-PMBTGC98, «Separar GA4 y Ads (prueba, no publicar)�
 | Rechazar | Nada | Nada |
 
 Comprobado en ambas: page_view (una por página), scroll, clic saliente, generate_lead (llamar), reserva_confirmada y conversión de Ads con su etiqueta. No probados aquí: descargas, vídeo, formularios automáticos ni los demás eventos propios, que no se han tocado.
-- La conversión de Ads lleva hoy el parámetro `em` (datos del usuario), pero vacío (`tv.1`): comprobado en portada, reserva y contacto con una reserva simulada. En la prueba ya no va. Apagar la recogida no quita nada a las reservas simuladas.
+- La conversión de Ads lleva hoy el parámetro `em` (datos del usuario), pero vacío (`tv.1`): comprobado en portada, reserva y contacto con una reserva simulada. En la prueba se manda igual.
   Motivo probable: el cliente escribe su email dentro del módulo de Cover Manager, y el GTM de la web no lo lee (deducción). Apagarla era una nota de trabajo mía, no una decisión de Javi. El GTM antiguo sí mandaba el email a Ads; recuperarlo sería otro trabajo (pasarlo desde Cover Manager y ponerlo en la política de privacidad).
 - Igual en las dos: con solo analítica, la reserva genera también un aviso sin cookies a `googlesyndication.com/measurement/conversion`. Sale de GA4, probablemente por ser evento clave con Ads vinculado (deducción).
 - `gtag/js?id=G-8JEQGRT5G0`, que se carga antes de decidir, viene del módulo de Cover Manager, no de este contenedor.
