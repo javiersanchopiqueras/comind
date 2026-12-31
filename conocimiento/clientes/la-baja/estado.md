@@ -582,3 +582,8 @@ Los pasos los hace Javi a mano, de uno en uno; yo solo miro desde fuera. Horas d
   - **No tocar** la conversión personalizada «Gracias por reservar» (818721217826022): cuenta PageView de esa página, no Purchase, y la usan campañas en pausa
     (tipo CompleteRegistration). Con el banner solo cuenta a quien acepta. Si se reactivan campañas, pasarlas a Schedule.
 - Dentro del módulo sigue GTM-K5SP3SZ, que carga G-8JEQGRT5G0 sin pasar por el banner. Parece de Cover Manager; no se le han visto envíos.
+
+### 31/12 — Eventos `generate_lead` y `click_cta`, y casilla de privacidad
+- **GTM-PMBTGC98, sin publicar**: `generate_lead` (con `lead_type`) sustituye a los `click_*` y mide también el formulario; `click_cta` (con `cta_type`) mide los botones. Probado en vista previa. Detalle: `gtm/eventos-generate-lead-click-cta.md`.
+- **En producción**: casilla obligatoria de privacidad en el formulario de contacto. Detalle: `web/formulario-contacto.md`.
+- **Pendiente**: el email que falta en la política de privacidad (dos sitios).

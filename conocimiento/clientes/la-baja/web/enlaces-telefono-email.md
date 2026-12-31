@@ -57,3 +57,5 @@ Pegar el «Antes» en el módulo del pie, quitar el enlace en las tres entradas 
 
 ## Visto de paso (no es de este cambio)
 La política de privacidad tiene un hueco sin rellenar: «Email de contacto: (añadir email oficial)».
+
+> 31/12: al publicar la siguiente versión del GTM, los `click_*` pasan a ser `generate_lead` con `lead_type`. Ver `../gtm/eventos-generate-lead-click-cta.md`.
