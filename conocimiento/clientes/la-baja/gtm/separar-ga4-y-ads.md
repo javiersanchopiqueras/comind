@@ -1,9 +1,9 @@
 # La Baja · separar GA4 y Google Ads en dos etiquetas (31/12/2026)
 
-**Estado (31/12, 17:45): montado y probado, SIN PUBLICAR.** Javi: «analytics con analytics y ads con marketing», «sí, móntalo». Falta su «publica». En la web sigue la versión 3.
+**Estado: EN PRODUCCIÓN desde el 31/12, sobre las 17:50, versión 4 de GTM-PMBTGC98**, con el «publica» de Javi. Probado con la versión publicada en los cuatro casos del banner: igual que en la tabla de abajo.
 
 ## Lo montado
-Espacio de trabajo 5 de GTM-PMBTGC98, «Separar GA4 y Ads (prueba, no publicar)»:
+Hecho en un espacio de trabajo aparte, que ya no existe. El «Default Workspace» (4) está actualizado con la versión 4 y sin cambios pendientes:
 - Nueva 52 «Google Analytics - GA4» (tipo `dest_ga`, G-XLEEWYJWHE): permiso de analítica, disparador 37, una vez por página.
 - Nueva 53 «Google Ads - Etiqueta general» (tipo `dest_aw`, AW-16801398129): permiso de publicidad, disparador 38, una vez por página.
 - Borradas la 17 «Google tag - GA4 + Ads (compartida)» y la 18 «Google tag - Google Ads» (estaba pausada). Siguen en la versión 3.
@@ -24,11 +24,10 @@ Comprobado en ambas: page_view (una por página), scroll, clic saliente, generat
 - Igual en las dos: con solo analítica, la reserva genera también un aviso sin cookies a `googlesyndication.com/measurement/conversion`. Sale de GA4, probablemente por ser evento clave con Ads vinculado (deducción).
 - `gtag/js?id=G-8JEQGRT5G0`, que se carga antes de decidir, viene del módulo de Cover Manager, no de este contenedor.
 
-## Para publicar
-1. Con el «publica» de Javi, publicar el espacio de trabajo 5 (será la versión 4).
-2. Repetir la prueba con la versión publicada y mirar GA4 en tiempo real.
-3. Vuelta atrás: republicar la versión 3.
-4. Avisar al trabajo de la CAPI: partir de la versión nueva.
+- El «Page view, Google Ads Event» sin ID que se ve en Tag Assistant sale de «Google Ads - Vinculación de conversiones». Ya salía con la versión 3 y no duplica nada.
+
+## Vuelta atrás
+Republicar la versión 3 en GTM (Versions). La API de GTM no tiene permiso para publicar: se publica desde el navegador.
 
 ## Por qué van juntos
 - El GA4 (G-XLEEWYJWHE) es un destino dentro de la etiqueta de Google de Ads (AW-16801398129 / GT-TWQ4KPBK). No es ID de etiqueta.

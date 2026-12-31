@@ -610,6 +610,9 @@ Enviado en el hilo «Siguientes pasos», con el OK de Javi y el montaje del bot�
 Encargo de Javi: revisión automática cada mañana a las 8:35 (Madrid) desde el 1/1/2027, solo lectura, que avisa solo si algo falla.
 Primera pasada bien; la web, GA4, Meta y Google Ads se alcanzan desde la nube. Pasos, criterios y límites: `vigilancia/vigilancia-diaria.md`.
 
-### 31/12 — GA4 y Google Ads en etiquetas separadas: montado, SIN PUBLICAR
-Petición de Javi. GA4 con el permiso de analítica y Ads con el de publicidad, en el espacio de trabajo 5 de GTM-PMBTGC98. Probado y sin duplicados. Falta su «publica»; en la web sigue la versión 3. Detalle: `gtm/separar-ga4-y-ads.md`.
-La recogida automática de email sigue encendida, como estaba: decide Javi. Al publicar se podrá apagar desde este contenedor, sin un administrador de la etiqueta de Google.
+### 31/12 — GA4 y Google Ads en etiquetas separadas: PUBLICADO (versión 4)
+Petición de Javi, publicado con su «publica» sobre las 17:50. GA4 sale con el permiso de analítica y Ads con el de publicidad, cada uno con su ID. Detalle y vuelta atrás: `gtm/separar-ga4-y-ads.md`.
+La recogida automática de email sigue encendida, como estaba: decide Javi. Ahora se puede apagar desde este contenedor, sin un administrador de la etiqueta de Google.
+
+### 31/12 — Banner de cookies centrado, válido para el plan Basic
+Javi lo puso centrado (formato Popup) para que la gente elija y no lo ignore. Popup solo entra en el Pro (25 $), así que, a petición suya, está montado con el formato Caja y CSS propio, que entran en el Basic (10 $): se ve igual, oscurece el fondo y no deja usar la web hasta elegir. Detalle: `web/banner-cookieyes.md`.

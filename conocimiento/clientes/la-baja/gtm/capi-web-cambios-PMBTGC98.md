@@ -1,6 +1,6 @@
 # La Baja · cambios del GTM web para la CAPI (sin aplicar)
 
-> **Aviso del 31/12, resuelto**: los cambios generate_lead y click_cta ya están publicados por Javi (versión 3 de GTM-PMBTGC98, según el hilo que los montó).
+> **Aviso del 31/12, resuelto**: los cambios generate_lead y click_cta ya están publicados por Javi (versión 3 de GTM-PMBTGC98, según el hilo que los montó). Desde las 17:50 está publicada la versión 4 (GA4 y Ads en etiquetas separadas); las de Meta (25, 26 y 27) no han cambiado.
 > Al retomar la CAPI, partir de la versión publicada y revisar que las etiquetas 25, 26 y 27 siguen igual.
 
 Se aplican en GTM-PMBTGC98 **después** de la salida del 31/12, ya comprobada (la CAPI está aplazada, sin fecha confirmada), y en una segunda publicación con el OK de Javi.

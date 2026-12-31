@@ -5,7 +5,7 @@ Es solo aspecto y texto. Probado después: sin elegir y al rechazar no sale nada
 
 | Ajuste | Antes (para volver atrás) | Ahora |
 |---|---|---|
-| Formato (Layout) | Box, Bottom left, 440 px | Banner, Bottom, todo el ancho |
+| Formato (Layout) | Box, Bottom left, 440 px | Banner, Bottom, todo el ancho (después cambiado, ver abajo) |
 | Tema (Colours) | Light | Custom |
 | Borde del aviso | #F4F4F4 | #870204 |
 | Aceptar todo y Rechazar todo, fondo y borde | #1863DC | #870204 |
@@ -13,6 +13,15 @@ Es solo aspecto y texto. Probado después: sin elegir y al rechazar no sale nada
 | Enlace a la política | #1863DC | #870204 |
 | Preferencias: interruptor activado y «Guardar mis preferencias» | #1863DC | #870204 |
 | Botón flotante | #0056A7 | #870204 |
+
+## Cambio del 31/12, 17:53: centrado, con lo que entra en el Basic
+Javi quiere que se tenga que elegir y no se ignore. Lo puso en Popup, que solo entra en el Pro. Ahora: Layout → **Box**, Bottom left, y este **Custom CSS** (incluido desde el Basic, según la tabla de precios):
+```css
+.cky-consent-container{top:0!important;right:0!important;bottom:0!important;left:0!important;margin:auto!important;max-width:100%!important;height:fit-content!important;transform:none!important}
+.cky-consent-container::before{content:"";position:fixed;top:0;right:0;bottom:0;left:0;background:rgba(0,0,0,.6);z-index:-1}
+```
+Comprobado en la web, en escritorio y móvil: centrado, fondo oscuro, no deja pulsar la página hasta elegir, y «Personalizar» y guardar funcionan. Rechazar y aceptar siguen iguales entre sí. Al aceptar sale GA4; al rechazar, nada.
+Vuelta atrás: borrar el Custom CSS y elegir Layout → Banner, Bottom.
 
 Sin tocar: fondo #FFFFFF, título y mensaje #212121, texto de los botones #FFFFFF, plantilla GDPR, mundial, sin botón de cerrar.
 «Aceptar todo» y «Rechazar todo» siguen iguales entre sí. Vuelta atrás rápida: Colours → Light y Layout → Box, Bottom left.
