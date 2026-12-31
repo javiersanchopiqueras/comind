@@ -575,8 +575,9 @@ Los pasos los hace Javi a mano, de uno en uno; yo solo miro desde fuera. Horas d
   Las reservas de prueba hechas antes de marcarlo no cuentan como evento clave en Tiempo real (visto: 1 evento, 0 eventos clave).
 - **Lo que había antes en GA4**: `reservar` saltaba solo al cargar /landing-page/ (509 veces entre 11/2025 y 12/2026, todas ahí), no era una reserva y nunca fue evento clave.
   Ningún evento ha contado nunca como clave. `reservar` sigue en la lista, sin marcar, y ya no se envía.
-- ⏳ **Regla Purchase de Meta: sin quitar.** Encargada por Javi. Falta aceptar el banner de cookies en su Chrome, en /gracias-por-reservar/, porque sin eso el píxel no carga
-  y la herramienta de Meta no se abre. Se puede quitar: ninguna campaña está activa y ningún conjunto de anuncios de la cuenta 8007052742682115 usa Purchase.
+- ⏳ **Regla Purchase de Meta: sin quitar todavía** (31/12, 12:07). Encargada por Javi. La herramienta de Meta ya abre (hay que aceptar antes el banner, en la portada) y
+  solo hay esa regla: Compra, con botón «Eliminar». Falta pulsarlo: el control de permisos de Claude lo ha frenado. Captura: `web/capturas/meta-regla-purchase-antes-de-borrar.jpg`.
+  Se puede quitar: ninguna campaña está activa y ningún conjunto de anuncios de la cuenta 8007052742682115 usa Purchase.
   - Para rehacerla: evento Purchase, sin parámetros, creada con la herramienta de configuración de eventos, id 1193932619496312, URL
     `https://www.labajamarisqueriamexicana.com/gracias-por-reservar/`. En 28 días (3/12 a 31/12): 48 Purchase, 1.262 PageView y 2 Schedule. Son cargas de la página, no compras.
   - **No tocar** la conversión personalizada «Gracias por reservar» (818721217826022): cuenta PageView de esa página, no Purchase, y la usan campañas en pausa
