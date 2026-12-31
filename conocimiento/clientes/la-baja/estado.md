@@ -558,5 +558,8 @@ Los pasos los hace Javi a mano, de uno en uno; yo solo miro desde fuera. Horas d
 - ✅ Las 27 páginas públicas llevan el nuevo y ninguna GTM-NGK54H7K. Javi decide no purgar la caché de SG; no hacía falta.
 - ✅ Prueba 1, rechazar: nada a GA4, Ads ni Meta (Javi en su navegador y yo desde el mío, también en /reserva/).
 - ✅ Prueba 2, aceptar, solo en la portada (Javi): page_view a G-XLEEWYJWHE, etiqueta AW-16801398129 y un único PageView del píxel 814326154178661.
-- ⏳ Prueba 3, aceptar y reservar: en curso. Pendiente la 4, rechazar y reservar, y cancelar las reservas de prueba.
+- ✅ Prueba 3, aceptar y reservar (Javi, con capturas): una sola reserva, `cm-1798712571831-mk6ni3`, con el mismo ID en GA4 (`reserva_confirmada`, recibida en
+  Tiempo real), Meta (`Schedule`) y Google Ads (etiqueta `ygjuCPClscgbEPH6w8s-`), con consentimiento (`gcs=G111`). Sale también el Purchase de la regla antigua, como se esperaba.
+- ❗ **Cancelar la reserva de prueba**: 01/03/2027, 13:30, 2 personas, terraza, «Prueba Reserva». Cuenta como conversión real en las tres plataformas.
+- ⏳ Prueba 4, rechazar y reservar: en curso. Después, quitar la regla Purchase, evento clave en GA4 y enlaces de teléfono y email.
 - Dentro del módulo sigue GTM-K5SP3SZ, que carga G-8JEQGRT5G0 sin pasar por el banner. Parece de Cover Manager; no se le han visto envíos.

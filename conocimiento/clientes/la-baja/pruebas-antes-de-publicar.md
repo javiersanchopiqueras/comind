@@ -1,6 +1,6 @@
 # La Baja · guion del cambio de medición
 
-**Jueves 31/12/2026, 11:00 (Barcelona).** Rehecho el 30/12 por la noche: Javi decide hacerlo **del tirón**, sin tener los dos GTM a la vez. **31/12: cambio hecho; pruebas 1 y 2 superadas, la 3 en curso** (avance en `estado.md`).
+**Jueves 31/12/2026, 11:00 (Barcelona).** Rehecho el 30/12 por la noche: Javi decide hacerlo **del tirón**, sin tener los dos GTM a la vez. **31/12: cambio hecho; pruebas 1, 2 y 3 superadas, la 4 en curso** (avance en `estado.md`).
 Se sale con GA4, Google Ads, Meta con píxel y banner de CookieYes. Sin CAPI (tarea 12) y sin copia de SiteGround: se guarda header.php.
 
 ## 1. El cambio
@@ -35,6 +35,7 @@ En la prueba 3 Meta enviará además un Purchase: es la regla antigua del píxel
 ## 3. Si todo va bien
 1. Meta: quitar la regla «Purchase» del píxel 814326154178661 en https://business.facebook.com/events_manager2/ Si se queda, cada reserva aceptada manda
    Schedule y Purchase. Probar en Configuración → «Abrir herramienta de configuración de eventos», con /gracias-por-reservar/. Sin confirmar que se pueda; no bloquea.
+   Antes, aceptar el banner en esa página, o el píxel no carga. Y mirar que ninguna campaña ni conversión personalizada use Purchase.
 2. Teléfono, email y dirección como enlaces: `web/enlaces-telefono-email.md`.
 3. GA4: marcar `reserva_confirmada` como evento clave cuando aparezca en eventos recientes.
 
