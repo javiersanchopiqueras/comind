@@ -587,3 +587,8 @@ Los pasos los hace Javi a mano, de uno en uno; yo solo miro desde fuera. Horas d
 - **GTM-PMBTGC98, sin publicar**: `generate_lead` (con `lead_type`) sustituye a los `click_*` y mide también el formulario; `click_cta` (con `cta_type`) mide los botones. Probado en vista previa. Detalle: `gtm/eventos-generate-lead-click-cta.md`.
 - **En producción**: casilla obligatoria de privacidad en el formulario de contacto. Detalle: `web/formulario-contacto.md`.
 - **Pendiente**: el email que falta en la política de privacidad (dos sitios).
+
+### 31/12 — Propuesta para Bernardo: botón «Reservar» en la cabecera, solo en móvil
+- **Es una propuesta, no está en la web.** Javi quiere enseñársela antes a Bernardo; solo se pone si él dice que sí.
+- Montaje: `web/capturas/propuesta-boton-reservar-movil.png`.
+- Si se pone: comprobar que `click_cta` lo mide como `reservar` (lo hace si el enlace acaba en `#reserva`, `#iframe` o `/reserva/`).

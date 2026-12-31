@@ -27,6 +27,7 @@ Bernardo da el OK el 29/12 a las 13:55. ✅ **31/12, 11:14-11:17: publicado y pu
 7. Avisar a Bernardo (tarea 14), con el texto aprobado por Javi.
 8. **Publicar `generate_lead` y `click_cta`** en GTM-PMBTGC98, con el «publica» de Javi, y registrar `lead_type` y `cta_type` en GA4 (`clientes/la-baja/gtm/eventos-generate-lead-click-cta.md`). ✅ Casilla de privacidad en el formulario (31/12).
 9. **Email de la política de privacidad**: falta en dos sitios; que lo confirme el cliente (`clientes/la-baja/web/formulario-contacto.md`).
+10. **Proponer a Bernardo el botón «Reservar» en la cabecera, solo en móvil.** No ponerlo en la web sin su sí (`clientes/la-baja/web/capturas/propuesta-boton-reservar-movil.png`).
 
 La copia de SiteGround no hace falta para este cambio (Javi, 30/12): se guarda header.php antes de tocarlo.
 
