@@ -1,5 +1,8 @@
 # La Baja · cambios del GTM web para la CAPI (sin aplicar)
 
+> **Antes de aplicar esto (aviso del 31/12)**: el área de trabajo 3 de GTM-PMBTGC98 tiene cambios sin publicar (generate_lead y click_cta), a la espera
+> del «publica» de Javi. Comprobar que ya están publicados; si no, saldría todo en la misma versión. Detalle: `eventos-generate-lead-click-cta.md`.
+
 Se aplican en GTM-PMBTGC98 **después** de la salida del 31/12, ya comprobada (la CAPI está aplazada, sin fecha confirmada), y en una segunda publicación con el OK de Javi.
 Cada evento sale con el mismo event_id por el píxel y por el servidor, para que Meta cuente uno.
 
