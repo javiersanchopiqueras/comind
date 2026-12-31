@@ -21,7 +21,7 @@ Bernardo da el OK el 29/12 a las 13:55. ✅ **31/12, 11:14-11:17: publicado y pu
 2. ✅ Hora fijada por Javi: 31/12, 11:00.
 3. **Del tirón** (Javi, 30/12): guardar header.php, publicar los dos contenedores con su «publica», cambiar el antiguo por el nuevo en la web y en Cover Manager, y probar en real enseguida. Si va bien, los enlaces. Guion: `clientes/la-baja/pruebas-antes-de-publicar.md`.
 4. ✅ 31/12: publicados los dos contenedores (versión 2) y cambiado el GTM en la web y en Cover Manager. Pruebas de rechazar, aceptar y aceptar con reserva, bien. Rechazar con reserva, bien también (nada en GA4, Meta ni Ads). **Cancelar las 3 reservas de prueba** (Javi ya se las ha pasado a Poncho; una, el 01/03/2027 a las 13:30, «Prueba Reserva»; las otras dos, sin fecha apuntada).
-5. ✅ Reserva comprobada y `reserva_confirmada` marcada como evento clave en GA4 (31/12). **Falta quitar la regla Purchase de Meta**: la herramienta ya abre, falta pulsar «Eliminar».
+5. ✅ Reserva comprobada y `reserva_confirmada` marcada como evento clave en GA4 (31/12). ✅ Regla Purchase de Meta quitada (31/12).
 6. ✅ Banner en español (30/12). Después de publicar: completar el texto de la política de cookies (tarea 9; el enlace ya está), teléfono y email como enlaces (tarea 7) y desactivar la
    recogida automática de email en la etiqueta de Google. Confirmar también el evento de Meta, ahora «Schedule» (tarea 5).
 7. Avisar a Bernardo (tarea 14), con el texto aprobado por Javi.

@@ -33,7 +33,7 @@ En la prueba 3 Meta enviará además un Purchase: es la regla antigua del píxel
 3. Vaciar la caché. No hace falta despublicar nada: sin estar puestos, los contenedores nuevos no hacen nada.
 
 ## 3. Si todo va bien
-1. Meta: quitar la regla «Purchase» del píxel 814326154178661 en https://business.facebook.com/events_manager2/ Si se queda, cada reserva aceptada manda
+1. ✅ 31/12, hecho. Meta: quitar la regla «Purchase» del píxel 814326154178661 en https://business.facebook.com/events_manager2/ Si se queda, cada reserva aceptada manda
    Schedule y Purchase. Probar en Configuración → «Abrir herramienta de configuración de eventos», con /gracias-por-reservar/. Sin confirmar que se pueda; no bloquea.
    Antes, aceptar el banner en esa página, o el píxel no carga. Y mirar que ninguna campaña ni conversión personalizada use Purchase.
 2. Teléfono, email y dirección como enlaces: `web/enlaces-telefono-email.md`.
