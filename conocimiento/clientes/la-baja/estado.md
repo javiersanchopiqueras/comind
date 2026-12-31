@@ -584,7 +584,7 @@ Los pasos los hace Javi a mano, de uno en uno; yo solo miro desde fuera. Horas d
 - Dentro del módulo sigue GTM-K5SP3SZ, que carga G-8JEQGRT5G0 sin pasar por el banner. Parece de Cover Manager; no se le han visto envíos.
 
 ### 31/12 — Eventos `generate_lead` y `click_cta`, y casilla de privacidad
-- **GTM-PMBTGC98, sin publicar**: `generate_lead` (con `lead_type`) sustituye a los `click_*` y mide también el formulario; `click_cta` (con `cta_type`) mide los botones. Probado en vista previa. Detalle: `gtm/eventos-generate-lead-click-cta.md`.
+- **GTM-PMBTGC98, versión 3 publicada por Javi**: `generate_lead` (con `lead_type`) sustituye a los `click_*` y mide también el formulario; `click_cta` (con `cta_type`) mide los botones. Probado en la web ya publicado; dimensiones `lead_type` y `cta_type` registradas en GA4. Falta ver el primer evento real en GA4. Detalle: `gtm/eventos-generate-lead-click-cta.md`.
 - **En producción**: casilla obligatoria de privacidad en el formulario de contacto. Detalle: `web/formulario-contacto.md`.
 - **Pendiente**: el email que falta en la política de privacidad (dos sitios).
 

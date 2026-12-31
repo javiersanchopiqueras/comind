@@ -1,8 +1,7 @@
 # GA4: `generate_lead` y `click_cta` (31/12/2026)
 
 Lo pidió Javi el 31/12: eventos más genéricos, medir el formulario de contacto y medir los botones.
-**Estado: montado y probado en vista previa en GTM-PMBTGC98 (área de trabajo 3). SIN PUBLICAR: falta su «publica».**
-Hasta entonces siguen en la web los eventos de la versión 2 (`click_llamar`, `click_email`, `click_como_llegar`).
+**Estado: EN PRODUCCIÓN desde el 31/12, versión 3 de GTM-PMBTGC98, publicada por Javi.** Los eventos `click_*` de la versión 2 ya no se envían.
 
 | Evento | Parámetro | Valores | Cuándo salta |
 |---|---|---|---|
@@ -18,7 +17,7 @@ Hasta entonces siguen en la web los eventos de la versión 2 (`click_llamar`, `c
 ## Qué cambia en GTM
 - Etiqueta 21: de `click_llamar` a `generate_lead` (activadores 13, 14, 15, 39 y 43). Quitadas la 22, la 23 y la 40.
 - Nuevas: etiquetas 46, 47 y 48; activadores 43 y 49; variables 41, 50 y 51.
-- **Volver atrás**: antes de publicar, descartar los cambios del área de trabajo; después, volver a publicar la versión 2.
+- **Volver atrás**: volver a publicar la versión 2.
 
 ## Prueba en vista previa (31/12)
 Navegador simulado, sin mandar nada a GA4 ni enviar el formulario de verdad.
@@ -26,9 +25,10 @@ Navegador simulado, sin mandar nada a GA4 ni enviar el formulario de verdad.
 - Rechazando: teléfono y «Reserva ahora», nada.
 - Primer intento: «Reserva ahora» no medía, porque Divi corta el clic en los enlaces con #. Por eso los botones van con código propio (etiqueta 48).
 
-## Al publicar
-1. Registrar en GA4 las dimensiones `lead_type` y `cta_type` (ámbito evento), para verlas en los informes.
-2. Comprobar en tiempo real.
+## Comprobado con la versión 3 publicada (31/12)
+- Repetida la prueba en la web real: mismos resultados, aceptando y rechazando. Los envíos a GA4 se interceptaron para no meter datos falsos.
+- Registradas en GA4 las dimensiones de evento «Tipo de contacto» (`lead_type`) y «Tipo de CTA» (`cta_type`). Solo cuentan desde el 31/12.
+- **Falta ver el primer evento real en GA4**: al mirarlo, en tiempo real aún no había ninguno.
 
 ## Código
 Variable 41, `JS - lead_type`:
