@@ -543,7 +543,8 @@ Todo tentativo, según Bernardo («así es más o menos como lo visualizo»):
 - Usuarios: Javi, propietario verificado; Poncho (marin.poncho@gmail.com), propietario; Bernardo (bernardo@comind.es), permiso completo (nivel propuesto por Claude).
 - Sitemap: no ha hecho falta enviarlo. Ya constan `sitemap_index.xml` (enviado el 4/6/2026, leído el 24/12, correcto, 19 páginas) y `sitemap.xml`
   (29/12/2025, correcto). `blog/sitemap_index.xml` da error de lectura; no se ha tocado.
-- Rendimiento: «Processing data, please check again in a day or so». **Sin datos todavía**; mirar el 31/12 y ver si trae histórico.
+- Rendimiento: «Processing data, please check again in a day or so». **Sin datos todavía**: el 31/12 a las 19:00 sigue
+  con el mismo aviso. Volver a mirar el 2/1/2027 y ver si trae histórico.
 - **Ya existía otra propiedad**, `https://www.labajamarisqueriamexicana.com/` (prefijo de URL), a la que Javi no tiene acceso. GA4 (cuenta 376269034, propiedad 514618034)
   está vinculado a ella desde el 22/2/2026, por ana.garcia@talent-class.com. No se ha tocado. Para usar la nueva habría que quitar esa vinculación: pendiente de Javi.
 - Hay otros códigos de verificación de Google: dos TXT antiguos (uno, `_eFDV…`, de admin@labajamarisqueriamexicana.com; el otro, sin identificar) y una
