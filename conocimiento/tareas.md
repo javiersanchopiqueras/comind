@@ -30,6 +30,7 @@ Bernardo da el OK el 29/12 a las 13:55. ✅ **31/12, 11:14-11:17: publicado y pu
 10. **Esperar a Bernardo: qué mejoras de la web quiere.** Ninguna aprobada; no tocar la web hasta su sí: política de privacidad (email de Poncho y herramientas), botón «Reservar» en el móvil, cabecera en una línea, pie más compacto y horario alineado con el mapa (`clientes/la-baja/estado.md`).
 11. **Comprobar en Meta**, con las próximas reservas, que no entra ningún Purchase nuevo.
 12. **Ver llegar `generate_lead` a GA4.**
+13. ✅ 31/12: programada la vigilancia diaria de la medición, 8:35, desde el 1/1/2027 (`clientes/la-baja/vigilancia/vigilancia-diaria.md`). Mira también los puntos 11 y 12.
 
 La copia de SiteGround no hace falta para este cambio (Javi, 30/12): se guarda header.php antes de tocarlo.
 

@@ -605,3 +605,7 @@ Enviado en el hilo «Siguientes pasos», con el OK de Javi y el montaje del bot�
   4. Pie más compacto, con blog y textos legales alineados.
   5. Horario alineado con el mapa en la portada.
 - **Por comprobar en Meta**, con las próximas reservas: que no entra ningún Purchase nuevo.
+
+### 31/12 — Vigilancia diaria de la medición
+Encargo de Javi: revisión automática cada mañana a las 8:35 (Madrid) desde el 1/1/2027, solo lectura, que avisa solo si algo falla.
+Primera pasada bien; la web, GA4, Meta y Google Ads se alcanzan desde la nube. Pasos, criterios y límites: `vigilancia/vigilancia-diaria.md`.
