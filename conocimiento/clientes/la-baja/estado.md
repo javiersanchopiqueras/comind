@@ -549,3 +549,14 @@ Todo tentativo, según Bernardo («así es más o menos como lo visualizo»):
 - Hay otros códigos de verificación de Google: dos TXT antiguos (uno, `_eFDV…`, de admin@labajamarisqueriamexicana.com; el otro, sin identificar) y una
   metaetiqueta en la web. No borrarlos: pueden servir a Google Workspace u otros servicios.
 - El conector de Search Console de Claude usa otra cuenta de Javi y no ve esta propiedad.
+
+## 31/12/2026 · Cambio de medición, en producción
+Los pasos los hace Javi a mano, de uno en uno; yo solo miro desde fuera. Horas de Barcelona.
+- ✅ 11:14: publicados GTM-PMBTGC98 y GTM-5GMKJ5CZ, los dos en la versión 2 (comprobado en gtm.js).
+- ✅ 11:15: header.php de Divi con GTM-PMBTGC98 en los dos sitios (líneas 90 y 119).
+- ✅ 11:17: Cover Manager, campo KEY, con GTM-5GMKJ5CZ (comprobado en el módulo).
+- ✅ Las 27 páginas públicas llevan el nuevo y ninguna GTM-NGK54H7K. Javi decide no purgar la caché de SG; no hacía falta.
+- ✅ Prueba 1, rechazar: nada a GA4, Ads ni Meta (Javi en su navegador y yo desde el mío, también en /reserva/).
+- ✅ Prueba 2, aceptar, solo en la portada (Javi): page_view a G-XLEEWYJWHE, etiqueta AW-16801398129 y un único PageView del píxel 814326154178661.
+- ⏳ Prueba 3, aceptar y reservar: en curso. Pendiente la 4, rechazar y reservar, y cancelar las reservas de prueba.
+- Dentro del módulo sigue GTM-K5SP3SZ, que carga G-8JEQGRT5G0 sin pasar por el banner. Parece de Cover Manager; no se le han visto envíos.

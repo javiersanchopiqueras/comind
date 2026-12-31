@@ -35,7 +35,7 @@
   **29/12: acceso a Google Ads conseguido** (cuenta 328-495-0321, soy administrador; Bernardo también). Sin gasto
   en los últimos 30 días y todas las campañas en pausa. Ya hay conversiones que parecen de reserva: revisarlas
   antes de crear otra (Javi lo deja para más adelante). El conector solo lee.
-  **OK de Bernardo a producción (29/12, 13:55), publicado antes del 7/1.** **Previsto el jueves 31/12** (Javi, 30/12 por la noche; Bernardo quiere que sea cuanto antes), a las 11:00. Falta el «publica» de Javi: hasta entonces no se toca nada.
+  **OK de Bernardo a producción (29/12, 13:55), publicado antes del 7/1.** **Previsto el jueves 31/12** (Javi, 30/12 por la noche; Bernardo quiere que sea cuanto antes), a las 11:00. ✅ **31/12, 11:17: en producción** en la web y en Cover Manager; faltan las pruebas con reserva.
   Lo que falta, en orden, en [tareas.md](tareas.md) («Hasta publicar»); el banner de CookieYes ya está en español (30/12).
   Calendario tentativo de Bernardo:
   7/1 reunión con Poncho; Google Ads después del 11/1, si Poncho aprueba el plan; 12/1 sesión de fotos; Meta después del 15/1.
