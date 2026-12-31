@@ -609,3 +609,7 @@ Enviado en el hilo «Siguientes pasos», con el OK de Javi y el montaje del bot�
 ### 31/12 — Vigilancia diaria de la medición
 Encargo de Javi: revisión automática cada mañana a las 8:35 (Madrid) desde el 1/1/2027, solo lectura, que avisa solo si algo falla.
 Primera pasada bien; la web, GA4, Meta y Google Ads se alcanzan desde la nube. Pasos, criterios y límites: `vigilancia/vigilancia-diaria.md`.
+
+### 31/12 — GA4 y Google Ads siguen en una sola etiqueta
+Javi quería separarlas por orden; decide dejarlo si hay riesgo, porque ahora funciona. No se ha cambiado nada. Motivo y pasos por si se retoma: `gtm/separar-ga4-y-ads.md`.
+Javi solo tiene lectura en la etiqueta de Google compartida: desactivar la recogida automática de email necesita un administrador de esa etiqueta.
