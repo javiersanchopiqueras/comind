@@ -58,6 +58,18 @@ Encargo de Javi (31/12/2026). Tarea programada «Vigilancia diaria de La Baja»:
 Criterios y script adaptados a GA4 y Ads por separado (`../gtm/separar-ga4-y-ads.md`). Comprobado con la versión 4 publicada: todo bien, un solo page_view, y cada permiso envía solo lo suyo.
 El script abre ahora la web como un navegador: con peticiones sueltas, SiteGround contestó una vez con un 202 (parece su antibot) y daba fallos falsos.
 
+## Reservas vistas en GA4 (a 1/1/2027, 19:00)
+
+| Cuándo (Madrid) | ID | Origen | Dispositivo | De quién |
+|---|---|---|---|---|
+| 31/12 11:22 | `cm-1798712571831-mk6ni3` | directo | Chrome, escritorio, Barcelona | Prueba de Javi |
+| 31/12 11:31 | `cm-1798713067239-c7ei6n` | prueba / test | Chrome, escritorio, Barcelona | Prueba de Javi |
+| 31/12 18:19 | `cm-1798737595378-yamd7n` | directo | Chrome, escritorio, Barcelona | Sin confirmar; puede ser una prueba |
+| 1/1 14:15 | `cm-1798809318122-38eujx` | gmb / organic, campaña gmb_website | Safari, móvil, Castelldefels | **Parece la primera de un cliente**; sin contrastar con Cover Manager |
+
+Las dos últimas coinciden con Meta (un Schedule en esa misma hora, sin Purchase) y con Google Ads (último envío recibido en ese minuto). Sin duplicados.
+El ID se mira en `customEvent:reserva_id`: `transactionId` sale vacío en GA4 para este evento y no es un fallo.
+
 ## Incidencias
 
 Ninguna.

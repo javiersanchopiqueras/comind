@@ -28,8 +28,8 @@ Bernardo da el OK el 29/12 a las 13:55. ✅ **31/12, 11:14-11:17: publicado y pu
 8. ✅ 31/12: publicados `generate_lead` y `click_cta` (versión 3) y registrados `lead_type` y `cta_type` en GA4. `click_cta` visto en GA4 Tiempo real con un clic de Javi (31/12); `generate_lead` aún no se ha visto llegar (`clientes/la-baja/gtm/eventos-generate-lead-click-cta.md`). ✅ Casilla de privacidad en el formulario (31/12).
 9. **Esperar a Bernardo: plan de CookieYes**, antes del 12/1/2027. Recomendado el Basic, 10 $ al mes (el 16/12 se acordó el gratuito).
 10. **Esperar a Bernardo: qué mejoras de la web quiere.** Ninguna aprobada; no tocar la web hasta su sí: política de privacidad (email de Poncho y herramientas), botón «Reservar» en el móvil, cabecera en una línea, pie más compacto y horario alineado con el mapa (`clientes/la-baja/estado.md`).
-11. **Comprobar en Meta**, con las próximas reservas, que no entra ningún Purchase nuevo.
-12. **Ver llegar `generate_lead` a GA4.**
+11. ✅ 1/1/2027: **comprobado en Meta** con las dos reservas posteriores a quitar la regla (31/12 18:19 y 1/1 14:15): entra Schedule y ningún Purchase.
+12. ✅ 1/1/2027: **`generate_lead` ha llegado a GA4**: 1 evento, del 31/12. Sin saber si es de un cliente o de una prueba.
 13. ✅ 31/12: programada la vigilancia diaria de la medición, 8:35, desde el 1/1/2027 (`clientes/la-baja/vigilancia/vigilancia-diaria.md`). Mira también los puntos 11 y 12.
 14. ✅ 31/12: **GA4 y Ads en etiquetas separadas**, publicado (versión 4 de GTM-PMBTGC98) (`clientes/la-baja/gtm/separar-ga4-y-ads.md`).
 

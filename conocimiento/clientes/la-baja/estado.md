@@ -617,3 +617,7 @@ La recogida automática de email sigue encendida, como estaba: decide Javi. Ahor
 
 ### 31/12 — Banner de cookies centrado, válido para el plan Basic
 Javi lo puso centrado (formato Popup) para que la gente elija y no lo ignore. Popup solo entra en el Pro (25 $), así que, a petición suya, está montado con el formato Caja y CSS propio, que entran en el Basic (10 $): se ve igual, oscurece el fondo y no deja usar la web hasta elegir. Detalle: `web/banner-cookieyes.md`.
+
+### 1/1/2027 — Primera reserva que parece de un cliente
+Entró a las 14:15 desde la ficha de Google (gmb / organic, campaña gmb_website), con Safari en móvil y desde Castelldefels. Recibida en GA4, Meta (Schedule) y Google Ads,
+sin Purchase ni duplicados. **Sin contrastar con Cover Manager.** La del 31/12 a las 18:19 puede ser una prueba: Javi no lo ha confirmado. Tabla con las cuatro: `vigilancia/vigilancia-diaria.md`.
