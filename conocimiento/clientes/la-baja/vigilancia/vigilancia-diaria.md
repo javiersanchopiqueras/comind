@@ -70,6 +70,19 @@ El script abre ahora la web como un navegador: con peticiones sueltas, SiteGroun
 Las dos últimas coinciden con Meta (un Schedule en esa misma hora, sin Purchase) y con Google Ads (último envío recibido en ese minuto). Sin duplicados.
 El ID se mira en `customEvent:reserva_id`: `transactionId` sale vacío en GA4 para este evento y no es un fallo.
 
+## Datos de GA4 a 2/1/2027, 10:00 (revisión hecha desde el chat del proyecto)
+
+| Día | Sesiones | Páginas vistas | reserva_confirmada | click_cta | generate_lead |
+|---|---|---|---|---|---|
+| 31/12 (con pruebas y, hasta las 11:15, el GTM antiguo) | 19 | 43 | 3 | 4 | 1 |
+| 1/1 (aún puede subir) | 7 | 5 | 1 | 1 | 0 |
+| 2/1 | sin datos todavía | | | | |
+
+- **Dos sesiones google / cpc de origen desconocido**: 31/12 21:50 y 1/1 00:48, en la portada, Chrome de escritorio, sin campaña ni ciudad. No son clics de la cuenta
+  328-495-0321: campañas en pausa y sin impresiones ni clics del 28/12 al 2/1. Si aparecen más, mirarlo.
+- La reserva del 31/12 a las 18:19 sigue sin confirmar.
+- La revisión automática de las 8:35 del 1/1 y del 2/1 salió bien, sin avisos.
+
 ## Incidencias
 
 Ninguna.
